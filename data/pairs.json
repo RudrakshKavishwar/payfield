@@ -1,0 +1,40 @@
+{
+  "taxYear": 2026,
+  "source": "https://apps.bea.gov/regional/zip/MARPP.zip",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "pairs": [
+      "austin-tx-vs-denver-co",
+      "oklahoma-city-ok-vs-san-francisco-ca",
+      "oklahoma-city-ok-vs-new-york-ny",
+      "birmingham-al-vs-san-francisco-ca",
+      "birmingham-al-vs-new-york-ny",
+      "cleveland-oh-vs-san-diego-ca",
+      "cleveland-oh-vs-san-jose-ca",
+      "memphis-tn-vs-san-diego-ca",
+      "memphis-tn-vs-san-jose-ca",
+      "st-louis-mo-vs-miami-fl",
+      "st-louis-mo-vs-seattle-wa",
+      "san-antonio-tx-vs-miami-fl",
+      "san-antonio-tx-vs-seattle-wa",
+      "louisville-ky-vs-los-angeles-ca",
+      "kansas-city-mo-vs-los-angeles-ca",
+      "louisville-ky-vs-boston-ma",
+      "kansas-city-mo-vs-boston-ma",
+      "indianapolis-in-vs-sacramento-ca",
+      "cincinnati-oh-vs-sacramento-ca",
+      "indianapolis-in-vs-riverside-ca",
+      "cincinnati-oh-vs-riverside-ca",
+      "columbus-oh-vs-washington-dc",
+      "grand-rapids-mi-vs-washington-dc",
+      "columbus-oh-vs-portland-or",
+      "grand-rapids-mi-vs-portland-or",
+      "charlotte-nc-vs-minneapolis-mn",
+      "pittsburgh-pa-vs-minneapolis-mn",
+      "charlotte-nc-vs-denver-co",
+      "pittsburgh-pa-vs-salt-lake-city-ut",
+      "richmond-va-vs-salt-lake-city-ut"
+    ]
+  }
+}

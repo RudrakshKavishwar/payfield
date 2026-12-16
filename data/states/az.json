@@ -1,0 +1,49 @@
+{
+  "taxYear": 2026,
+  "source": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140ESBooklet.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "AZ",
+    "name": "Arizona",
+    "slug": "arizona",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.025,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Arizona Form 140ES directs 2026 estimates to use the 2025 basic standard deduction. The final 2026 deduction remains unconfirmed. Excludes special exemptions, charitable adjustments and credits."
+      ],
+      "worksheetDeduction": {
+        "year": 2025,
+        "amounts": {
+          "single": 15750,
+          "mfj": 31500,
+          "hoh": 23625
+        }
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "estimate"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.ncdor.gov/individual-estimated-income-tax/open",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "NC",
+    "name": "North Carolina",
+    "slug": "north-carolina",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0399,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 12750,
+        "mfj": 25500,
+        "hoh": 19125
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

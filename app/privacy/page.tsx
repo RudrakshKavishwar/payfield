@@ -1,0 +1,38 @@
+import { SITE_NAME } from "@/lib/site-config";
+import { meta } from "@/lib/seo/site";
+import { Page } from "@/components/Page";
+const path = "/privacy",
+  title = "Privacy policy";
+export const metadata = meta(
+  path,
+  title,
+  "Read what happens to web requests and email messages when you visit " +
+    SITE_NAME +
+    " or contact us.",
+);
+export default function Info() {
+  return (
+    <Page path={path} title={title}>
+      <p>
+        You can read this site without an account. No advertising scripts run.
+        Where optional Plausible analytics are offered, the script loads only
+        after you allow page statistics. Plausible receives page addresses and
+        browser information. We do not send calculator inputs as events.
+        Declining has no effect on tools. Reload to reset your choice and stop
+        future analytics.
+      </p>
+      <h2>Web requests</h2>
+      <p>
+        Serving a page sends technical details such as your IP address, browser
+        information and requested URL to the hosting provider. The provider may
+        log requests for operation and security. Linked government websites have
+        their own privacy policies.
+      </p>
+      <p>
+        Email includes your address and whatever you choose to send. We use it
+        to handle your request. <a href="/contact">Contact us</a> to ask about a
+        message or request its deletion.
+      </p>
+    </Page>
+  );
+}

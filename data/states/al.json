@@ -1,0 +1,116 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/?3959a8b4_page=1",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "AL",
+    "name": "Alabama",
+    "slug": "alabama",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 500,
+            "rate": 0.02
+          },
+          {
+            "from": 500,
+            "to": 3000,
+            "rate": 0.04
+          },
+          {
+            "from": 3000,
+            "to": null,
+            "rate": 0.05
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 1000,
+            "rate": 0.02
+          },
+          {
+            "from": 1000,
+            "to": 6000,
+            "rate": 0.04
+          },
+          {
+            "from": 6000,
+            "to": null,
+            "rate": 0.05
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 500,
+            "rate": 0.02
+          },
+          {
+            "from": 500,
+            "to": 3000,
+            "rate": 0.04
+          },
+          {
+            "from": 3000,
+            "to": null,
+            "rate": 0.05
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3000,
+        "mfj": 8500,
+        "hoh": 5200
+      },
+      "personalExemption": 1500,
+      "notes": [
+        "Includes the sliding deduction and subtracts modeled federal income tax after credits, assuming it is accrued and paid. Excludes dependent exemptions."
+      ],
+      "exemptions": {
+        "single": 1500,
+        "mfj": 3000,
+        "hoh": 3000
+      },
+      "phase": {
+        "kind": "step",
+        "start": {
+          "single": 26000,
+          "mfj": 26000,
+          "hoh": 26000
+        },
+        "width": 500,
+        "drop": {
+          "single": 25,
+          "mfj": 175,
+          "hoh": 135
+        },
+        "floor": {
+          "single": 2500,
+          "mfj": 5000,
+          "hoh": 2500
+        }
+      },
+      "federalOffset": {
+        "method": "net"
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

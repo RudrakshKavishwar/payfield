@@ -1,0 +1,208 @@
+import { readFileSync, readdirSync } from "node:fs";
+const states = readdirSync("data/states")
+  .filter((f) => f.endsWith(".json"))
+  .map((f) => JSON.parse(readFileSync("data/states/" + f, "utf8")));
+import { guides } from "../../lib/guides";
+import { slugs } from "../../lib/tools";
+import { test, expect } from "@playwright/test";
+test("all pages expose distinct metadata and usable layouts", async ({
+  page,
+}) => {
+  test.setTimeout(90000);
+  const errors: string[] = [];
+  page.on("console", (m) => {
+    if (m.type() === "error") errors.push(m.text());
+  });
+  page.on("pageerror", (e) => errors.push(e.message));
+  const seen = new Set<string>();
+  for (const path of [
+    "/",
+    "/about",
+    "/data-status",
+    "/guides",
+    ...guides.map(([slug]) => "/guides/" + slug),
+    "/contact",
+    "/privacy",
+    "/terms",
+    "/disclaimer",
+    "/take-home-pay",
+    "/salary-needed-to-rent",
+    "/cost-of-living",
+    "/take-home-pay/california",
+    "/take-home-pay/new-mexico",
+    ...[
+      "arizona",
+      "arkansas",
+      "delaware",
+      "hawaii",
+      "ohio",
+      "maryland",
+      "kentucky",
+    ].map((state) => "/take-home-pay/" + state),
+    "/take-home-pay/idaho",
+    "/take-home-pay/wyoming",
+    "/salary-needed-to-rent/los-angeles-ca",
+    "/cost-of-living/austin-tx-vs-denver-co",
+    ...slugs.map((slug) => "/calculators/" + slug),
+  ]) {
+    expect(
+      (await page.goto(path, { waitUntil: "networkidle" }))?.ok(),
+    ).toBeTruthy();
+    await expect(page.locator("h1")).toHaveCount(1);
+    if (path === "/") {
+      await expect(page.locator(".hero + p")).toHaveText("For US taxpayers");
+    } else if (
+      path.startsWith("/take-home-pay/") ||
+      path === "/calculators/paycheck" ||
+      path === "/calculators/salary-after-tax-by-state"
+    ) {
+      await expect(
+        page.locator(".inputs").getByText("For US taxpayers", { exact: true }),
+      ).toBeVisible();
+    }
+    for (const entry of [
+      await page.title(),
+      await page.locator("h1").innerText(),
+      await page.locator("meta[name=description]").getAttribute("content"),
+    ]) {
+      expect(entry).toBeTruthy();
+      expect(seen.has(entry!)).toBe(false);
+      seen.add(entry!);
+    }
+    const canonical = await page
+      .locator("link[rel=canonical]")
+      .getAttribute("href");
+    expect(new URL(canonical!).href).toBe(
+      new URL(path, process.env.SITE_URL || "https://payfield.example").href,
+    );
+    expect(
+      JSON.parse(
+        await page
+          .locator('script[type="application/ld+json"]')
+          .first()
+          .innerText(),
+      ).dateModified,
+    ).toBeTruthy();
+    await expect(page.locator("time")).toBeVisible();
+    await expect(page.locator("#sources a").first()).toBeVisible();
+    await expect(
+      page.getByText(
+        "For informational purposes only. Not financial or tax advice.",
+      ),
+    ).toBeVisible();
+    await expect(page.locator("#before-sources")).toHaveCount(0);
+    if (path.startsWith("/take-home-pay/")) {
+      await expect(page.locator("#figures tbody tr")).toHaveCount(10);
+      await expect(page.locator("#figures")).not.toContainText("Before state");
+      await expect(page.locator(".results dd").first()).toBeVisible();
+    }
+    if (path === "/take-home-pay/california") {
+      const state = page
+        .locator("select")
+        .filter({ has: page.locator("option[value=CA]") });
+      await expect(state).toHaveValue("CA");
+      await state.selectOption("ID");
+      await expect(page.locator(".inputs")).toContainText("Final 2026 figures");
+      await state.selectOption("FL");
+      await expect(page.locator(".inputs")).not.toContainText(
+        "Final 2026 figures",
+      );
+      await page.getByRole("button", { name: "Reset" }).click();
+      await expect(state).toHaveValue("CA");
+      await expect(page.locator("#figures tbody tr")).toHaveCount(10);
+    }
+
+    if (path === "/salary-needed-to-rent/los-angeles-ca")
+      await expect(page.locator("#figures")).toContainText("$2,328.00");
+    if (path === "/cost-of-living/austin-tx-vs-denver-co")
+      await expect(page.locator("#figures tbody tr")).toHaveCount(6);
+    if (path.startsWith("/calculators/")) {
+      await expect(page.locator(".results")).toBeVisible();
+      await expect(page.locator(".reading details.faq-item")).toHaveCount(5);
+      const graph = JSON.parse(
+        await page
+          .locator('script[type="application/ld+json"]')
+          .last()
+          .innerText(),
+      )["@graph"];
+      expect(graph.map((x: { "@type": string }) => x["@type"])).toEqual([
+        "SoftwareApplication",
+        "FAQPage",
+        "BreadcrumbList",
+      ]);
+      if (path.endsWith("/paycheck")) {
+        await page.getByLabel("Annual gross pay ($)").fill("0");
+        await expect(page.locator("dd").first()).toHaveText("$0.00");
+        await page.getByLabel("Annual gross pay ($)").fill("-1");
+        await expect(
+          page.locator(".workspace").getByRole("alert"),
+        ).toBeVisible();
+        await page.getByRole("button", { name: "Reset" }).click();
+      }
+      if (path.endsWith("/salary-after-tax-by-state")) {
+        await page.getByLabel("Sort by").selectOption("name");
+        await page.getByLabel("Order").selectOption("asc");
+        await expect(page.locator("tbody tr")).toHaveCount(51);
+        await expect(page.locator("tbody th").first()).toContainText("Alabama");
+        await expect(
+          page.getByText("Complete missing states from worksheets"),
+        ).toHaveCount(0);
+        await expect(
+          page.locator("tbody tr").filter({ hasText: "Wyoming" }),
+        ).toContainText("$0.00");
+        await expect(
+          page.locator("tbody tr").filter({ hasText: "Idaho" }),
+        ).toContainText("CPI-U");
+      }
+      if (path.endsWith("/mortgage")) {
+        await page.getByText("Monthly amortization").click();
+        await expect(page.locator("tbody tr")).toHaveCount(360);
+      }
+    }
+    if (path === "/data-status")
+      await expect(page.locator("tbody tr")).toHaveCount(59);
+    if (path.startsWith("/guides/"))
+      await expect(page.locator('.byline a[href="/about"]')).toBeVisible();
+    if (path === "/contact")
+      await expect(page.locator('a[href^="mailto:"]')).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
+  expect(errors).toEqual([]);
+});
+
+test("provisional states stay out of search", async ({ page, request }) => {
+  const xml = await (await request.get("/sitemap.xml")).text();
+  for (const { data, taxYear } of states) {
+    if (data.confidence === "complete") continue;
+    const path = "/take-home-pay/" + data.slug;
+    expect(xml).not.toContain(path + "<");
+    await page.goto(path);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+      "content",
+      /noindex/,
+    );
+    await expect(page.locator(".inputs")).toContainText(
+      "Estimate. Final " + taxYear + " figures not yet published/verified",
+    );
+  }
+});
+test("missing pages and privacy defaults", async ({ page }) => {
+  const response = await page.goto("/no-such-route");
+  expect(response?.status()).toBe(404);
+  expect(response?.headers()["content-security-policy"]).toContain(
+    "frame-ancestors 'none'",
+  );
+  await expect(page.locator('a[href="/calculators/paycheck"]')).toBeVisible();
+  await expect(page.locator('script[src*="plausible.io"]')).toHaveCount(0);
+  if (process.env.PLAUSIBLE_SCRIPT_ID) {
+    await page.route("https://plausible.io/**", (r) =>
+      r.fulfill({ contentType: "application/javascript", body: "" }),
+    );
+    await page.getByRole("button", { name: "Allow analytics" }).click();
+    await expect(page.locator('script[src*="plausible.io"]')).toHaveCount(1);
+  }
+});

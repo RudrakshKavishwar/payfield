@@ -1,0 +1,79 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.dor.ms.gov/general-information",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "MS",
+    "name": "Mississippi",
+    "slug": "mississippi",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0
+          },
+          {
+            "from": 10000,
+            "to": null,
+            "rate": 0.04
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0
+          },
+          {
+            "from": 10000,
+            "to": null,
+            "rate": 0.04
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0
+          },
+          {
+            "from": 10000,
+            "to": null,
+            "rate": 0.04
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2300,
+        "mfj": 4600,
+        "hoh": 3400
+      },
+      "personalExemption": 6000,
+      "exemptions": {
+        "single": 6000,
+        "mfj": 12000,
+        "hoh": 8000
+      },
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

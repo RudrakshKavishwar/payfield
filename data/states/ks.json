@@ -1,0 +1,80 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.ksrevenue.gov/incomebook26.html",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "KS",
+    "name": "Kansas",
+    "slug": "kansas",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 23000,
+            "rate": 0.052
+          },
+          {
+            "from": 23000,
+            "to": null,
+            "rate": 0.0558
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 46000,
+            "rate": 0.052
+          },
+          {
+            "from": 46000,
+            "to": null,
+            "rate": 0.0558
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 23000,
+            "rate": 0.052
+          },
+          {
+            "from": 23000,
+            "to": null,
+            "rate": 0.0558
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3605,
+        "mfj": 8240,
+        "hoh": 6180
+      },
+      "personalExemption": 9160,
+      "exemptions": {
+        "single": 9160,
+        "mfj": 18320,
+        "hoh": 9160
+      },
+      "notes": [
+        "Includes a basic exemption for each eligible dependent."
+      ],
+      "dependent": 2320
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

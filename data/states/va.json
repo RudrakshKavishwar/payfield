@@ -1,0 +1,123 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "VA",
+    "name": "Virginia",
+    "slug": "virginia",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 3000,
+            "rate": 0.02
+          },
+          {
+            "from": 3000,
+            "to": 5000,
+            "rate": 0.03
+          },
+          {
+            "from": 5000,
+            "to": 17000,
+            "rate": 0.05
+          },
+          {
+            "from": 17000,
+            "to": null,
+            "rate": 0.0575
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 3000,
+            "rate": 0.02
+          },
+          {
+            "from": 3000,
+            "to": 5000,
+            "rate": 0.03
+          },
+          {
+            "from": 5000,
+            "to": 17000,
+            "rate": 0.05
+          },
+          {
+            "from": 17000,
+            "to": null,
+            "rate": 0.0575
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 3000,
+            "rate": 0.02
+          },
+          {
+            "from": 3000,
+            "to": 5000,
+            "rate": 0.03
+          },
+          {
+            "from": 5000,
+            "to": 17000,
+            "rate": 0.05
+          },
+          {
+            "from": 17000,
+            "to": null,
+            "rate": 0.0575
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8750,
+        "mfj": 17500,
+        "hoh": 8750
+      },
+      "personalExemption": 930,
+      "exemptions": {
+        "single": 930,
+        "mfj": 1860,
+        "hoh": 930
+      },
+      "notes": [
+        "Includes the filing threshold. Excludes credits and age deductions."
+      ],
+      "noTax": {
+        "single": {
+          "limit": 11950,
+          "inclusive": false
+        },
+        "mfj": {
+          "limit": 23900,
+          "inclusive": false
+        },
+        "hoh": {
+          "limit": 11950,
+          "inclusive": false
+        }
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

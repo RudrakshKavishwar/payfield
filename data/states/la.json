@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.louisiana.gov/individuals/general-resources/individual-income-tax/",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "LA",
+    "name": "Louisiana",
+    "slug": "louisiana",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.03,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 12838,
+        "mfj": 25676,
+        "hoh": 25676
+      },
+      "personalExemption": null,
+      "notes": [
+        "Includes the 2026 inflation-adjusted standard deduction."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

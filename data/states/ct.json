@@ -1,0 +1,253 @@
+{
+  "taxYear": 2026,
+  "source": "https://portal.ct.gov/-/media/drs/forms/2026/income/ct-1040-tcs_1226.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "CT",
+    "name": "Connecticut",
+    "slug": "connecticut",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0.02
+          },
+          {
+            "from": 10000,
+            "to": 50000,
+            "rate": 0.045
+          },
+          {
+            "from": 50000,
+            "to": 100000,
+            "rate": 0.055
+          },
+          {
+            "from": 100000,
+            "to": 200000,
+            "rate": 0.06
+          },
+          {
+            "from": 200000,
+            "to": 250000,
+            "rate": 0.065
+          },
+          {
+            "from": 250000,
+            "to": 500000,
+            "rate": 0.069
+          },
+          {
+            "from": 500000,
+            "to": null,
+            "rate": 0.0699
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 20000,
+            "rate": 0.02
+          },
+          {
+            "from": 20000,
+            "to": 100000,
+            "rate": 0.045
+          },
+          {
+            "from": 100000,
+            "to": 200000,
+            "rate": 0.055
+          },
+          {
+            "from": 200000,
+            "to": 400000,
+            "rate": 0.06
+          },
+          {
+            "from": 400000,
+            "to": 500000,
+            "rate": 0.065
+          },
+          {
+            "from": 500000,
+            "to": 1000000,
+            "rate": 0.069
+          },
+          {
+            "from": 1000000,
+            "to": null,
+            "rate": 0.0699
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 16000,
+            "rate": 0.02
+          },
+          {
+            "from": 16000,
+            "to": 80000,
+            "rate": 0.045
+          },
+          {
+            "from": 80000,
+            "to": 160000,
+            "rate": 0.055
+          },
+          {
+            "from": 160000,
+            "to": 320000,
+            "rate": 0.06
+          },
+          {
+            "from": 320000,
+            "to": 400000,
+            "rate": 0.065
+          },
+          {
+            "from": 400000,
+            "to": 800000,
+            "rate": 0.069
+          },
+          {
+            "from": 800000,
+            "to": null,
+            "rate": 0.0699
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "mfj": 0,
+        "hoh": 0
+      },
+      "personalExemption": 15000,
+      "notes": [
+        "Includes the exemption phaseout, rate add-back and tax recapture from Tables A through D. Excludes personal tax credits."
+      ],
+      "exemptions": {
+        "single": 15000,
+        "mfj": 24000,
+        "hoh": 19000
+      },
+      "phase": {
+        "kind": "exemption",
+        "start": {
+          "single": 30000,
+          "mfj": 48000,
+          "hoh": 38000
+        },
+        "width": 1000,
+        "drop": {
+          "single": 1000,
+          "mfj": 1000,
+          "hoh": 1000
+        },
+        "floor": {
+          "single": 0,
+          "mfj": 0,
+          "hoh": 0
+        }
+      },
+      "addbacks": {
+        "single": [
+          {
+            "start": 56500,
+            "width": 5000,
+            "by": 25,
+            "cap": 250
+          },
+          {
+            "start": 105000,
+            "width": 5000,
+            "by": 25,
+            "cap": 250
+          },
+          {
+            "start": 200000,
+            "width": 5000,
+            "by": 90,
+            "cap": 2700
+          },
+          {
+            "start": 500000,
+            "width": 5000,
+            "by": 50,
+            "cap": 450
+          }
+        ],
+        "mfj": [
+          {
+            "start": 100500,
+            "width": 5000,
+            "by": 50,
+            "cap": 500
+          },
+          {
+            "start": 210000,
+            "width": 10000,
+            "by": 50,
+            "cap": 500
+          },
+          {
+            "start": 400000,
+            "width": 10000,
+            "by": 180,
+            "cap": 5400
+          },
+          {
+            "start": 1000000,
+            "width": 10000,
+            "by": 100,
+            "cap": 900
+          }
+        ],
+        "hoh": [
+          {
+            "start": 78500,
+            "width": 4000,
+            "by": 40,
+            "cap": 400
+          },
+          {
+            "start": 168000,
+            "width": 8000,
+            "by": 40,
+            "cap": 400
+          },
+          {
+            "start": 320000,
+            "width": 8000,
+            "by": 140,
+            "cap": 4200
+          },
+          {
+            "start": 800000,
+            "width": 8000,
+            "by": 80,
+            "cap": 720
+          }
+        ]
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

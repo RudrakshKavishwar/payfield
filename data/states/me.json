@@ -1,0 +1,140 @@
+{
+  "taxYear": 2026,
+  "source": "https://www1.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "ME",
+    "name": "Maine",
+    "slug": "maine",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 27400,
+            "rate": 0.058,
+            "baseTax": 0
+          },
+          {
+            "from": 27400,
+            "to": 64850,
+            "rate": 0.0675,
+            "baseTax": 1589
+          },
+          {
+            "from": 64850,
+            "to": null,
+            "rate": 0.0715,
+            "baseTax": 4117
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 54850,
+            "rate": 0.058,
+            "baseTax": 0
+          },
+          {
+            "from": 54850,
+            "to": 129750,
+            "rate": 0.0675,
+            "baseTax": 3181
+          },
+          {
+            "from": 129750,
+            "to": null,
+            "rate": 0.0715,
+            "baseTax": 8237
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 41100,
+            "rate": 0.058,
+            "baseTax": 0
+          },
+          {
+            "from": 41100,
+            "to": 97300,
+            "rate": 0.0675,
+            "baseTax": 2384
+          },
+          {
+            "from": 97300,
+            "to": null,
+            "rate": 0.0715,
+            "baseTax": 6178
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15700,
+        "mfj": 31400,
+        "hoh": 23550
+      },
+      "personalExemption": 5300,
+      "exemptions": {
+        "single": 5300,
+        "mfj": 10600,
+        "hoh": 5300
+      },
+      "notes": [
+        "Includes the income surcharge and both allowance phaseouts. Uses the published base amounts at each band."
+      ],
+      "deductionTaper": {
+        "single": {
+          "start": 102250,
+          "width": 75000
+        },
+        "mfj": {
+          "start": 204550,
+          "width": 150000
+        },
+        "hoh": {
+          "start": 153400,
+          "width": 112500
+        }
+      },
+      "exemptionTaper": {
+        "single": {
+          "start": 341000,
+          "width": 125000
+        },
+        "mfj": {
+          "start": 409150,
+          "width": 125000
+        },
+        "hoh": {
+          "start": 375050,
+          "width": 125000
+        }
+      },
+      "computation": "lowerInclusive",
+      "surchargeByStatus": {
+        "above": {
+          "single": 1000000,
+          "mfj": 1500000,
+          "hoh": 1500000
+        },
+        "rate": 0.02
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

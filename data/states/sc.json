@@ -1,0 +1,88 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4216.htm",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "SC",
+    "name": "South Carolina",
+    "slug": "south-carolina",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 30000,
+            "rate": 0.0199
+          },
+          {
+            "from": 30000,
+            "to": null,
+            "rate": 0.0521
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 30000,
+            "rate": 0.0199
+          },
+          {
+            "from": 30000,
+            "to": null,
+            "rate": 0.0521
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 30000,
+            "rate": 0.0199
+          },
+          {
+            "from": 30000,
+            "to": null,
+            "rate": 0.0521
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15000,
+        "mfj": 30000,
+        "hoh": 22500
+      },
+      "personalExemption": null,
+      "notes": [
+        "The South Carolina income-adjusted deduction falls proportionally with federal AGI until it reaches zero."
+      ],
+      "deductionTaper": {
+        "single": {
+          "start": 40000,
+          "width": 55000
+        },
+        "mfj": {
+          "start": 80000,
+          "width": 110000
+        },
+        "hoh": {
+          "start": 60000,
+          "width": 82500
+        }
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

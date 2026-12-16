@@ -1,0 +1,74 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.mt.gov/news/recent-news/HB-337",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "MT",
+    "name": "Montana",
+    "slug": "montana",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "federal",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 47500,
+            "rate": 0.047
+          },
+          {
+            "from": 47500,
+            "to": null,
+            "rate": 0.0565
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 95000,
+            "rate": 0.047
+          },
+          {
+            "from": 95000,
+            "to": null,
+            "rate": 0.0565
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 71250,
+            "rate": 0.047
+          },
+          {
+            "from": 71250,
+            "to": null,
+            "rate": 0.0565
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

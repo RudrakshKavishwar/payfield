@@ -1,0 +1,1161 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.bls.gov/oes/tables.htm",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "observationYear": 2025,
+    "cities": [
+      {
+        "name": "New York",
+        "slug": "new-york-ny",
+        "stateCode": "NY",
+        "population": null,
+        "metroSlug": "new-york-newark-jersey-city-ny-nj",
+        "area": "New York, NY HMFA",
+        "hudFmr": {
+          "studio": 2529,
+          "1br": 2655,
+          "2br": 2910,
+          "3br": 3644
+        },
+        "rppIndex": 113.75,
+        "employment": 9492000,
+        "annualMean": 86310,
+        "series": "OEUM003562000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Los Angeles",
+        "slug": "los-angeles-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "los-angeles-long-beach-anaheim-ca",
+        "area": "Los Angeles-Long Beach-Glendale, CA HMFA",
+        "hudFmr": {
+          "studio": 2079,
+          "1br": 2328,
+          "2br": 2903,
+          "3br": 3681
+        },
+        "rppIndex": 111.431,
+        "employment": 6271560,
+        "annualMean": 77270,
+        "series": "OEUM003108000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr.html",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Chicago",
+        "slug": "chicago-il",
+        "stateCode": "IL",
+        "population": null,
+        "metroSlug": "chicago-naperville-elgin-il-in",
+        "area": "Chicago-Joliet-Naperville, IL HMFA",
+        "hudFmr": {
+          "studio": 1480,
+          "1br": 1581,
+          "2br": 1781,
+          "3br": 2294
+        },
+        "rppIndex": 103.644,
+        "employment": 4513280,
+        "annualMean": 73380,
+        "series": "OEUM001698000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Dallas",
+        "slug": "dallas-tx",
+        "stateCode": "TX",
+        "population": null,
+        "metroSlug": "dallas-fort-worth-arlington-tx",
+        "area": "Dallas, TX HMFA",
+        "hudFmr": {
+          "studio": 1582,
+          "1br": 1648,
+          "2br": 1931,
+          "3br": 2431
+        },
+        "rppIndex": 102.69,
+        "employment": 4049800,
+        "annualMean": 70630,
+        "series": "OEUM001910000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Houston",
+        "slug": "houston-tx",
+        "stateCode": "TX",
+        "population": null,
+        "metroSlug": "houston-pasadena-the-woodlands-tx",
+        "area": "Houston-The Woodlands-Sugar Land, TX HMFA",
+        "hudFmr": {
+          "studio": 1280,
+          "1br": 1323,
+          "2br": 1573,
+          "3br": 2116
+        },
+        "rppIndex": 98.942,
+        "employment": 3289720,
+        "annualMean": 67610,
+        "series": "OEUM002642000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Washington",
+        "slug": "washington-dc",
+        "stateCode": "DC",
+        "population": null,
+        "metroSlug": "washington-arlington-alexandria-dc-va-md-wv",
+        "area": "Washington-Arlington-Alexandria, DC-VA-MD HMFA",
+        "hudFmr": {
+          "studio": 1953,
+          "1br": 2015,
+          "2br": 2246,
+          "3br": 2835
+        },
+        "rppIndex": 107.68,
+        "employment": 3136190,
+        "annualMean": 91930,
+        "series": "OEUM004790000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Philadelphia",
+        "slug": "philadelphia-pa",
+        "stateCode": "PA",
+        "population": null,
+        "metroSlug": "philadelphia-camden-wilmington-pa-nj-de-md",
+        "area": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD MSA",
+        "hudFmr": {
+          "studio": 1397,
+          "1br": 1520,
+          "2br": 1810,
+          "3br": 2170
+        },
+        "rppIndex": 102.124,
+        "employment": 2897830,
+        "annualMean": 71730,
+        "series": "OEUM003798000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Atlanta",
+        "slug": "atlanta-ga",
+        "stateCode": "GA",
+        "population": null,
+        "metroSlug": "atlanta-sandy-springs-roswell-ga",
+        "area": "Atlanta-Sandy Springs-Roswell, GA HMFA",
+        "hudFmr": {
+          "studio": 1585,
+          "1br": 1660,
+          "2br": 1820,
+          "3br": 2182
+        },
+        "rppIndex": 99.877,
+        "employment": 2889670,
+        "annualMean": 71900,
+        "series": "OEUM001206000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Miami",
+        "slug": "miami-fl",
+        "stateCode": "FL",
+        "population": null,
+        "metroSlug": "miami-fort-lauderdale-west-palm-beach-fl",
+        "area": "Miami-Miami Beach-Kendall, FL HMFA",
+        "hudFmr": {
+          "studio": 1828,
+          "1br": 1995,
+          "2br": 2436,
+          "3br": 3127
+        },
+        "rppIndex": 112.317,
+        "employment": 2819940,
+        "annualMean": 67190,
+        "series": "OEUM003310000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Boston",
+        "slug": "boston-ma",
+        "stateCode": "MA",
+        "population": null,
+        "metroSlug": "boston-cambridge-newton-ma-nh",
+        "area": "Boston-Cambridge-Quincy, MA-NH HMFA",
+        "hudFmr": {
+          "studio": 2359,
+          "1br": 2476,
+          "2br": 2941,
+          "3br": 3526
+        },
+        "rppIndex": 109.884,
+        "employment": 2703890,
+        "annualMean": 89620,
+        "series": "OEUM001446000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Phoenix",
+        "slug": "phoenix-az",
+        "stateCode": "AZ",
+        "population": null,
+        "metroSlug": "phoenix-mesa-chandler-az",
+        "area": "Phoenix-Mesa-Chandler, AZ MSA",
+        "hudFmr": {
+          "studio": 1457,
+          "1br": 1583,
+          "2br": 1839,
+          "3br": 2452
+        },
+        "rppIndex": 103.476,
+        "employment": 2375760,
+        "annualMean": 69630,
+        "series": "OEUM003806000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "San Francisco",
+        "slug": "san-francisco-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "san-francisco-oakland-fremont-ca",
+        "area": "San Francisco, CA HMFA",
+        "hudFmr": {
+          "studio": 2485,
+          "1br": 2977,
+          "2br": 3604,
+          "3br": 4604
+        },
+        "rppIndex": 116.511,
+        "employment": 2373920,
+        "annualMean": 100220,
+        "series": "OEUM004186000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Seattle",
+        "slug": "seattle-wa",
+        "stateCode": "WA",
+        "population": null,
+        "metroSlug": "seattle-tacoma-bellevue-wa",
+        "area": "Seattle-Bellevue, WA HMFA",
+        "hudFmr": {
+          "studio": 2074,
+          "1br": 2146,
+          "2br": 2501,
+          "3br": 3272
+        },
+        "rppIndex": 111.934,
+        "employment": 2086210,
+        "annualMean": 91790,
+        "series": "OEUM004266000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Minneapolis",
+        "slug": "minneapolis-mn",
+        "stateCode": "MN",
+        "population": null,
+        "metroSlug": "minneapolis-st-paul-bloomington-mn-wi",
+        "area": "Minneapolis-St. Paul-Bloomington, MN-WI HMFA",
+        "hudFmr": {
+          "studio": 1242,
+          "1br": 1405,
+          "2br": 1709,
+          "3br": 2262
+        },
+        "rppIndex": 105.332,
+        "employment": 1951650,
+        "annualMean": 74580,
+        "series": "OEUM003346000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Detroit",
+        "slug": "detroit-mi",
+        "stateCode": "MI",
+        "population": null,
+        "metroSlug": "detroit-warren-dearborn-mi",
+        "area": "Detroit-Warren-Livonia, MI HMFA",
+        "hudFmr": {
+          "studio": 1009,
+          "1br": 1122,
+          "2br": 1411,
+          "3br": 1724
+        },
+        "rppIndex": 98.645,
+        "employment": 1904530,
+        "annualMean": 69210,
+        "series": "OEUM001982000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Riverside",
+        "slug": "riverside-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "riverside-san-bernardino-ontario-ca",
+        "area": "Riverside-San Bernardino-Ontario, CA MSA",
+        "hudFmr": {
+          "studio": 1692,
+          "1br": 1777,
+          "2br": 2201,
+          "3br": 2912
+        },
+        "rppIndex": 107.802,
+        "employment": 1716760,
+        "annualMean": 65160,
+        "series": "OEUM004014000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Denver",
+        "slug": "denver-co",
+        "stateCode": "CO",
+        "population": null,
+        "metroSlug": "denver-aurora-centennial-co",
+        "area": "Denver-Aurora-Centennial, CO MSA",
+        "hudFmr": {
+          "studio": 1643,
+          "1br": 1754,
+          "2br": 2089,
+          "3br": 2734
+        },
+        "rppIndex": 105.158,
+        "employment": 1609350,
+        "annualMean": 81690,
+        "series": "OEUM001974000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "San Diego",
+        "slug": "san-diego-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "san-diego-chula-vista-carlsbad-ca",
+        "area": "San Diego-Chula Vista-Carlsbad, CA MSA",
+        "hudFmr": {
+          "studio": 2288,
+          "1br": 2459,
+          "2br": 3001,
+          "3br": 3998
+        },
+        "rppIndex": 113.288,
+        "employment": 1538060,
+        "annualMean": 79060,
+        "series": "OEUM004174000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Tampa",
+        "slug": "tampa-fl",
+        "stateCode": "FL",
+        "population": null,
+        "metroSlug": "tampa-st-petersburg-clearwater-fl",
+        "area": "Tampa-St. Petersburg-Clearwater, FL MSA",
+        "hudFmr": {
+          "studio": 1593,
+          "1br": 1696,
+          "2br": 1977,
+          "3br": 2527
+        },
+        "rppIndex": 103.428,
+        "employment": 1447120,
+        "annualMean": 66490,
+        "series": "OEUM004530000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Orlando",
+        "slug": "orlando-fl",
+        "stateCode": "FL",
+        "population": null,
+        "metroSlug": "orlando-kissimmee-sanford-fl",
+        "area": "Orlando-Kissimmee-Sanford, FL MSA",
+        "hudFmr": {
+          "studio": 1650,
+          "1br": 1731,
+          "2br": 1972,
+          "3br": 2476
+        },
+        "rppIndex": 99.232,
+        "employment": 1411730,
+        "annualMean": 61890,
+        "series": "OEUM003674000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Charlotte",
+        "slug": "charlotte-nc",
+        "stateCode": "NC",
+        "population": null,
+        "metroSlug": "charlotte-concord-gastonia-nc-sc",
+        "area": "Charlotte-Concord-Gastonia, NC-SC HMFA",
+        "hudFmr": {
+          "studio": 1469,
+          "1br": 1538,
+          "2br": 1686,
+          "3br": 2076
+        },
+        "rppIndex": 95.165,
+        "employment": 1358370,
+        "annualMean": 68900,
+        "series": "OEUM001674000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Baltimore",
+        "slug": "baltimore-md",
+        "stateCode": "MD",
+        "population": null,
+        "metroSlug": "baltimore-columbia-towson-md",
+        "area": "Baltimore-Columbia-Towson, MD MSA",
+        "hudFmr": {
+          "studio": 1362,
+          "1br": 1511,
+          "2br": 1857,
+          "3br": 2358
+        },
+        "rppIndex": 103.692,
+        "employment": 1356680,
+        "annualMean": 76370,
+        "series": "OEUM001258000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "St. Louis",
+        "slug": "st-louis-mo",
+        "stateCode": "MO",
+        "population": null,
+        "metroSlug": "st-louis-mo-il",
+        "area": "St. Louis, MO-IL HMFA",
+        "hudFmr": {
+          "studio": 955,
+          "1br": 995,
+          "2br": 1218,
+          "3br": 1568
+        },
+        "rppIndex": 93.623,
+        "employment": 1341320,
+        "annualMean": 66330,
+        "series": "OEUM004118000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Austin",
+        "slug": "austin-tx",
+        "stateCode": "TX",
+        "population": null,
+        "metroSlug": "austin-round-rock-san-marcos-tx",
+        "area": "Austin-Round Rock-San Marcos, TX MSA",
+        "hudFmr": {
+          "studio": 1474,
+          "1br": 1562,
+          "2br": 1852,
+          "3br": 2347
+        },
+        "rppIndex": 97.344,
+        "employment": 1293690,
+        "annualMean": 74580,
+        "series": "OEUM001242000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Portland",
+        "slug": "portland-or",
+        "stateCode": "OR",
+        "population": null,
+        "metroSlug": "portland-vancouver-hillsboro-or-wa",
+        "area": "Portland-Vancouver-Hillsboro, OR-WA MSA",
+        "hudFmr": {
+          "studio": 1570,
+          "1br": 1677,
+          "2br": 1922,
+          "3br": 2619
+        },
+        "rppIndex": 107.484,
+        "employment": 1208410,
+        "annualMean": 78430,
+        "series": "OEUM003890000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Las Vegas",
+        "slug": "las-vegas-nv",
+        "stateCode": "NV",
+        "population": null,
+        "metroSlug": "las-vegas-henderson-north-las-vegas-nv",
+        "area": "Las Vegas-Henderson-North Las Vegas, NV MSA",
+        "hudFmr": {
+          "studio": 1333,
+          "1br": 1478,
+          "2br": 1735,
+          "3br": 2413
+        },
+        "rppIndex": 101.701,
+        "employment": 1136960,
+        "annualMean": 60800,
+        "series": "OEUM002982000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "San Jose",
+        "slug": "san-jose-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "san-jose-sunnyvale-santa-clara-ca",
+        "area": "San Jose-Sunnyvale-Santa Clara, CA HMFA",
+        "hudFmr": {
+          "studio": 2621,
+          "1br": 2982,
+          "2br": 3483,
+          "3br": 4602
+        },
+        "rppIndex": 113.133,
+        "employment": 1134970,
+        "annualMean": 119230,
+        "series": "OEUM004194000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "San Antonio",
+        "slug": "san-antonio-tx",
+        "stateCode": "TX",
+        "population": null,
+        "metroSlug": "san-antonio-new-braunfels-tx",
+        "area": "San Antonio-New Braunfels, TX HMFA",
+        "hudFmr": {
+          "studio": 1077,
+          "1br": 1177,
+          "2br": 1426,
+          "3br": 1830
+        },
+        "rppIndex": 94.018,
+        "employment": 1126880,
+        "annualMean": 61140,
+        "series": "OEUM004170000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Pittsburgh",
+        "slug": "pittsburgh-pa",
+        "stateCode": "PA",
+        "population": null,
+        "metroSlug": "pittsburgh-pa",
+        "area": "Pittsburgh, PA HMFA",
+        "hudFmr": {
+          "studio": 1001,
+          "1br": 1077,
+          "2br": 1299,
+          "3br": 1661
+        },
+        "rppIndex": 95.178,
+        "employment": 1114490,
+        "annualMean": 65230,
+        "series": "OEUM003830000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Columbus",
+        "slug": "columbus-oh",
+        "stateCode": "OH",
+        "population": null,
+        "metroSlug": "columbus-oh",
+        "area": "Columbus, OH HMFA",
+        "hudFmr": {
+          "studio": 1111,
+          "1br": 1194,
+          "2br": 1430,
+          "3br": 1715
+        },
+        "rppIndex": 94.804,
+        "employment": 1105580,
+        "annualMean": 67270,
+        "series": "OEUM001814000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Indianapolis",
+        "slug": "indianapolis-in",
+        "stateCode": "IN",
+        "population": null,
+        "metroSlug": "indianapolis-carmel-greenwood-in",
+        "area": "Indianapolis-Carmel, IN HMFA",
+        "hudFmr": {
+          "studio": 1118,
+          "1br": 1267,
+          "2br": 1473,
+          "3br": 1907
+        },
+        "rppIndex": 94.603,
+        "employment": 1105170,
+        "annualMean": 65180,
+        "series": "OEUM002690000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Cincinnati",
+        "slug": "cincinnati-oh",
+        "stateCode": "OH",
+        "population": null,
+        "metroSlug": "cincinnati-oh-ky-in",
+        "area": "Cincinnati, OH-KY-IN HMFA",
+        "hudFmr": {
+          "studio": 958,
+          "1br": 1051,
+          "2br": 1353,
+          "3br": 1785
+        },
+        "rppIndex": 94.68,
+        "employment": 1101030,
+        "annualMean": 67370,
+        "series": "OEUM001714000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Nashville",
+        "slug": "nashville-tn",
+        "stateCode": "TN",
+        "population": null,
+        "metroSlug": "nashville-davidson-murfreesboro-franklin-tn",
+        "area": "Nashville-Davidson--Murfreesboro--Franklin, TN HMFA",
+        "hudFmr": {
+          "studio": 1507,
+          "1br": 1578,
+          "2br": 1730,
+          "3br": 2211
+        },
+        "rppIndex": 97.737,
+        "employment": 1099300,
+        "annualMean": 66390,
+        "series": "OEUM003498000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Kansas City",
+        "slug": "kansas-city-mo",
+        "stateCode": "MO",
+        "population": null,
+        "metroSlug": "kansas-city-mo-ks",
+        "area": "Kansas City, MO-KS HMFA",
+        "hudFmr": {
+          "studio": 1095,
+          "1br": 1197,
+          "2br": 1358,
+          "3br": 1769
+        },
+        "rppIndex": 94.172,
+        "employment": 1096110,
+        "annualMean": 66550,
+        "series": "OEUM002814000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Sacramento",
+        "slug": "sacramento-ca",
+        "stateCode": "CA",
+        "population": null,
+        "metroSlug": "sacramento-roseville-folsom-ca",
+        "area": "Sacramento--Roseville--Arden-Arcade, CA HMFA",
+        "hudFmr": {
+          "studio": 1748,
+          "1br": 1832,
+          "2br": 2255,
+          "3br": 3002
+        },
+        "rppIndex": 109.404,
+        "employment": 1080590,
+        "annualMean": 77150,
+        "series": "OEUM004090000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Cleveland",
+        "slug": "cleveland-oh",
+        "stateCode": "OH",
+        "population": null,
+        "metroSlug": "cleveland-oh",
+        "area": "Cleveland, OH HMFA",
+        "hudFmr": {
+          "studio": 933,
+          "1br": 1058,
+          "2br": 1279,
+          "3br": 1646
+        },
+        "rppIndex": 93.254,
+        "employment": 1031130,
+        "annualMean": 66310,
+        "series": "OEUM001741000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Salt Lake City",
+        "slug": "salt-lake-city-ut",
+        "stateCode": "UT",
+        "population": null,
+        "metroSlug": "salt-lake-city-murray-ut",
+        "area": "Salt Lake City, UT HMFA",
+        "hudFmr": {
+          "studio": 1259,
+          "1br": 1456,
+          "2br": 1747,
+          "3br": 2333
+        },
+        "rppIndex": 103.897,
+        "employment": 826210,
+        "annualMean": 71660,
+        "series": "OEUM004162000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Milwaukee",
+        "slug": "milwaukee-wi",
+        "stateCode": "WI",
+        "population": null,
+        "metroSlug": "milwaukee-waukesha-wi",
+        "area": "Milwaukee-Waukesha, WI MSA",
+        "hudFmr": {
+          "studio": 1027,
+          "1br": 1119,
+          "2br": 1338,
+          "3br": 1648
+        },
+        "rppIndex": 96.319,
+        "employment": 820780,
+        "annualMean": 67440,
+        "series": "OEUM003334000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Jacksonville",
+        "slug": "jacksonville-fl",
+        "stateCode": "FL",
+        "population": null,
+        "metroSlug": "jacksonville-fl",
+        "area": "Jacksonville, FL HMFA",
+        "hudFmr": {
+          "studio": 1355,
+          "1br": 1382,
+          "2br": 1658,
+          "3br": 2043
+        },
+        "rppIndex": 97.391,
+        "employment": 765930,
+        "annualMean": 65700,
+        "series": "OEUM002726000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Virginia Beach",
+        "slug": "virginia-beach-va",
+        "stateCode": "VA",
+        "population": null,
+        "metroSlug": "virginia-beach-chesapeake-norfolk-va-nc",
+        "area": "Virginia Beach-Norfolk-Newport News, VA-NC HMFA",
+        "hudFmr": {
+          "studio": 1492,
+          "1br": 1512,
+          "2br": 1713,
+          "3br": 2376
+        },
+        "rppIndex": 95.896,
+        "employment": 763060,
+        "annualMean": 64130,
+        "series": "OEUM004726000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Raleigh",
+        "slug": "raleigh-nc",
+        "stateCode": "NC",
+        "population": null,
+        "metroSlug": "raleigh-cary-nc",
+        "area": "Raleigh-Cary, NC MSA",
+        "hudFmr": {
+          "studio": 1524,
+          "1br": 1596,
+          "2br": 1750,
+          "3br": 2196
+        },
+        "rppIndex": 95.91,
+        "employment": 743120,
+        "annualMean": 70740,
+        "series": "OEUM003958000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Providence",
+        "slug": "providence-ri",
+        "stateCode": "RI",
+        "population": null,
+        "metroSlug": "providence-warwick-ri-ma",
+        "area": "Providence-Fall River, RI-MA HMFA",
+        "hudFmr": {
+          "studio": 1318,
+          "1br": 1402,
+          "2br": 1729,
+          "3br": 2087
+        },
+        "rppIndex": 101.421,
+        "employment": 714120,
+        "annualMean": 69290,
+        "series": "OEUM003930000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Louisville",
+        "slug": "louisville-ky",
+        "stateCode": "KY",
+        "population": null,
+        "metroSlug": "louisville-jefferson-county-ky-in",
+        "area": "Louisville, KY-IN HMFA",
+        "hudFmr": {
+          "studio": 966,
+          "1br": 1047,
+          "2br": 1272,
+          "3br": 1625
+        },
+        "rppIndex": 94.11,
+        "employment": 685190,
+        "annualMean": 62310,
+        "series": "OEUM003114000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Oklahoma City",
+        "slug": "oklahoma-city-ok",
+        "stateCode": "OK",
+        "population": null,
+        "metroSlug": "oklahoma-city-ok",
+        "area": "Oklahoma City, OK HMFA",
+        "hudFmr": {
+          "studio": 939,
+          "1br": 1017,
+          "2br": 1244,
+          "3br": 1675
+        },
+        "rppIndex": 89.772,
+        "employment": 677680,
+        "annualMean": 60330,
+        "series": "OEUM003642000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Richmond",
+        "slug": "richmond-va",
+        "stateCode": "VA",
+        "population": null,
+        "metroSlug": "richmond-va",
+        "area": "Richmond, VA HMFA",
+        "hudFmr": {
+          "studio": 1442,
+          "1br": 1507,
+          "2br": 1655,
+          "3br": 2072
+        },
+        "rppIndex": 95.701,
+        "employment": 660350,
+        "annualMean": 68400,
+        "series": "OEUM004006000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Memphis",
+        "slug": "memphis-tn",
+        "stateCode": "TN",
+        "population": null,
+        "metroSlug": "memphis-tn-ms-ar",
+        "area": "Memphis, TN-MS-AR HMFA",
+        "hudFmr": {
+          "studio": 1060,
+          "1br": 1154,
+          "2br": 1274,
+          "3br": 1683
+        },
+        "rppIndex": 93.434,
+        "employment": 611670,
+        "annualMean": 60240,
+        "series": "OEUM003282000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Hartford",
+        "slug": "hartford-ct",
+        "stateCode": "CT",
+        "population": null,
+        "metroSlug": "hartford-west-hartford-east-hartford-ct",
+        "area": "Hartford-West Hartford-East Hartford, CT MSA",
+        "hudFmr": {
+          "studio": 1286,
+          "1br": 1477,
+          "2br": 1865,
+          "3br": 2236
+        },
+        "rppIndex": 103.128,
+        "employment": 599770,
+        "annualMean": 76720,
+        "series": "OEUM002554000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Grand Rapids",
+        "slug": "grand-rapids-mi",
+        "stateCode": "MI",
+        "population": null,
+        "metroSlug": "grand-rapids-wyoming-kentwood-mi",
+        "area": "Grand Rapids-Wyoming, MI HMFA",
+        "hudFmr": {
+          "studio": 1232,
+          "1br": 1278,
+          "2br": 1531,
+          "3br": 1980
+        },
+        "rppIndex": 94.846,
+        "employment": 598260,
+        "annualMean": 60660,
+        "series": "OEUM002434000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Buffalo",
+        "slug": "buffalo-ny",
+        "stateCode": "NY",
+        "population": null,
+        "metroSlug": "buffalo-cheektowaga-ny",
+        "area": "Buffalo-Cheektowaga, NY MSA",
+        "hudFmr": {
+          "studio": 1105,
+          "1br": 1139,
+          "2br": 1343,
+          "3br": 1640
+        },
+        "rppIndex": 96.485,
+        "employment": 534550,
+        "annualMean": 66480,
+        "series": "OEUM001538000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      },
+      {
+        "name": "Birmingham",
+        "slug": "birmingham-al",
+        "stateCode": "AL",
+        "population": null,
+        "metroSlug": "birmingham-al",
+        "area": "Birmingham-Hoover, AL HMFA",
+        "hudFmr": {
+          "studio": 1024,
+          "1br": 1155,
+          "2br": 1266,
+          "3br": 1583
+        },
+        "rppIndex": 92.727,
+        "employment": 520290,
+        "annualMean": 60770,
+        "series": "OEUM001382000000000000004",
+        "sources": [
+          "https://www.huduser.gov/portal/datasets/fmr/fmr2026/FY2026_FMR_Schedule.pdf",
+          "https://www.bls.gov/oes/tables.htm",
+          "https://apps.bea.gov/regional/zip/MARPP.zip"
+        ]
+      }
+    ]
+  }
+}

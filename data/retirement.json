@@ -1,0 +1,9 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "employeeContributionLimit": 24500
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.colorado.gov/sites/default/files/documents/DR_0104EP_2026.pdf",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "CO",
+    "name": "Colorado",
+    "slug": "colorado",
+    "incomeTax": {
+      "type": "flat",
+      "base": "federal",
+      "flatRate": 0.044,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Federal taxable income before Colorado adjustments."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

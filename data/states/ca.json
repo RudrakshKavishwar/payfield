@@ -1,0 +1,211 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "CA",
+    "name": "California",
+    "slug": "california",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 11456,
+            "rate": 0.01,
+            "baseTax": 0
+          },
+          {
+            "from": 11456,
+            "to": 27157,
+            "rate": 0.02,
+            "baseTax": 114.56
+          },
+          {
+            "from": 27157,
+            "to": 42861,
+            "rate": 0.04,
+            "baseTax": 428.58
+          },
+          {
+            "from": 42861,
+            "to": 59498,
+            "rate": 0.06,
+            "baseTax": 1056.74
+          },
+          {
+            "from": 59498,
+            "to": 75197,
+            "rate": 0.08,
+            "baseTax": 2054.96
+          },
+          {
+            "from": 75197,
+            "to": 384109,
+            "rate": 0.093,
+            "baseTax": 3310.88
+          },
+          {
+            "from": 384109,
+            "to": 460927,
+            "rate": 0.103,
+            "baseTax": 32039.7
+          },
+          {
+            "from": 460927,
+            "to": 768213,
+            "rate": 0.113,
+            "baseTax": 39951.95
+          },
+          {
+            "from": 768213,
+            "to": null,
+            "rate": 0.123,
+            "baseTax": 74675.27
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 22912,
+            "rate": 0.01,
+            "baseTax": 0
+          },
+          {
+            "from": 22912,
+            "to": 54314,
+            "rate": 0.02,
+            "baseTax": 229.12
+          },
+          {
+            "from": 54314,
+            "to": 85722,
+            "rate": 0.04,
+            "baseTax": 857.16
+          },
+          {
+            "from": 85722,
+            "to": 118996,
+            "rate": 0.06,
+            "baseTax": 2113.48
+          },
+          {
+            "from": 118996,
+            "to": 150394,
+            "rate": 0.08,
+            "baseTax": 4109.92
+          },
+          {
+            "from": 150394,
+            "to": 768218,
+            "rate": 0.093,
+            "baseTax": 6621.76
+          },
+          {
+            "from": 768218,
+            "to": 921854,
+            "rate": 0.103,
+            "baseTax": 64079.39
+          },
+          {
+            "from": 921854,
+            "to": 1536426,
+            "rate": 0.113,
+            "baseTax": 79903.9
+          },
+          {
+            "from": 1536426,
+            "to": null,
+            "rate": 0.123,
+            "baseTax": 149350.54
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 22927,
+            "rate": 0.01,
+            "baseTax": 0
+          },
+          {
+            "from": 22927,
+            "to": 54316,
+            "rate": 0.02,
+            "baseTax": 229.27
+          },
+          {
+            "from": 54316,
+            "to": 70018,
+            "rate": 0.04,
+            "baseTax": 857.05
+          },
+          {
+            "from": 70018,
+            "to": 86654,
+            "rate": 0.06,
+            "baseTax": 1485.13
+          },
+          {
+            "from": 86654,
+            "to": 102356,
+            "rate": 0.08,
+            "baseTax": 2483.29
+          },
+          {
+            "from": 102356,
+            "to": 522385,
+            "rate": 0.093,
+            "baseTax": 3739.45
+          },
+          {
+            "from": 522385,
+            "to": 626864,
+            "rate": 0.103,
+            "baseTax": 42802.15
+          },
+          {
+            "from": 626864,
+            "to": 1044771,
+            "rate": 0.113,
+            "baseTax": 53563.49
+          },
+          {
+            "from": 1044771,
+            "to": null,
+            "rate": 0.123,
+            "baseTax": 100786.98
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 5900,
+        "mfj": 11800,
+        "hoh": 11800
+      },
+      "personalExemption": null,
+      "notes": [
+        "Includes the Behavioral Health Services Tax. Uses marginal schedules for estimates, so lower incomes can differ from the filing tax table. Excludes exemption credits."
+      ],
+      "surtax": {
+        "above": 1000000,
+        "rate": 0.01
+      },
+      "computation": "upperInclusive"
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

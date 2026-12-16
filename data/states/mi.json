@@ -1,0 +1,46 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "MI",
+    "name": "Michigan",
+    "slug": "michigan",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0425,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "mfj": 0,
+        "hoh": 0
+      },
+      "personalExemption": 5900,
+      "exemptions": {
+        "single": 5900,
+        "mfj": 11800,
+        "hoh": 5900
+      },
+      "notes": [
+        "Uses the basic personal allowance only."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

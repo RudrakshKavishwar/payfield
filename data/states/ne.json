@@ -1,0 +1,89 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "NE",
+    "name": "Nebraska",
+    "slug": "nebraska",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 4130,
+            "rate": 0.0246
+          },
+          {
+            "from": 4130,
+            "to": 24760,
+            "rate": 0.0351
+          },
+          {
+            "from": 24760,
+            "to": null,
+            "rate": 0.0455
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 8250,
+            "rate": 0.0246
+          },
+          {
+            "from": 8250,
+            "to": 49530,
+            "rate": 0.0351
+          },
+          {
+            "from": 49530,
+            "to": null,
+            "rate": 0.0455
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 7700,
+            "rate": 0.0246
+          },
+          {
+            "from": 7700,
+            "to": 39620,
+            "rate": 0.0351
+          },
+          {
+            "from": 39620,
+            "to": null,
+            "rate": 0.0455
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8850,
+        "mfj": 17700,
+        "hoh": 12950
+      },
+      "personalExemption": null,
+      "notes": [
+        "Basic standard deduction only. Excludes personal credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

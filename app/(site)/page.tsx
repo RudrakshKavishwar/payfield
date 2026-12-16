@@ -1,0 +1,169 @@
+import { guides } from "@/lib/guides";
+import { tools, slugs } from "@/lib/tools";
+import Link from "next/link";
+import { meta } from "@/lib/seo/site";
+import { Page } from "@/components/Page";
+const title = "Understand your paycheck.";
+export const metadata = meta(
+  "/",
+  title,
+  "Trace the path from gross pay to take-home pay with US federal income tax and payroll tax references for 2026.",
+);
+export default function Home() {
+  return (
+    <Page path="/" title={title}>
+      <section className="hero">
+        <div>
+          <small>US PAY GUIDE &nbsp; / &nbsp; 2026</small>
+          <h1>
+            Understand
+            <br />
+            your <em>paycheck.</em>
+          </h1>
+          <p>
+            Start with gross pay. See how income tax, payroll taxes and benefits
+            shape the amount that reaches your bank account.
+          </p>
+          <a className="button" href="#calculators">
+            Explore calculators <span>↓</span>
+          </a>
+        </div>
+        <svg aria-hidden="true" viewBox="0 0 480 380" fill="none">
+          <defs>
+            <pattern
+              id="dots"
+              width="16"
+              height="16"
+              patternUnits="userSpaceOnUse"
+            >
+              <circle cx="2" cy="2" r="1.4" fill="#73958a" />
+            </pattern>
+          </defs>
+          <circle cx="240" cy="190" r="176" fill="#d6eade" />
+          <path fill="url(#dots)" d="M22 116h430v166H22z" />
+          <g stroke="#103f37" strokeWidth="3" strokeLinejoin="round">
+            <rect
+              x="113"
+              y="61"
+              width="251"
+              height="273"
+              rx="15"
+              fill="#103f37"
+              transform="rotate(10 239 197)"
+            />
+            <g transform="rotate(-8 230 183)">
+              <rect
+                x="99"
+                y="44"
+                width="252"
+                height="285"
+                rx="13"
+                fill="#fffef8"
+              />
+              <path d="M123 110h205M123 256h205" strokeDasharray="6 6" />
+              <path
+                d="M125 78h89M125 144h63M125 173h87M125 203h50M125 286h92"
+                strokeWidth="11"
+              />
+              <path
+                d="M263 144h61M274 173h50M285 203h39"
+                stroke="#37a781"
+                strokeWidth="11"
+              />
+              <path d="M277 84V70m18 14V61m18 23V54" strokeWidth="9" />
+            </g>
+            <circle cx="346" cy="275" r="70" fill="#103f37" />
+            <circle cx="352" cy="268" r="70" fill="#ffbd48" />
+            <circle cx="352" cy="268" r="55" strokeWidth="2" />
+            <path
+              d="M373 246c-9-16-42-13-42 3 0 24 43 9 43 34 0 18-34 22-45 4m23-60v81"
+              strokeWidth="8"
+              strokeLinecap="round"
+            />
+            <path
+              d="M396 53q1 32 32 32-31 1-32 32-1-31-32-32 31 0 32-32ZM65 241q1 22 22 22-21 1-22 22-1-21-22-22 21 0 22-22Z"
+              fill="#ffbd48"
+            />
+          </g>
+        </svg>
+      </section>
+      <p className="mb-4 text-sm font-semibold">For US taxpayers</p>
+      <section id="calculators">
+        <h2>Financial calculators</h2>
+        <div className="toolgrid">
+          {slugs.map((k) => (
+            <Link prefetch={false} key={k} href={"/calculators/" + k}>
+              <strong>{tools[k][0]} &rarr;</strong>
+              <p>{tools[k][1]}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section id="locations">
+        <h2>Compare places</h2>
+        <div className="toolgrid">
+          <Link prefetch={false} href="/take-home-pay">
+            <strong>Pay by state &rarr;</strong>
+            <p>See what stays in your paycheck at ten salary levels.</p>
+          </Link>
+          <Link prefetch={false} href="/salary-needed-to-rent">
+            <strong>Rent by city &rarr;</strong>
+            <p>Check income targets for four sizes of home in 50 markets.</p>
+          </Link>
+          <Link prefetch={false} href="/cost-of-living">
+            <strong>Cost of living &rarr;</strong>
+            <p>Compare pay, rents and prices before a move.</p>
+          </Link>
+        </div>
+      </section>
+      <section>
+        <h2>Featured guides</h2>
+        <div className="toolgrid">
+          {guides.slice(0, 3).map(([slug, title, summary]) => (
+            <Link prefetch={false} href={"/guides/" + slug} key={slug}>
+              <strong>{title} &rarr;</strong>
+              <p>{summary}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section id="topics">
+        <h2>Where does your pay go?</h2>
+        <div className="grid gap-5 md:grid-cols-3">
+          {[
+            [
+              "Federal income tax",
+              "Your highest bracket applies only to the part of taxable income in that bracket. A deduction reduces the income subject to tax.",
+              "IRS tax tables",
+            ],
+            [
+              "Payroll taxes",
+              "Social Security has an annual wage ceiling. Medicare continues above that ceiling, so the two lines can change differently over the year.",
+              "SSA wage base",
+            ],
+            [
+              "Employee benefits",
+              "Two deductions can affect taxable wages differently. Check your pay stub for separate federal, Social Security and Medicare wage totals.",
+              "IRS employer guide",
+            ],
+          ].map(([heading, copy, label], i) => (
+            <section key={label}>
+              <small>0{i + 1}</small>
+              <h3>{heading}</h3>
+              <p>{copy}</p>
+              <a
+                href={
+                  [federal.source, fica.source, fica.data.medicareSource][i]
+                }
+              >
+                {label} ↗
+              </a>
+            </section>
+          ))}
+        </div>
+      </section>
+    </Page>
+  );
+}
+import federal from "@/data/federal.json";
+import fica from "@/data/fica.json";

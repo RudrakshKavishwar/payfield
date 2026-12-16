@@ -1,0 +1,123 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.vermont.gov/sites/tax/files/documents/IN-114-Instr-2026.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "VT",
+    "name": "Vermont",
+    "slug": "vermont",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 50750,
+            "rate": 0.0335,
+            "baseTax": 0
+          },
+          {
+            "from": 50750,
+            "to": 122850,
+            "rate": 0.066,
+            "baseTax": 1700
+          },
+          {
+            "from": 122850,
+            "to": 256300,
+            "rate": 0.076,
+            "baseTax": 6459
+          },
+          {
+            "from": 256300,
+            "to": null,
+            "rate": 0.0875,
+            "baseTax": 16601
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 84700,
+            "rate": 0.0335,
+            "baseTax": 0
+          },
+          {
+            "from": 84700,
+            "to": 204750,
+            "rate": 0.066,
+            "baseTax": 2837
+          },
+          {
+            "from": 204750,
+            "to": 312050,
+            "rate": 0.076,
+            "baseTax": 10761
+          },
+          {
+            "from": 312050,
+            "to": null,
+            "rate": 0.0875,
+            "baseTax": 18916
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 68000,
+            "rate": 0.0335,
+            "baseTax": 0
+          },
+          {
+            "from": 68000,
+            "to": 175500,
+            "rate": 0.066,
+            "baseTax": 2278
+          },
+          {
+            "from": 175500,
+            "to": 284150,
+            "rate": 0.076,
+            "baseTax": 9373
+          },
+          {
+            "from": 284150,
+            "to": null,
+            "rate": 0.0875,
+            "baseTax": 17630
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 7850,
+        "mfj": 15700,
+        "hoh": 11800
+      },
+      "personalExemption": 5400,
+      "notes": [
+        "Uses the preliminary 2026 IN-114 schedule with printed base taxes. Includes one exemption per eligible filer and qualifying dependent. Assumes no filer can be claimed by another taxpayer."
+      ],
+      "exemptions": {
+        "single": 5400,
+        "mfj": 10800,
+        "hoh": 5400
+      },
+      "dependent": 5400,
+      "computation": "upperInclusive"
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "estimate"
+  }
+}

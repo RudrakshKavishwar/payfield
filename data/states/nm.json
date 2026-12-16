@@ -1,0 +1,178 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.tax.newmexico.gov/forms-publications/",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "NM",
+    "name": "New Mexico",
+    "slug": "new-mexico",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "federal",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 5500,
+            "rate": 0.015,
+            "baseTax": 0
+          },
+          {
+            "from": 5500,
+            "to": 16500,
+            "rate": 0.032,
+            "baseTax": 82.5
+          },
+          {
+            "from": 16500,
+            "to": 33500,
+            "rate": 0.043,
+            "baseTax": 434.5
+          },
+          {
+            "from": 33500,
+            "to": 66500,
+            "rate": 0.047,
+            "baseTax": 1165.5
+          },
+          {
+            "from": 66500,
+            "to": 210000,
+            "rate": 0.049,
+            "baseTax": 2716.5
+          },
+          {
+            "from": 210000,
+            "to": null,
+            "rate": 0.059,
+            "baseTax": 9748
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 8000,
+            "rate": 0.015,
+            "baseTax": 0
+          },
+          {
+            "from": 8000,
+            "to": 25000,
+            "rate": 0.032,
+            "baseTax": 120
+          },
+          {
+            "from": 25000,
+            "to": 50000,
+            "rate": 0.043,
+            "baseTax": 664
+          },
+          {
+            "from": 50000,
+            "to": 100000,
+            "rate": 0.047,
+            "baseTax": 1739
+          },
+          {
+            "from": 100000,
+            "to": 315000,
+            "rate": 0.049,
+            "baseTax": 4089
+          },
+          {
+            "from": 315000,
+            "to": null,
+            "rate": 0.059,
+            "baseTax": 14624
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 8000,
+            "rate": 0.015,
+            "baseTax": 0
+          },
+          {
+            "from": 8000,
+            "to": 25000,
+            "rate": 0.032,
+            "baseTax": 120
+          },
+          {
+            "from": 25000,
+            "to": 50000,
+            "rate": 0.043,
+            "baseTax": 664
+          },
+          {
+            "from": 50000,
+            "to": 100000,
+            "rate": 0.047,
+            "baseTax": 1739
+          },
+          {
+            "from": 100000,
+            "to": 315000,
+            "rate": 0.049,
+            "baseTax": 4089
+          },
+          {
+            "from": 315000,
+            "to": null,
+            "rate": 0.059,
+            "baseTax": 14624
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": 2500,
+      "notes": [
+        "Uses the New Mexico Income Tax Act under Statutes with Regulations, sections 7-2-5.8, 7-2-7 and 7-2-39. Assumes adjusted wages equal federal AGI, the filer is independent and the federal personal exemption amount is zero. Includes the income-based exemption and qualifying dependent deduction. Uses statutory rates before credits. Filing lookup tables can differ."
+      ],
+      "computation": "upperInclusive",
+      "exemptionReduction": {
+        "single": {
+          "start": 20000,
+          "end": 36667,
+          "rate": 0.15
+        },
+        "mfj": {
+          "start": 30000,
+          "end": 55000,
+          "rate": 0.1
+        },
+        "hoh": {
+          "start": 30000,
+          "end": 55000,
+          "rate": 0.1
+        }
+      },
+      "additionalDependents": {
+        "skip": 1,
+        "amounts": {
+          "single": 0,
+          "mfj": 4000,
+          "hoh": 4000
+        }
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "NV",
+    "name": "Nevada",
+    "slug": "nevada",
+    "incomeTax": {
+      "type": "none",
+      "base": "wages",
+      "flatRate": null,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "No state tax on wages."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

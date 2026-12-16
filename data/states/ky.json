@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.ky.gov/Forms/740-ES%20Instructions%20%282025%29.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "KY",
+    "name": "Kentucky",
+    "slug": "kentucky",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.035,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 3360,
+        "mfj": 3360,
+        "hoh": 3360
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the 2026 estimated tax worksheet with one deduction per return. Separate returns on a combined form are outside this estimate."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

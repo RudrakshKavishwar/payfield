@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.utah.gov/forms-pubs-revisions/",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "UT",
+    "name": "Utah",
+    "slug": "utah",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0445,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "mfj": 0,
+        "hoh": 0
+      },
+      "personalExemption": null,
+      "notes": [
+        "Before the Utah taxpayer credit. Assumes no Utah additions or subtractions."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

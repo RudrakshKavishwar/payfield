@@ -1,0 +1,123 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "WI",
+    "name": "Wisconsin",
+    "slug": "wisconsin",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 15110,
+            "rate": 0.035
+          },
+          {
+            "from": 15110,
+            "to": 51950,
+            "rate": 0.044
+          },
+          {
+            "from": 51950,
+            "to": 332720,
+            "rate": 0.053
+          },
+          {
+            "from": 332720,
+            "to": null,
+            "rate": 0.0765
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 20150,
+            "rate": 0.035
+          },
+          {
+            "from": 20150,
+            "to": 69260,
+            "rate": 0.044
+          },
+          {
+            "from": 69260,
+            "to": 443630,
+            "rate": 0.053
+          },
+          {
+            "from": 443630,
+            "to": null,
+            "rate": 0.0765
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 15110,
+            "rate": 0.035
+          },
+          {
+            "from": 15110,
+            "to": 51950,
+            "rate": 0.044
+          },
+          {
+            "from": 51950,
+            "to": 332720,
+            "rate": 0.053
+          },
+          {
+            "from": 332720,
+            "to": null,
+            "rate": 0.0765
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 13960,
+        "mfj": 25840,
+        "hoh": 18030
+      },
+      "personalExemption": 700,
+      "notes": [
+        "Includes the sliding deduction and basic personal exemption."
+      ],
+      "exemptions": {
+        "single": 700,
+        "mfj": 1400,
+        "hoh": 700
+      },
+      "phase": {
+        "kind": "linear",
+        "start": {
+          "single": 20120,
+          "mfj": 29040,
+          "hoh": 20120
+        },
+        "rate": {
+          "single": 0.12,
+          "mfj": 0.19778,
+          "hoh": 0.22515
+        },
+        "switchAt": 58827
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

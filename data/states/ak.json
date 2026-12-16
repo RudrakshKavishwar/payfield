@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://treasury.dor.alaska.gov/docs/treasurydivisionlibraries/ambba/meeting-minutes/2025_05_15_ambba_packet.pdf",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "AK",
+    "name": "Alaska",
+    "slug": "alaska",
+    "incomeTax": {
+      "type": "none",
+      "base": "wages",
+      "flatRate": null,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "No state tax on wages."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

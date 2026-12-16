@@ -1,0 +1,4268 @@
+{
+  "taxYear": 2026,
+  "source": "https://apps.bea.gov/regional/zip/MARPP.zip",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "observationYear": 2025,
+    "cities": [
+      {
+        "slug": "abilene-tx",
+        "name": "Abilene, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 74.846,
+          "Utilities": 84.982,
+          "Other": 95.666
+        },
+        "rppIndex": 89.942
+      },
+      {
+        "slug": "akron-oh",
+        "name": "Akron, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 76.87,
+          "Utilities": 92.154,
+          "Other": 96.7
+        },
+        "rppIndex": 92.736
+      },
+      {
+        "slug": "albany-ga",
+        "name": "Albany, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 54.823,
+          "Utilities": 90.87,
+          "Other": 95.183
+        },
+        "rppIndex": 85.968
+      },
+      {
+        "slug": "albany-or",
+        "name": "Albany, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 101.264,
+          "Utilities": 101.301,
+          "Other": 103.869
+        },
+        "rppIndex": 103.978
+      },
+      {
+        "slug": "albany-schenectady-troy-ny",
+        "name": "Albany-Schenectady-Troy, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 103.314,
+          "Utilities": 134.648,
+          "Other": 98.555
+        },
+        "rppIndex": 100.476
+      },
+      {
+        "slug": "albuquerque-nm",
+        "name": "Albuquerque, NM",
+        "categories": {
+          "Goods": 97.486,
+          "Housing": 89.165,
+          "Utilities": 75.935,
+          "Other": 100.818
+        },
+        "rppIndex": 97.023
+      },
+      {
+        "slug": "alexandria-la",
+        "name": "Alexandria, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 53.842,
+          "Utilities": 74.007,
+          "Other": 94.999
+        },
+        "rppIndex": 85.202
+      },
+      {
+        "slug": "allentown-bethlehem-easton-pa-nj",
+        "name": "Allentown-Bethlehem-Easton, PA-NJ",
+        "categories": {
+          "Goods": 101.611,
+          "Housing": 105.402,
+          "Utilities": 108.936,
+          "Other": 98.249
+        },
+        "rppIndex": 100.593
+      },
+      {
+        "slug": "altoona-pa",
+        "name": "Altoona, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 54.869,
+          "Utilities": 108.53,
+          "Other": 98.231
+        },
+        "rppIndex": 89.625
+      },
+      {
+        "slug": "amarillo-tx",
+        "name": "Amarillo, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 78.785,
+          "Utilities": 87.203,
+          "Other": 95.666
+        },
+        "rppIndex": 91.279
+      },
+      {
+        "slug": "ames-ia",
+        "name": "Ames, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 69.156,
+          "Utilities": 80.969,
+          "Other": 96.856
+        },
+        "rppIndex": 90.676
+      },
+      {
+        "slug": "amherst-town-northampton-ma",
+        "name": "Amherst Town-Northampton, MA",
+        "categories": {
+          "Goods": 99.46,
+          "Housing": 97.0,
+          "Utilities": 153.834,
+          "Other": 99.054
+        },
+        "rppIndex": 99.778
+      },
+      {
+        "slug": "anchorage-ak",
+        "name": "Anchorage, AK",
+        "categories": {
+          "Goods": 114.398,
+          "Housing": 110.165,
+          "Utilities": 108.801,
+          "Other": 102.41
+        },
+        "rppIndex": 106.532
+      },
+      {
+        "slug": "ann-arbor-mi",
+        "name": "Ann Arbor, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 125.324,
+          "Utilities": 97.969,
+          "Other": 97.151
+        },
+        "rppIndex": 100.472
+      },
+      {
+        "slug": "anniston-oxford-al",
+        "name": "Anniston-Oxford, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 54.588,
+          "Utilities": 91.056,
+          "Other": 99.234
+        },
+        "rppIndex": 87.154
+      },
+      {
+        "slug": "appleton-wi",
+        "name": "Appleton, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 70.68,
+          "Utilities": 91.37,
+          "Other": 96.812
+        },
+        "rppIndex": 91.735
+      },
+      {
+        "slug": "asheville-nc",
+        "name": "Asheville, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 93.566,
+          "Utilities": 87.803,
+          "Other": 94.914
+        },
+        "rppIndex": 94.459
+      },
+      {
+        "slug": "athens-clarke-county-ga",
+        "name": "Athens-Clarke County, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 76.488,
+          "Utilities": 90.434,
+          "Other": 95.183
+        },
+        "rppIndex": 91.102
+      },
+      {
+        "slug": "atlanta-sandy-springs-roswell-ga",
+        "name": "Atlanta-Sandy Springs-Roswell, GA",
+        "categories": {
+          "Goods": 97.577,
+          "Housing": 110.998,
+          "Utilities": 91.684,
+          "Other": 98.485
+        },
+        "rppIndex": 99.877
+      },
+      {
+        "slug": "atlantic-city-hammonton-nj",
+        "name": "Atlantic City-Hammonton, NJ",
+        "categories": {
+          "Goods": 100.552,
+          "Housing": 98.64,
+          "Utilities": 113.172,
+          "Other": 98.372
+        },
+        "rppIndex": 99.354
+      },
+      {
+        "slug": "auburn-opelika-al",
+        "name": "Auburn-Opelika, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 62.174,
+          "Utilities": 88.987,
+          "Other": 99.234
+        },
+        "rppIndex": 89.14
+      },
+      {
+        "slug": "augusta-richmond-county-ga-sc",
+        "name": "Augusta-Richmond County, GA-SC",
+        "categories": {
+          "Goods": 94.438,
+          "Housing": 70.947,
+          "Utilities": 91.099,
+          "Other": 95.237
+        },
+        "rppIndex": 89.864
+      },
+      {
+        "slug": "austin-round-rock-san-marcos-tx",
+        "name": "Austin-Round Rock-San Marcos, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 120.402,
+          "Utilities": 85.579,
+          "Other": 95.666
+        },
+        "rppIndex": 97.344
+      },
+      {
+        "slug": "bakersfield-delano-ca",
+        "name": "Bakersfield-Delano, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 90.41,
+          "Utilities": 157.689,
+          "Other": 104.075
+        },
+        "rppIndex": 103.237
+      },
+      {
+        "slug": "baltimore-columbia-towson-md",
+        "name": "Baltimore-Columbia-Towson, MD",
+        "categories": {
+          "Goods": 102.145,
+          "Housing": 118.008,
+          "Utilities": 110.948,
+          "Other": 100.008
+        },
+        "rppIndex": 103.692
+      },
+      {
+        "slug": "bangor-me",
+        "name": "Bangor, ME",
+        "categories": {
+          "Goods": 98.863,
+          "Housing": 76.949,
+          "Utilities": 142.239,
+          "Other": 101.673
+        },
+        "rppIndex": 96.529
+      },
+      {
+        "slug": "barnstable-town-ma",
+        "name": "Barnstable Town, MA",
+        "categories": {
+          "Goods": 99.46,
+          "Housing": 89.983,
+          "Utilities": 160.426,
+          "Other": 99.054
+        },
+        "rppIndex": 98.159
+      },
+      {
+        "slug": "baton-rouge-la",
+        "name": "Baton Rouge, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 74.56,
+          "Utilities": 74.408,
+          "Other": 94.999
+        },
+        "rppIndex": 90.309
+      },
+      {
+        "slug": "battle-creek-mi",
+        "name": "Battle Creek, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 60.885,
+          "Utilities": 93.818,
+          "Other": 97.151
+        },
+        "rppIndex": 89.715
+      },
+      {
+        "slug": "bay-city-mi",
+        "name": "Bay City, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 66.643,
+          "Utilities": 94.327,
+          "Other": 97.151
+        },
+        "rppIndex": 91.231
+      },
+      {
+        "slug": "beaumont-port-arthur-tx",
+        "name": "Beaumont-Port Arthur, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 71.054,
+          "Utilities": 85.803,
+          "Other": 95.666
+        },
+        "rppIndex": 89.506
+      },
+      {
+        "slug": "beckley-wv",
+        "name": "Beckley, WV",
+        "categories": {
+          "Goods": 94.492,
+          "Housing": 52.376,
+          "Utilities": 90.398,
+          "Other": 95.495
+        },
+        "rppIndex": 86.472
+      },
+      {
+        "slug": "bellingham-wa",
+        "name": "Bellingham, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 112.949,
+          "Utilities": 99.514,
+          "Other": 103.537
+        },
+        "rppIndex": 105.644
+      },
+      {
+        "slug": "bend-or",
+        "name": "Bend, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 109.702,
+          "Utilities": 101.037,
+          "Other": 103.869
+        },
+        "rppIndex": 105.488
+      },
+      {
+        "slug": "billings-mt",
+        "name": "Billings, MT",
+        "categories": {
+          "Goods": 98.587,
+          "Housing": 78.058,
+          "Utilities": 70.32,
+          "Other": 101.677
+        },
+        "rppIndex": 95.871
+      },
+      {
+        "slug": "binghamton-ny",
+        "name": "Binghamton, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 69.817,
+          "Utilities": 130.63,
+          "Other": 98.555
+        },
+        "rppIndex": 93.593
+      },
+      {
+        "slug": "birmingham-al",
+        "name": "Birmingham, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 71.489,
+          "Utilities": 89.285,
+          "Other": 99.234
+        },
+        "rppIndex": 92.727
+      },
+      {
+        "slug": "bismarck-nd",
+        "name": "Bismarck, ND",
+        "categories": {
+          "Goods": 95.146,
+          "Housing": 83.944,
+          "Utilities": 75.434,
+          "Other": 96.349
+        },
+        "rppIndex": 93.615
+      },
+      {
+        "slug": "blacksburg-christiansburg-radford-va",
+        "name": "Blacksburg-Christiansburg-Radford, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 74.319,
+          "Utilities": 90.296,
+          "Other": 95.245
+        },
+        "rppIndex": 90.821
+      },
+      {
+        "slug": "bloomington-il",
+        "name": "Bloomington, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 74.782,
+          "Utilities": 89.03,
+          "Other": 97.153
+        },
+        "rppIndex": 92.758
+      },
+      {
+        "slug": "bloomington-in",
+        "name": "Bloomington, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 85.945,
+          "Utilities": 86.973,
+          "Other": 96.312
+        },
+        "rppIndex": 94.062
+      },
+      {
+        "slug": "boise-city-id",
+        "name": "Boise City, ID",
+        "categories": {
+          "Goods": 99.305,
+          "Housing": 105.685,
+          "Utilities": 66.431,
+          "Other": 101.528
+        },
+        "rppIndex": 100.431
+      },
+      {
+        "slug": "boston-cambridge-newton-ma-nh",
+        "name": "Boston-Cambridge-Newton, MA-NH",
+        "categories": {
+          "Goods": 102.602,
+          "Housing": 148.235,
+          "Utilities": 155.479,
+          "Other": 104.791
+        },
+        "rppIndex": 109.884
+      },
+      {
+        "slug": "boulder-co",
+        "name": "Boulder, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 157.432,
+          "Utilities": 80.681,
+          "Other": 102.139
+        },
+        "rppIndex": 107.026
+      },
+      {
+        "slug": "bowling-green-ky",
+        "name": "Bowling Green, KY",
+        "categories": {
+          "Goods": 96.237,
+          "Housing": 63.976,
+          "Utilities": 77.466,
+          "Other": 98.652
+        },
+        "rppIndex": 91.08
+      },
+      {
+        "slug": "bozeman-mt",
+        "name": "Bozeman, MT",
+        "categories": {
+          "Goods": 98.587,
+          "Housing": 138.951,
+          "Utilities": 71.336,
+          "Other": 101.677
+        },
+        "rppIndex": 105.248
+      },
+      {
+        "slug": "bremerton-silverdale-port-orchard-wa",
+        "name": "Bremerton-Silverdale-Port Orchard, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 129.644,
+          "Utilities": 92.538,
+          "Other": 103.537
+        },
+        "rppIndex": 108.141
+      },
+      {
+        "slug": "bridgeport-stamford-danbury-ct-metropolitan-statistical-area",
+        "name": "Bridgeport-Stamford-Danbury, CT Metropolitan Statistical Area",
+        "categories": {
+          "Goods": 100.401,
+          "Housing": 151.562,
+          "Utilities": 140.933,
+          "Other": 101.382
+        },
+        "rppIndex": 107.621
+      },
+      {
+        "slug": "brownsville-harlingen-tx",
+        "name": "Brownsville-Harlingen, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 57.744,
+          "Utilities": 83.647,
+          "Other": 95.666
+        },
+        "rppIndex": 85.3
+      },
+      {
+        "slug": "brunswick-st-simons-ga",
+        "name": "Brunswick-St. Simons, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 56.614,
+          "Utilities": 88.521,
+          "Other": 95.183
+        },
+        "rppIndex": 85.945
+      },
+      {
+        "slug": "buffalo-cheektowaga-ny",
+        "name": "Buffalo-Cheektowaga, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 81.031,
+          "Utilities": 129.442,
+          "Other": 98.555
+        },
+        "rppIndex": 96.485
+      },
+      {
+        "slug": "burlington-nc",
+        "name": "Burlington, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 77.931,
+          "Utilities": 88.306,
+          "Other": 94.914
+        },
+        "rppIndex": 91.16
+      },
+      {
+        "slug": "burlington-south-burlington-vt",
+        "name": "Burlington-South Burlington, VT",
+        "categories": {
+          "Goods": 98.659,
+          "Housing": 105.656,
+          "Utilities": 122.815,
+          "Other": 100.391
+        },
+        "rppIndex": 101.026
+      },
+      {
+        "slug": "canton-massillon-oh",
+        "name": "Canton-Massillon, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 58.133,
+          "Utilities": 92.634,
+          "Other": 96.7
+        },
+        "rppIndex": 88.81
+      },
+      {
+        "slug": "cape-coral-fort-myers-fl",
+        "name": "Cape Coral-Fort Myers, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 125.252,
+          "Utilities": 90.152,
+          "Other": 95.435
+        },
+        "rppIndex": 100.273
+      },
+      {
+        "slug": "cape-girardeau-mo-il",
+        "name": "Cape Girardeau, MO-IL",
+        "categories": {
+          "Goods": 93.764,
+          "Housing": 57.169,
+          "Utilities": 83.432,
+          "Other": 96.727
+        },
+        "rppIndex": 87.525
+      },
+      {
+        "slug": "carson-city-nv",
+        "name": "Carson City, NV",
+        "categories": {
+          "Goods": 98.202,
+          "Housing": 100.984,
+          "Utilities": 78.323,
+          "Other": 101.459
+        },
+        "rppIndex": 99.447
+      },
+      {
+        "slug": "casper-wy",
+        "name": "Casper, WY",
+        "categories": {
+          "Goods": 97.109,
+          "Housing": 74.023,
+          "Utilities": 75.946,
+          "Other": 102.845
+        },
+        "rppIndex": 94.877
+      },
+      {
+        "slug": "cedar-rapids-ia",
+        "name": "Cedar Rapids, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 71.626,
+          "Utilities": 82.269,
+          "Other": 96.856
+        },
+        "rppIndex": 90.88
+      },
+      {
+        "slug": "chambersburg-pa",
+        "name": "Chambersburg, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 71.989,
+          "Utilities": 109.385,
+          "Other": 98.231
+        },
+        "rppIndex": 95.055
+      },
+      {
+        "slug": "champaign-urbana-il",
+        "name": "Champaign-Urbana, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 71.533,
+          "Utilities": 92.327,
+          "Other": 97.153
+        },
+        "rppIndex": 92.092
+      },
+      {
+        "slug": "charleston-wv",
+        "name": "Charleston, WV",
+        "categories": {
+          "Goods": 94.492,
+          "Housing": 51.732,
+          "Utilities": 90.397,
+          "Other": 95.495
+        },
+        "rppIndex": 86.916
+      },
+      {
+        "slug": "charleston-north-charleston-sc",
+        "name": "Charleston-North Charleston, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 119.577,
+          "Utilities": 90.904,
+          "Other": 95.346
+        },
+        "rppIndex": 99.063
+      },
+      {
+        "slug": "charlotte-concord-gastonia-nc-sc",
+        "name": "Charlotte-Concord-Gastonia, NC-SC",
+        "categories": {
+          "Goods": 94.776,
+          "Housing": 97.397,
+          "Utilities": 89.093,
+          "Other": 94.976
+        },
+        "rppIndex": 95.165
+      },
+      {
+        "slug": "charlottesville-va",
+        "name": "Charlottesville, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 107.798,
+          "Utilities": 91.545,
+          "Other": 95.245
+        },
+        "rppIndex": 97.058
+      },
+      {
+        "slug": "chattanooga-tn-ga",
+        "name": "Chattanooga, TN-GA",
+        "categories": {
+          "Goods": 95.524,
+          "Housing": 76.451,
+          "Utilities": 78.809,
+          "Other": 98.115
+        },
+        "rppIndex": 92.686
+      },
+      {
+        "slug": "cheyenne-wy",
+        "name": "Cheyenne, WY",
+        "categories": {
+          "Goods": 97.109,
+          "Housing": 90.143,
+          "Utilities": 75.91,
+          "Other": 102.845
+        },
+        "rppIndex": 97.969
+      },
+      {
+        "slug": "chicago-naperville-elgin-il-in",
+        "name": "Chicago-Naperville-Elgin, IL-IN",
+        "categories": {
+          "Goods": 107.621,
+          "Housing": 112.096,
+          "Utilities": 82.473,
+          "Other": 100.451
+        },
+        "rppIndex": 103.644
+      },
+      {
+        "slug": "chico-ca",
+        "name": "Chico, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 91.976,
+          "Utilities": 158.98,
+          "Other": 104.075
+        },
+        "rppIndex": 103.65
+      },
+      {
+        "slug": "cincinnati-oh-ky-in",
+        "name": "Cincinnati, OH-KY-IN",
+        "categories": {
+          "Goods": 95.051,
+          "Housing": 87.693,
+          "Utilities": 90.173,
+          "Other": 96.734
+        },
+        "rppIndex": 94.68
+      },
+      {
+        "slug": "clarksville-tn-ky",
+        "name": "Clarksville, TN-KY",
+        "categories": {
+          "Goods": 95.852,
+          "Housing": 73.937,
+          "Utilities": 76.428,
+          "Other": 98.202
+        },
+        "rppIndex": 92.16
+      },
+      {
+        "slug": "cleveland-oh",
+        "name": "Cleveland, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 79.518,
+          "Utilities": 91.946,
+          "Other": 96.7
+        },
+        "rppIndex": 93.254
+      },
+      {
+        "slug": "cleveland-tn",
+        "name": "Cleveland, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 60.204,
+          "Utilities": 75.885,
+          "Other": 98.075
+        },
+        "rppIndex": 89.202
+      },
+      {
+        "slug": "coeur-d-alene-id",
+        "name": "Coeur d'Alene, ID",
+        "categories": {
+          "Goods": 99.305,
+          "Housing": 105.847,
+          "Utilities": 66.875,
+          "Other": 101.528
+        },
+        "rppIndex": 100.126
+      },
+      {
+        "slug": "college-station-bryan-tx",
+        "name": "College Station-Bryan, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 75.189,
+          "Utilities": 86.904,
+          "Other": 95.666
+        },
+        "rppIndex": 90.379
+      },
+      {
+        "slug": "colorado-springs-co",
+        "name": "Colorado Springs, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 116.305,
+          "Utilities": 81.538,
+          "Other": 102.139
+        },
+        "rppIndex": 102.607
+      },
+      {
+        "slug": "columbia-mo",
+        "name": "Columbia, MO",
+        "categories": {
+          "Goods": 93.736,
+          "Housing": 69.399,
+          "Utilities": 83.194,
+          "Other": 96.712
+        },
+        "rppIndex": 90.864
+      },
+      {
+        "slug": "columbia-sc",
+        "name": "Columbia, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 79.659,
+          "Utilities": 91.14,
+          "Other": 95.346
+        },
+        "rppIndex": 91.91
+      },
+      {
+        "slug": "columbus-ga-al",
+        "name": "Columbus, GA-AL",
+        "categories": {
+          "Goods": 94.498,
+          "Housing": 61.296,
+          "Utilities": 90.939,
+          "Other": 95.014
+        },
+        "rppIndex": 87.26
+      },
+      {
+        "slug": "columbus-in",
+        "name": "Columbus, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 75.445,
+          "Utilities": 87.033,
+          "Other": 96.312
+        },
+        "rppIndex": 91.725
+      },
+      {
+        "slug": "columbus-oh",
+        "name": "Columbus, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 87.96,
+          "Utilities": 92.678,
+          "Other": 96.7
+        },
+        "rppIndex": 94.804
+      },
+      {
+        "slug": "corpus-christi-tx",
+        "name": "Corpus Christi, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 84.738,
+          "Utilities": 84.268,
+          "Other": 95.666
+        },
+        "rppIndex": 92.022
+      },
+      {
+        "slug": "corvallis-or",
+        "name": "Corvallis, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 114.446,
+          "Utilities": 104.776,
+          "Other": 103.869
+        },
+        "rppIndex": 106.067
+      },
+      {
+        "slug": "crestview-fort-walton-beach-destin-fl",
+        "name": "Crestview-Fort Walton Beach-Destin, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 95.183,
+          "Utilities": 92.975,
+          "Other": 95.435
+        },
+        "rppIndex": 95.081
+      },
+      {
+        "slug": "dallas-fort-worth-arlington-tx",
+        "name": "Dallas-Fort Worth-Arlington, TX",
+        "categories": {
+          "Goods": 100.003,
+          "Housing": 117.928,
+          "Utilities": 94.3,
+          "Other": 100.595
+        },
+        "rppIndex": 102.69
+      },
+      {
+        "slug": "dalton-ga",
+        "name": "Dalton, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 63.499,
+          "Utilities": 91.339,
+          "Other": 95.183
+        },
+        "rppIndex": 87.759
+      },
+      {
+        "slug": "daphne-fairhope-foley-al",
+        "name": "Daphne-Fairhope-Foley, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 89.176,
+          "Utilities": 88.399,
+          "Other": 99.234
+        },
+        "rppIndex": 95.703
+      },
+      {
+        "slug": "davenport-moline-rock-island-ia-il",
+        "name": "Davenport-Moline-Rock Island, IA-IL",
+        "categories": {
+          "Goods": 93.769,
+          "Housing": 67.788,
+          "Utilities": 88.821,
+          "Other": 96.912
+        },
+        "rppIndex": 90.339
+      },
+      {
+        "slug": "dayton-kettering-beavercreek-oh",
+        "name": "Dayton-Kettering-Beavercreek, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 72.346,
+          "Utilities": 92.51,
+          "Other": 96.7
+        },
+        "rppIndex": 91.963
+      },
+      {
+        "slug": "decatur-al",
+        "name": "Decatur, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 58.143,
+          "Utilities": 89.45,
+          "Other": 99.234
+        },
+        "rppIndex": 87.707
+      },
+      {
+        "slug": "decatur-il",
+        "name": "Decatur, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 56.153,
+          "Utilities": 93.257,
+          "Other": 97.153
+        },
+        "rppIndex": 87.402
+      },
+      {
+        "slug": "deltona-daytona-beach-ormond-beach-fl",
+        "name": "Deltona-Daytona Beach-Ormond Beach, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 108.425,
+          "Utilities": 91.118,
+          "Other": 95.435
+        },
+        "rppIndex": 97.321
+      },
+      {
+        "slug": "denver-aurora-centennial-co",
+        "name": "Denver-Aurora-Centennial, CO",
+        "categories": {
+          "Goods": 103.015,
+          "Housing": 147.295,
+          "Utilities": 80.459,
+          "Other": 97.276
+        },
+        "rppIndex": 105.158
+      },
+      {
+        "slug": "des-moines-west-des-moines-ia",
+        "name": "Des Moines-West Des Moines, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 84.627,
+          "Utilities": 82.368,
+          "Other": 96.856
+        },
+        "rppIndex": 93.405
+      },
+      {
+        "slug": "detroit-warren-dearborn-mi",
+        "name": "Detroit-Warren-Dearborn, MI",
+        "categories": {
+          "Goods": 97.609,
+          "Housing": 94.651,
+          "Utilities": 105.803,
+          "Other": 100.162
+        },
+        "rppIndex": 98.645
+      },
+      {
+        "slug": "dothan-al",
+        "name": "Dothan, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 46.868,
+          "Utilities": 88.757,
+          "Other": 99.234
+        },
+        "rppIndex": 84.919
+      },
+      {
+        "slug": "dover-de",
+        "name": "Dover, DE",
+        "categories": {
+          "Goods": 94.309,
+          "Housing": 96.395,
+          "Utilities": 99.124,
+          "Other": 94.983
+        },
+        "rppIndex": 95.145
+      },
+      {
+        "slug": "dubuque-ia",
+        "name": "Dubuque, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 64.064,
+          "Utilities": 79.004,
+          "Other": 96.856
+        },
+        "rppIndex": 89.083
+      },
+      {
+        "slug": "duluth-mn-wi",
+        "name": "Duluth, MN-WI",
+        "categories": {
+          "Goods": 94.713,
+          "Housing": 71.178,
+          "Utilities": 85.663,
+          "Other": 96.125
+        },
+        "rppIndex": 90.467
+      },
+      {
+        "slug": "durham-chapel-hill-nc",
+        "name": "Durham-Chapel Hill, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 98.39,
+          "Utilities": 89.236,
+          "Other": 94.914
+        },
+        "rppIndex": 95.307
+      },
+      {
+        "slug": "eagle-pass-tx",
+        "name": "Eagle Pass, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 53.579,
+          "Utilities": 84.516,
+          "Other": 95.666
+        },
+        "rppIndex": 83.209
+      },
+      {
+        "slug": "eau-claire-wi",
+        "name": "Eau Claire, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 72.676,
+          "Utilities": 91.72,
+          "Other": 96.812
+        },
+        "rppIndex": 92.097
+      },
+      {
+        "slug": "el-centro-ca",
+        "name": "El Centro, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 66.832,
+          "Utilities": 151.091,
+          "Other": 104.075
+        },
+        "rppIndex": 96.902
+      },
+      {
+        "slug": "elizabethtown-ky",
+        "name": "Elizabethtown, KY",
+        "categories": {
+          "Goods": 96.237,
+          "Housing": 66.531,
+          "Utilities": 77.202,
+          "Other": 98.652
+        },
+        "rppIndex": 90.999
+      },
+      {
+        "slug": "elkhart-goshen-in",
+        "name": "Elkhart-Goshen, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 64.29,
+          "Utilities": 86.001,
+          "Other": 96.312
+        },
+        "rppIndex": 89.494
+      },
+      {
+        "slug": "elmira-ny",
+        "name": "Elmira, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 76.536,
+          "Utilities": 131.848,
+          "Other": 98.555
+        },
+        "rppIndex": 95.048
+      },
+      {
+        "slug": "el-paso-tx",
+        "name": "El Paso, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 71.243,
+          "Utilities": 87.449,
+          "Other": 95.666
+        },
+        "rppIndex": 89.534
+      },
+      {
+        "slug": "enid-ok",
+        "name": "Enid, OK",
+        "categories": {
+          "Goods": 91.807,
+          "Housing": 51.318,
+          "Utilities": 78.084,
+          "Other": 94.855
+        },
+        "rppIndex": 83.039
+      },
+      {
+        "slug": "erie-pa",
+        "name": "Erie, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 56.935,
+          "Utilities": 107.756,
+          "Other": 98.231
+        },
+        "rppIndex": 91.426
+      },
+      {
+        "slug": "eugene-springfield-or",
+        "name": "Eugene-Springfield, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 98.505,
+          "Utilities": 99.07,
+          "Other": 103.869
+        },
+        "rppIndex": 103.474
+      },
+      {
+        "slug": "evansville-in",
+        "name": "Evansville, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 67.021,
+          "Utilities": 87.569,
+          "Other": 96.312
+        },
+        "rppIndex": 90.095
+      },
+      {
+        "slug": "fairbanks-college-ak",
+        "name": "Fairbanks-College, AK",
+        "categories": {
+          "Goods": 114.398,
+          "Housing": 92.78,
+          "Utilities": 116.218,
+          "Other": 102.41
+        },
+        "rppIndex": 104.437
+      },
+      {
+        "slug": "fargo-nd-mn",
+        "name": "Fargo, ND-MN",
+        "categories": {
+          "Goods": 95.094,
+          "Housing": 80.955,
+          "Utilities": 75.819,
+          "Other": 96.3
+        },
+        "rppIndex": 93.131
+      },
+      {
+        "slug": "farmington-nm",
+        "name": "Farmington, NM",
+        "categories": {
+          "Goods": 97.486,
+          "Housing": 56.608,
+          "Utilities": 76.313,
+          "Other": 100.818
+        },
+        "rppIndex": 89.266
+      },
+      {
+        "slug": "fayetteville-nc",
+        "name": "Fayetteville, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 73.285,
+          "Utilities": 86.505,
+          "Other": 94.914
+        },
+        "rppIndex": 90.098
+      },
+      {
+        "slug": "fayetteville-springdale-rogers-ar",
+        "name": "Fayetteville-Springdale-Rogers, AR",
+        "categories": {
+          "Goods": 91.737,
+          "Housing": 76.975,
+          "Utilities": 79.053,
+          "Other": 94.691
+        },
+        "rppIndex": 90.471
+      },
+      {
+        "slug": "flagstaff-az",
+        "name": "Flagstaff, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 108.978,
+          "Utilities": 90.968,
+          "Other": 102.747
+        },
+        "rppIndex": 102.179
+      },
+      {
+        "slug": "flint-mi",
+        "name": "Flint, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 73.957,
+          "Utilities": 96.635,
+          "Other": 97.151
+        },
+        "rppIndex": 92.164
+      },
+      {
+        "slug": "florence-sc",
+        "name": "Florence, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 52.528,
+          "Utilities": 90.042,
+          "Other": 95.346
+        },
+        "rppIndex": 85.614
+      },
+      {
+        "slug": "florence-muscle-shoals-al",
+        "name": "Florence-Muscle Shoals, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 47.665,
+          "Utilities": 90.137,
+          "Other": 99.234
+        },
+        "rppIndex": 85.537
+      },
+      {
+        "slug": "fond-du-lac-wi",
+        "name": "Fond du Lac, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 67.212,
+          "Utilities": 92.394,
+          "Other": 96.812
+        },
+        "rppIndex": 91.079
+      },
+      {
+        "slug": "fort-collins-loveland-co",
+        "name": "Fort Collins-Loveland, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 120.735,
+          "Utilities": 80.23,
+          "Other": 102.139
+        },
+        "rppIndex": 102.944
+      },
+      {
+        "slug": "fort-smith-ar-ok",
+        "name": "Fort Smith, AR-OK",
+        "categories": {
+          "Goods": 91.747,
+          "Housing": 53.519,
+          "Utilities": 77.287,
+          "Other": 94.714
+        },
+        "rppIndex": 85.143
+      },
+      {
+        "slug": "fort-wayne-in",
+        "name": "Fort Wayne, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 72.106,
+          "Utilities": 86.4,
+          "Other": 96.312
+        },
+        "rppIndex": 91.371
+      },
+      {
+        "slug": "fresno-ca",
+        "name": "Fresno, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 95.713,
+          "Utilities": 158.946,
+          "Other": 104.075
+        },
+        "rppIndex": 104.598
+      },
+      {
+        "slug": "gadsden-al",
+        "name": "Gadsden, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 54.089,
+          "Utilities": 91.796,
+          "Other": 99.234
+        },
+        "rppIndex": 86.489
+      },
+      {
+        "slug": "gainesville-fl",
+        "name": "Gainesville, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 93.316,
+          "Utilities": 91.93,
+          "Other": 95.435
+        },
+        "rppIndex": 94.723
+      },
+      {
+        "slug": "gainesville-ga",
+        "name": "Gainesville, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 93.539,
+          "Utilities": 90.843,
+          "Other": 95.183
+        },
+        "rppIndex": 94.554
+      },
+      {
+        "slug": "gettysburg-pa",
+        "name": "Gettysburg, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 73.827,
+          "Utilities": 108.552,
+          "Other": 98.231
+        },
+        "rppIndex": 95.916
+      },
+      {
+        "slug": "glens-falls-ny",
+        "name": "Glens Falls, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 76.287,
+          "Utilities": 134.246,
+          "Other": 98.555
+        },
+        "rppIndex": 95.787
+      },
+      {
+        "slug": "goldsboro-nc",
+        "name": "Goldsboro, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 57.718,
+          "Utilities": 86.385,
+          "Other": 94.914
+        },
+        "rppIndex": 86.752
+      },
+      {
+        "slug": "grand-forks-nd-mn",
+        "name": "Grand Forks, ND-MN",
+        "categories": {
+          "Goods": 95.069,
+          "Housing": 60.326,
+          "Utilities": 76.051,
+          "Other": 96.276
+        },
+        "rppIndex": 89.194
+      },
+      {
+        "slug": "grand-island-ne",
+        "name": "Grand Island, NE",
+        "categories": {
+          "Goods": 94.041,
+          "Housing": 61.796,
+          "Utilities": 74.372,
+          "Other": 97.213
+        },
+        "rppIndex": 88.071
+      },
+      {
+        "slug": "grand-junction-co",
+        "name": "Grand Junction, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 86.532,
+          "Utilities": 81.714,
+          "Other": 102.139
+        },
+        "rppIndex": 97.068
+      },
+      {
+        "slug": "grand-rapids-wyoming-kentwood-mi",
+        "name": "Grand Rapids-Wyoming-Kentwood, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 86.555,
+          "Utilities": 92.824,
+          "Other": 97.151
+        },
+        "rppIndex": 94.846
+      },
+      {
+        "slug": "grants-pass-or",
+        "name": "Grants Pass, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 79.785,
+          "Utilities": 100.317,
+          "Other": 103.869
+        },
+        "rppIndex": 99.538
+      },
+      {
+        "slug": "great-falls-mt",
+        "name": "Great Falls, MT",
+        "categories": {
+          "Goods": 98.587,
+          "Housing": 97.374,
+          "Utilities": 70.742,
+          "Other": 101.677
+        },
+        "rppIndex": 99.058
+      },
+      {
+        "slug": "greeley-co",
+        "name": "Greeley, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 112.744,
+          "Utilities": 79.985,
+          "Other": 102.139
+        },
+        "rppIndex": 102.021
+      },
+      {
+        "slug": "green-bay-wi",
+        "name": "Green Bay, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 74.916,
+          "Utilities": 91.062,
+          "Other": 96.812
+        },
+        "rppIndex": 92.435
+      },
+      {
+        "slug": "greensboro-high-point-nc",
+        "name": "Greensboro-High Point, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 74.42,
+          "Utilities": 89.233,
+          "Other": 94.914
+        },
+        "rppIndex": 90.819
+      },
+      {
+        "slug": "greenville-nc",
+        "name": "Greenville, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 57.514,
+          "Utilities": 85.636,
+          "Other": 94.914
+        },
+        "rppIndex": 86.756
+      },
+      {
+        "slug": "greenville-anderson-greer-sc",
+        "name": "Greenville-Anderson-Greer, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 77.626,
+          "Utilities": 91.148,
+          "Other": 95.346
+        },
+        "rppIndex": 91.566
+      },
+      {
+        "slug": "gulfport-biloxi-ms",
+        "name": "Gulfport-Biloxi, MS",
+        "categories": {
+          "Goods": 95.954,
+          "Housing": 67.98,
+          "Utilities": 80.416,
+          "Other": 98.891
+        },
+        "rppIndex": 91.171
+      },
+      {
+        "slug": "hagerstown-martinsburg-md-wv",
+        "name": "Hagerstown-Martinsburg, MD-WV",
+        "categories": {
+          "Goods": 94.641,
+          "Housing": 76.168,
+          "Utilities": 96.696,
+          "Other": 95.233
+        },
+        "rppIndex": 91.677
+      },
+      {
+        "slug": "hammond-la",
+        "name": "Hammond, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 48.006,
+          "Utilities": 74.087,
+          "Other": 94.999
+        },
+        "rppIndex": 83.899
+      },
+      {
+        "slug": "hanford-corcoran-ca",
+        "name": "Hanford-Corcoran, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 94.074,
+          "Utilities": 155.644,
+          "Other": 104.075
+        },
+        "rppIndex": 103.805
+      },
+      {
+        "slug": "harrisburg-carlisle-pa",
+        "name": "Harrisburg-Carlisle, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 96.457,
+          "Utilities": 108.776,
+          "Other": 98.231
+        },
+        "rppIndex": 99.247
+      },
+      {
+        "slug": "harrisonburg-va",
+        "name": "Harrisonburg, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 82.209,
+          "Utilities": 91.184,
+          "Other": 95.245
+        },
+        "rppIndex": 92.778
+      },
+      {
+        "slug": "hartford-west-hartford-east-hartford-ct",
+        "name": "Hartford-West Hartford-East Hartford, CT",
+        "categories": {
+          "Goods": 100.401,
+          "Housing": 110.506,
+          "Utilities": 140.287,
+          "Other": 101.382
+        },
+        "rppIndex": 103.128
+      },
+      {
+        "slug": "hattiesburg-ms",
+        "name": "Hattiesburg, MS",
+        "categories": {
+          "Goods": 95.954,
+          "Housing": 60.061,
+          "Utilities": 80.698,
+          "Other": 98.891
+        },
+        "rppIndex": 88.422
+      },
+      {
+        "slug": "helena-mt",
+        "name": "Helena, MT",
+        "categories": {
+          "Goods": 98.587,
+          "Housing": 90.69,
+          "Utilities": 70.484,
+          "Other": 101.677
+        },
+        "rppIndex": 97.88
+      },
+      {
+        "slug": "hickory-lenoir-morganton-nc",
+        "name": "Hickory-Lenoir-Morganton, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 60.041,
+          "Utilities": 86.565,
+          "Other": 94.914
+        },
+        "rppIndex": 86.399
+      },
+      {
+        "slug": "hilton-head-island-bluffton-port-royal-sc",
+        "name": "Hilton Head Island-Bluffton-Port Royal, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 101.543,
+          "Utilities": 90.682,
+          "Other": 95.346
+        },
+        "rppIndex": 96.241
+      },
+      {
+        "slug": "hinesville-ga",
+        "name": "Hinesville, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 79.701,
+          "Utilities": 88.202,
+          "Other": 95.183
+        },
+        "rppIndex": 91.886
+      },
+      {
+        "slug": "homosassa-springs-fl",
+        "name": "Homosassa Springs, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 78.356,
+          "Utilities": 91.067,
+          "Other": 95.435
+        },
+        "rppIndex": 91.515
+      },
+      {
+        "slug": "hot-springs-ar",
+        "name": "Hot Springs, AR",
+        "categories": {
+          "Goods": 91.737,
+          "Housing": 57.227,
+          "Utilities": 77.406,
+          "Other": 94.691
+        },
+        "rppIndex": 84.761
+      },
+      {
+        "slug": "houma-bayou-cane-thibodaux-la",
+        "name": "Houma-Bayou Cane-Thibodaux, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 51.244,
+          "Utilities": 74.404,
+          "Other": 94.999
+        },
+        "rppIndex": 84.421
+      },
+      {
+        "slug": "houston-pasadena-the-woodlands-tx",
+        "name": "Houston-Pasadena-The Woodlands, TX",
+        "categories": {
+          "Goods": 99.158,
+          "Housing": 104.498,
+          "Utilities": 92.839,
+          "Other": 97.353
+        },
+        "rppIndex": 98.942
+      },
+      {
+        "slug": "huntington-ashland-wv-ky-oh",
+        "name": "Huntington-Ashland, WV-KY-OH",
+        "categories": {
+          "Goods": 94.631,
+          "Housing": 51.346,
+          "Utilities": 87.851,
+          "Other": 95.674
+        },
+        "rppIndex": 86.611
+      },
+      {
+        "slug": "huntsville-al",
+        "name": "Huntsville, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 77.937,
+          "Utilities": 88.841,
+          "Other": 99.234
+        },
+        "rppIndex": 94.152
+      },
+      {
+        "slug": "idaho-falls-id",
+        "name": "Idaho Falls, ID",
+        "categories": {
+          "Goods": 99.305,
+          "Housing": 84.279,
+          "Utilities": 65.645,
+          "Other": 101.528
+        },
+        "rppIndex": 96.384
+      },
+      {
+        "slug": "indianapolis-carmel-greenwood-in",
+        "name": "Indianapolis-Carmel-Greenwood, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 89.045,
+          "Utilities": 86.613,
+          "Other": 96.312
+        },
+        "rppIndex": 94.603
+      },
+      {
+        "slug": "iowa-city-ia",
+        "name": "Iowa City, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 84.013,
+          "Utilities": 81.586,
+          "Other": 96.856
+        },
+        "rppIndex": 93.213
+      },
+      {
+        "slug": "ithaca-ny",
+        "name": "Ithaca, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 128.616,
+          "Utilities": 129.262,
+          "Other": 98.555
+        },
+        "rppIndex": 104.19
+      },
+      {
+        "slug": "jackson-mi",
+        "name": "Jackson, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 66.979,
+          "Utilities": 95.856,
+          "Other": 97.151
+        },
+        "rppIndex": 90.96
+      },
+      {
+        "slug": "jackson-ms",
+        "name": "Jackson, MS",
+        "categories": {
+          "Goods": 95.954,
+          "Housing": 65.361,
+          "Utilities": 82.641,
+          "Other": 98.891
+        },
+        "rppIndex": 90.183
+      },
+      {
+        "slug": "jackson-tn",
+        "name": "Jackson, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 56.875,
+          "Utilities": 75.734,
+          "Other": 98.075
+        },
+        "rppIndex": 86.385
+      },
+      {
+        "slug": "jacksonville-fl",
+        "name": "Jacksonville, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 110.032,
+          "Utilities": 91.175,
+          "Other": 95.435
+        },
+        "rppIndex": 97.391
+      },
+      {
+        "slug": "jacksonville-nc",
+        "name": "Jacksonville, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 72.113,
+          "Utilities": 85.401,
+          "Other": 94.914
+        },
+        "rppIndex": 89.895
+      },
+      {
+        "slug": "janesville-beloit-wi",
+        "name": "Janesville-Beloit, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 79.495,
+          "Utilities": 91.537,
+          "Other": 96.812
+        },
+        "rppIndex": 92.914
+      },
+      {
+        "slug": "jefferson-city-mo",
+        "name": "Jefferson City, MO",
+        "categories": {
+          "Goods": 93.736,
+          "Housing": 62.171,
+          "Utilities": 83.413,
+          "Other": 96.712
+        },
+        "rppIndex": 88.859
+      },
+      {
+        "slug": "johnson-city-tn",
+        "name": "Johnson City, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 62.935,
+          "Utilities": 76.041,
+          "Other": 98.075
+        },
+        "rppIndex": 89.213
+      },
+      {
+        "slug": "johnstown-pa",
+        "name": "Johnstown, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 42.376,
+          "Utilities": 109.039,
+          "Other": 98.231
+        },
+        "rppIndex": 86.104
+      },
+      {
+        "slug": "jonesboro-ar",
+        "name": "Jonesboro, AR",
+        "categories": {
+          "Goods": 91.737,
+          "Housing": 53.878,
+          "Utilities": 78.46,
+          "Other": 94.691
+        },
+        "rppIndex": 84.535
+      },
+      {
+        "slug": "joplin-mo-ks",
+        "name": "Joplin, MO-KS",
+        "categories": {
+          "Goods": 93.727,
+          "Housing": 53.882,
+          "Utilities": 83.721,
+          "Other": 96.766
+        },
+        "rppIndex": 87.043
+      },
+      {
+        "slug": "kahului-wailuku-hi",
+        "name": "Kahului-Wailuku, HI",
+        "categories": {
+          "Goods": 113.685,
+          "Housing": 119.486,
+          "Utilities": 169.882,
+          "Other": 102.359
+        },
+        "rppIndex": 109.44
+      },
+      {
+        "slug": "kalamazoo-portage-mi",
+        "name": "Kalamazoo-Portage, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 81.572,
+          "Utilities": 99.313,
+          "Other": 97.151
+        },
+        "rppIndex": 94.111
+      },
+      {
+        "slug": "kankakee-il",
+        "name": "Kankakee, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 92.737,
+          "Utilities": 88.967,
+          "Other": 97.153
+        },
+        "rppIndex": 95.708
+      },
+      {
+        "slug": "kansas-city-mo-ks",
+        "name": "Kansas City, MO-KS",
+        "categories": {
+          "Goods": 93.691,
+          "Housing": 86.89,
+          "Utilities": 87.594,
+          "Other": 97.004
+        },
+        "rppIndex": 94.172
+      },
+      {
+        "slug": "kennewick-richland-wa",
+        "name": "Kennewick-Richland, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 94.747,
+          "Utilities": 94.033,
+          "Other": 103.537
+        },
+        "rppIndex": 102.307
+      },
+      {
+        "slug": "kenosha-wi",
+        "name": "Kenosha, WI",
+        "categories": {
+          "Goods": 107.16,
+          "Housing": 95.787,
+          "Utilities": 86.349,
+          "Other": 100.704
+        },
+        "rppIndex": 101.545
+      },
+      {
+        "slug": "killeen-temple-tx",
+        "name": "Killeen-Temple, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 78.033,
+          "Utilities": 83.932,
+          "Other": 95.666
+        },
+        "rppIndex": 90.475
+      },
+      {
+        "slug": "kingsport-bristol-tn-va",
+        "name": "Kingsport-Bristol, TN-VA",
+        "categories": {
+          "Goods": 95.52,
+          "Housing": 56.571,
+          "Utilities": 79.695,
+          "Other": 97.538
+        },
+        "rppIndex": 86.987
+      },
+      {
+        "slug": "kingston-ny",
+        "name": "Kingston, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 110.475,
+          "Utilities": 134.261,
+          "Other": 98.555
+        },
+        "rppIndex": 101.606
+      },
+      {
+        "slug": "kiryas-joel-poughkeepsie-newburgh-ny",
+        "name": "Kiryas Joel-Poughkeepsie-Newburgh, NY",
+        "categories": {
+          "Goods": 111.048,
+          "Housing": 115.712,
+          "Utilities": 136.497,
+          "Other": 107.959
+        },
+        "rppIndex": 110.464
+      },
+      {
+        "slug": "knoxville-tn",
+        "name": "Knoxville, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 82.816,
+          "Utilities": 76.088,
+          "Other": 98.075
+        },
+        "rppIndex": 93.812
+      },
+      {
+        "slug": "kokomo-in",
+        "name": "Kokomo, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 59.09,
+          "Utilities": 86.13,
+          "Other": 96.312
+        },
+        "rppIndex": 88.719
+      },
+      {
+        "slug": "la-crosse-onalaska-wi-mn",
+        "name": "La Crosse-Onalaska, WI-MN",
+        "categories": {
+          "Goods": 95.517,
+          "Housing": 69.185,
+          "Utilities": 89.963,
+          "Other": 96.808
+        },
+        "rppIndex": 91.203
+      },
+      {
+        "slug": "lafayette-la",
+        "name": "Lafayette, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 58.983,
+          "Utilities": 74.457,
+          "Other": 94.999
+        },
+        "rppIndex": 86.638
+      },
+      {
+        "slug": "lafayette-west-lafayette-in",
+        "name": "Lafayette-West Lafayette, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 76.205,
+          "Utilities": 86.617,
+          "Other": 96.312
+        },
+        "rppIndex": 92.314
+      },
+      {
+        "slug": "lake-charles-la",
+        "name": "Lake Charles, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 51.677,
+          "Utilities": 75.1,
+          "Other": 94.999
+        },
+        "rppIndex": 85.529
+      },
+      {
+        "slug": "lake-havasu-city-kingman-az",
+        "name": "Lake Havasu City-Kingman, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 79.853,
+          "Utilities": 85.606,
+          "Other": 102.747
+        },
+        "rppIndex": 95.681
+      },
+      {
+        "slug": "lakeland-winter-haven-fl",
+        "name": "Lakeland-Winter Haven, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 96.027,
+          "Utilities": 90.114,
+          "Other": 95.435
+        },
+        "rppIndex": 95.155
+      },
+      {
+        "slug": "lancaster-pa",
+        "name": "Lancaster, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 93.974,
+          "Utilities": 108.386,
+          "Other": 98.231
+        },
+        "rppIndex": 98.841
+      },
+      {
+        "slug": "lansing-east-lansing-mi",
+        "name": "Lansing-East Lansing, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 83.384,
+          "Utilities": 93.765,
+          "Other": 97.151
+        },
+        "rppIndex": 94.215
+      },
+      {
+        "slug": "laredo-tx",
+        "name": "Laredo, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 59.844,
+          "Utilities": 83.789,
+          "Other": 95.666
+        },
+        "rppIndex": 86.406
+      },
+      {
+        "slug": "las-cruces-nm",
+        "name": "Las Cruces, NM",
+        "categories": {
+          "Goods": 97.486,
+          "Housing": 63.083,
+          "Utilities": 76.198,
+          "Other": 100.818
+        },
+        "rppIndex": 91.66
+      },
+      {
+        "slug": "las-vegas-henderson-north-las-vegas-nv",
+        "name": "Las Vegas-Henderson-North Las Vegas, NV",
+        "categories": {
+          "Goods": 98.202,
+          "Housing": 115.589,
+          "Utilities": 77.178,
+          "Other": 101.459
+        },
+        "rppIndex": 101.701
+      },
+      {
+        "slug": "lawrence-ks",
+        "name": "Lawrence, KS",
+        "categories": {
+          "Goods": 93.635,
+          "Housing": 71.756,
+          "Utilities": 89.749,
+          "Other": 97.383
+        },
+        "rppIndex": 91.726
+      },
+      {
+        "slug": "lawton-ok",
+        "name": "Lawton, OK",
+        "categories": {
+          "Goods": 91.807,
+          "Housing": 57.795,
+          "Utilities": 76.896,
+          "Other": 94.855
+        },
+        "rppIndex": 85.261
+      },
+      {
+        "slug": "lebanon-pa",
+        "name": "Lebanon, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 66.009,
+          "Utilities": 109.025,
+          "Other": 98.231
+        },
+        "rppIndex": 93.821
+      },
+      {
+        "slug": "lewiston-id-wa",
+        "name": "Lewiston, ID-WA",
+        "categories": {
+          "Goods": 99.158,
+          "Housing": 72.925,
+          "Utilities": 69.648,
+          "Other": 102.028
+        },
+        "rppIndex": 93.25
+      },
+      {
+        "slug": "lewiston-auburn-me",
+        "name": "Lewiston-Auburn, ME",
+        "categories": {
+          "Goods": 98.863,
+          "Housing": 68.789,
+          "Utilities": 141.963,
+          "Other": 101.673
+        },
+        "rppIndex": 94.251
+      },
+      {
+        "slug": "lexington-fayette-ky",
+        "name": "Lexington-Fayette, KY",
+        "categories": {
+          "Goods": 96.237,
+          "Housing": 77.06,
+          "Utilities": 77.422,
+          "Other": 98.652
+        },
+        "rppIndex": 93.741
+      },
+      {
+        "slug": "lexington-park-md",
+        "name": "Lexington Park, MD",
+        "categories": {
+          "Goods": 98.884,
+          "Housing": 103.668,
+          "Utilities": 110.606,
+          "Other": 96.932
+        },
+        "rppIndex": 98.911
+      },
+      {
+        "slug": "lima-oh",
+        "name": "Lima, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 57.483,
+          "Utilities": 92.335,
+          "Other": 96.7
+        },
+        "rppIndex": 88.902
+      },
+      {
+        "slug": "lincoln-ne",
+        "name": "Lincoln, NE",
+        "categories": {
+          "Goods": 94.041,
+          "Housing": 84.862,
+          "Utilities": 77.109,
+          "Other": 97.213
+        },
+        "rppIndex": 93.743
+      },
+      {
+        "slug": "little-rock-north-little-rock-conway-ar",
+        "name": "Little Rock-North Little Rock-Conway, AR",
+        "categories": {
+          "Goods": 91.737,
+          "Housing": 68.251,
+          "Utilities": 78.3,
+          "Other": 94.691
+        },
+        "rppIndex": 88.599
+      },
+      {
+        "slug": "logan-ut-id",
+        "name": "Logan, UT-ID",
+        "categories": {
+          "Goods": 101.212,
+          "Housing": 91.282,
+          "Utilities": 71.628,
+          "Other": 101.902
+        },
+        "rppIndex": 98.362
+      },
+      {
+        "slug": "longview-tx",
+        "name": "Longview, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 66.822,
+          "Utilities": 86.791,
+          "Other": 95.666
+        },
+        "rppIndex": 89.015
+      },
+      {
+        "slug": "longview-kelso-wa",
+        "name": "Longview-Kelso, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 82.828,
+          "Utilities": 97.375,
+          "Other": 103.537
+        },
+        "rppIndex": 99.576
+      },
+      {
+        "slug": "los-angeles-long-beach-anaheim-ca",
+        "name": "Los Angeles-Long Beach-Anaheim, CA",
+        "categories": {
+          "Goods": 101.663,
+          "Housing": 170.486,
+          "Utilities": 164.583,
+          "Other": 103.503
+        },
+        "rppIndex": 111.431
+      },
+      {
+        "slug": "louisville-jefferson-county-ky-in",
+        "name": "Louisville/Jefferson County, KY-IN",
+        "categories": {
+          "Goods": 96.205,
+          "Housing": 78.598,
+          "Utilities": 78.734,
+          "Other": 98.726
+        },
+        "rppIndex": 94.11
+      },
+      {
+        "slug": "lubbock-tx",
+        "name": "Lubbock, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 76.506,
+          "Utilities": 86.211,
+          "Other": 95.666
+        },
+        "rppIndex": 90.782
+      },
+      {
+        "slug": "lynchburg-va",
+        "name": "Lynchburg, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 64.637,
+          "Utilities": 89.717,
+          "Other": 95.245
+        },
+        "rppIndex": 87.708
+      },
+      {
+        "slug": "macon-bibb-county-ga",
+        "name": "Macon-Bibb County, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 59.004,
+          "Utilities": 90.752,
+          "Other": 95.183
+        },
+        "rppIndex": 86.596
+      },
+      {
+        "slug": "madison-wi",
+        "name": "Madison, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 99.562,
+          "Utilities": 90.714,
+          "Other": 96.812
+        },
+        "rppIndex": 96.603
+      },
+      {
+        "slug": "manchester-nashua-nh",
+        "name": "Manchester-Nashua, NH",
+        "categories": {
+          "Goods": 99.795,
+          "Housing": 134.409,
+          "Utilities": 130.132,
+          "Other": 101.734
+        },
+        "rppIndex": 105.442
+      },
+      {
+        "slug": "manhattan-ks",
+        "name": "Manhattan, KS",
+        "categories": {
+          "Goods": 93.635,
+          "Housing": 72.234,
+          "Utilities": 89.249,
+          "Other": 97.383
+        },
+        "rppIndex": 91.598
+      },
+      {
+        "slug": "mankato-mn",
+        "name": "Mankato, MN",
+        "categories": {
+          "Goods": 94.848,
+          "Housing": 79.409,
+          "Utilities": 84.979,
+          "Other": 96.064
+        },
+        "rppIndex": 92.378
+      },
+      {
+        "slug": "mansfield-oh",
+        "name": "Mansfield, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 54.83,
+          "Utilities": 92.346,
+          "Other": 96.7
+        },
+        "rppIndex": 88.225
+      },
+      {
+        "slug": "mcallen-edinburg-mission-tx",
+        "name": "McAllen-Edinburg-Mission, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 55.921,
+          "Utilities": 83.677,
+          "Other": 95.666
+        },
+        "rppIndex": 85.582
+      },
+      {
+        "slug": "medford-or",
+        "name": "Medford, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 97.607,
+          "Utilities": 99.306,
+          "Other": 103.869
+        },
+        "rppIndex": 103.259
+      },
+      {
+        "slug": "memphis-tn-ms-ar",
+        "name": "Memphis, TN-MS-AR",
+        "categories": {
+          "Goods": 95.767,
+          "Housing": 79.827,
+          "Utilities": 77.337,
+          "Other": 98.265
+        },
+        "rppIndex": 93.434
+      },
+      {
+        "slug": "merced-ca",
+        "name": "Merced, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 78.895,
+          "Utilities": 157.302,
+          "Other": 104.075
+        },
+        "rppIndex": 100.465
+      },
+      {
+        "slug": "miami-fort-lauderdale-west-palm-beach-fl",
+        "name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+        "categories": {
+          "Goods": 104.085,
+          "Housing": 155.627,
+          "Utilities": 85.883,
+          "Other": 105.811
+        },
+        "rppIndex": 112.317
+      },
+      {
+        "slug": "michigan-city-la-porte-in",
+        "name": "Michigan City-La Porte, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 68.563,
+          "Utilities": 86.293,
+          "Other": 96.312
+        },
+        "rppIndex": 90.542
+      },
+      {
+        "slug": "midland-mi",
+        "name": "Midland, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 66.643,
+          "Utilities": 94.319,
+          "Other": 97.151
+        },
+        "rppIndex": 91.211
+      },
+      {
+        "slug": "midland-tx",
+        "name": "Midland, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 101.321,
+          "Utilities": 84.896,
+          "Other": 95.666
+        },
+        "rppIndex": 94.992
+      },
+      {
+        "slug": "milwaukee-waukesha-wi",
+        "name": "Milwaukee-Waukesha, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 97.264,
+          "Utilities": 92.552,
+          "Other": 96.812
+        },
+        "rppIndex": 96.319
+      },
+      {
+        "slug": "minneapolis-st-paul-bloomington-mn-wi",
+        "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+        "categories": {
+          "Goods": 108.28,
+          "Housing": 112.158,
+          "Utilities": 85.834,
+          "Other": 102.715
+        },
+        "rppIndex": 105.332
+      },
+      {
+        "slug": "minot-nd",
+        "name": "Minot, ND",
+        "categories": {
+          "Goods": 95.146,
+          "Housing": 62.973,
+          "Utilities": 71.872,
+          "Other": 96.349
+        },
+        "rppIndex": 89.446
+      },
+      {
+        "slug": "missoula-mt",
+        "name": "Missoula, MT",
+        "categories": {
+          "Goods": 98.587,
+          "Housing": 95.278,
+          "Utilities": 69.681,
+          "Other": 101.677
+        },
+        "rppIndex": 98.74
+      },
+      {
+        "slug": "mobile-al",
+        "name": "Mobile, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 60.204,
+          "Utilities": 89.371,
+          "Other": 99.234
+        },
+        "rppIndex": 89.499
+      },
+      {
+        "slug": "modesto-ca",
+        "name": "Modesto, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 108.473,
+          "Utilities": 153.254,
+          "Other": 104.075
+        },
+        "rppIndex": 106.631
+      },
+      {
+        "slug": "monroe-la",
+        "name": "Monroe, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 43.011,
+          "Utilities": 75.857,
+          "Other": 94.999
+        },
+        "rppIndex": 83.209
+      },
+      {
+        "slug": "monroe-mi",
+        "name": "Monroe, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 74.497,
+          "Utilities": 92.626,
+          "Other": 97.151
+        },
+        "rppIndex": 92.712
+      },
+      {
+        "slug": "montgomery-al",
+        "name": "Montgomery, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 64.598,
+          "Utilities": 89.978,
+          "Other": 99.234
+        },
+        "rppIndex": 90.975
+      },
+      {
+        "slug": "morgantown-wv",
+        "name": "Morgantown, WV",
+        "categories": {
+          "Goods": 94.492,
+          "Housing": 69.212,
+          "Utilities": 91.134,
+          "Other": 95.495
+        },
+        "rppIndex": 90.98
+      },
+      {
+        "slug": "morristown-tn",
+        "name": "Morristown, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 58.975,
+          "Utilities": 75.738,
+          "Other": 98.075
+        },
+        "rppIndex": 87.242
+      },
+      {
+        "slug": "mount-vernon-anacortes-wa",
+        "name": "Mount Vernon-Anacortes, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 107.912,
+          "Utilities": 96.113,
+          "Other": 103.537
+        },
+        "rppIndex": 104.701
+      },
+      {
+        "slug": "muncie-in",
+        "name": "Muncie, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 57.397,
+          "Utilities": 86.627,
+          "Other": 96.312
+        },
+        "rppIndex": 87.108
+      },
+      {
+        "slug": "muskegon-norton-shores-mi",
+        "name": "Muskegon-Norton Shores, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 74.236,
+          "Utilities": 91.55,
+          "Other": 97.151
+        },
+        "rppIndex": 91.545
+      },
+      {
+        "slug": "myrtle-beach-conway-north-myrtle-beach-sc",
+        "name": "Myrtle Beach-Conway-North Myrtle Beach, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 83.186,
+          "Utilities": 90.784,
+          "Other": 95.346
+        },
+        "rppIndex": 91.865
+      },
+      {
+        "slug": "napa-ca",
+        "name": "Napa, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 196.898,
+          "Utilities": 154.159,
+          "Other": 104.075
+        },
+        "rppIndex": 115.596
+      },
+      {
+        "slug": "naples-marco-island-fl",
+        "name": "Naples-Marco Island, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 129.612,
+          "Utilities": 91.379,
+          "Other": 95.435
+        },
+        "rppIndex": 101.029
+      },
+      {
+        "slug": "nashville-davidson-murfreesboro-franklin-tn",
+        "name": "Nashville-Davidson--Murfreesboro--Franklin, TN",
+        "categories": {
+          "Goods": 95.742,
+          "Housing": 104.405,
+          "Utilities": 76.137,
+          "Other": 98.075
+        },
+        "rppIndex": 97.737
+      },
+      {
+        "slug": "new-haven-ct",
+        "name": "New Haven, CT",
+        "categories": {
+          "Goods": 100.401,
+          "Housing": 124.75,
+          "Utilities": 139.649,
+          "Other": 101.382
+        },
+        "rppIndex": 105.038
+      },
+      {
+        "slug": "new-orleans-metairie-la",
+        "name": "New Orleans-Metairie, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 86.026,
+          "Utilities": 74.898,
+          "Other": 94.999
+        },
+        "rppIndex": 92.058
+      },
+      {
+        "slug": "new-york-newark-jersey-city-ny-nj",
+        "name": "New York-Newark-Jersey City, NY-NJ",
+        "categories": {
+          "Goods": 111.203,
+          "Housing": 148.777,
+          "Utilities": 128.082,
+          "Other": 107.353
+        },
+        "rppIndex": 113.75
+      },
+      {
+        "slug": "niles-mi",
+        "name": "Niles, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 71.639,
+          "Utilities": 94.837,
+          "Other": 97.151
+        },
+        "rppIndex": 91.506
+      },
+      {
+        "slug": "north-port-bradenton-sarasota-fl",
+        "name": "North Port-Bradenton-Sarasota, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 128.075,
+          "Utilities": 92.051,
+          "Other": 95.435
+        },
+        "rppIndex": 100.344
+      },
+      {
+        "slug": "norwich-new-london-willimantic-ct",
+        "name": "Norwich-New London-Willimantic, CT",
+        "categories": {
+          "Goods": 100.401,
+          "Housing": 93.925,
+          "Utilities": 142.402,
+          "Other": 101.382
+        },
+        "rppIndex": 100.643
+      },
+      {
+        "slug": "ocala-fl",
+        "name": "Ocala, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 86.1,
+          "Utilities": 90.242,
+          "Other": 95.435
+        },
+        "rppIndex": 93.195
+      },
+      {
+        "slug": "odessa-tx",
+        "name": "Odessa, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 89.83,
+          "Utilities": 85.566,
+          "Other": 95.666
+        },
+        "rppIndex": 93.219
+      },
+      {
+        "slug": "ogden-ut",
+        "name": "Ogden, UT",
+        "categories": {
+          "Goods": 101.335,
+          "Housing": 117.95,
+          "Utilities": 72.364,
+          "Other": 101.929
+        },
+        "rppIndex": 103.318
+      },
+      {
+        "slug": "oklahoma-city-ok",
+        "name": "Oklahoma City, OK",
+        "categories": {
+          "Goods": 91.807,
+          "Housing": 73.908,
+          "Utilities": 77.89,
+          "Other": 94.855
+        },
+        "rppIndex": 89.772
+      },
+      {
+        "slug": "olympia-lacey-tumwater-wa",
+        "name": "Olympia-Lacey-Tumwater, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 116.719,
+          "Utilities": 92.0,
+          "Other": 103.537
+        },
+        "rppIndex": 106.074
+      },
+      {
+        "slug": "omaha-ne-ia",
+        "name": "Omaha, NE-IA",
+        "categories": {
+          "Goods": 93.97,
+          "Housing": 86.733,
+          "Utilities": 76.529,
+          "Other": 97.181
+        },
+        "rppIndex": 94.036
+      },
+      {
+        "slug": "orlando-kissimmee-sanford-fl",
+        "name": "Orlando-Kissimmee-Sanford, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 123.364,
+          "Utilities": 90.534,
+          "Other": 95.435
+        },
+        "rppIndex": 99.232
+      },
+      {
+        "slug": "oshkosh-neenah-wi",
+        "name": "Oshkosh-Neenah, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 74.381,
+          "Utilities": 91.336,
+          "Other": 96.812
+        },
+        "rppIndex": 92.211
+      },
+      {
+        "slug": "owensboro-ky",
+        "name": "Owensboro, KY",
+        "categories": {
+          "Goods": 96.237,
+          "Housing": 55.532,
+          "Utilities": 77.898,
+          "Other": 98.652
+        },
+        "rppIndex": 89.47
+      },
+      {
+        "slug": "oxnard-thousand-oaks-ventura-ca",
+        "name": "Oxnard-Thousand Oaks-Ventura, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 171.168,
+          "Utilities": 152.825,
+          "Other": 104.075
+        },
+        "rppIndex": 113.242
+      },
+      {
+        "slug": "paducah-ky-il",
+        "name": "Paducah, KY-IL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 48.547,
+          "Utilities": 79.271,
+          "Other": 98.681
+        },
+        "rppIndex": 86.987
+      },
+      {
+        "slug": "palm-bay-melbourne-titusville-fl",
+        "name": "Palm Bay-Melbourne-Titusville, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 111.764,
+          "Utilities": 91.717,
+          "Other": 95.435
+        },
+        "rppIndex": 97.898
+      },
+      {
+        "slug": "panama-city-panama-city-beach-fl",
+        "name": "Panama City-Panama City Beach, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 96.382,
+          "Utilities": 91.723,
+          "Other": 95.435
+        },
+        "rppIndex": 95.279
+      },
+      {
+        "slug": "parkersburg-vienna-wv",
+        "name": "Parkersburg-Vienna, WV",
+        "categories": {
+          "Goods": 94.492,
+          "Housing": 45.817,
+          "Utilities": 90.184,
+          "Other": 95.495
+        },
+        "rppIndex": 85.244
+      },
+      {
+        "slug": "pensacola-ferry-pass-brent-fl",
+        "name": "Pensacola-Ferry Pass-Brent, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 98.909,
+          "Utilities": 92.099,
+          "Other": 95.435
+        },
+        "rppIndex": 95.659
+      },
+      {
+        "slug": "peoria-il",
+        "name": "Peoria, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 63.992,
+          "Utilities": 90.854,
+          "Other": 97.153
+        },
+        "rppIndex": 90.488
+      },
+      {
+        "slug": "philadelphia-camden-wilmington-pa-nj-de-md",
+        "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+        "categories": {
+          "Goods": 98.733,
+          "Housing": 113.317,
+          "Utilities": 115.167,
+          "Other": 100.841
+        },
+        "rppIndex": 102.124
+      },
+      {
+        "slug": "phoenix-mesa-chandler-az",
+        "name": "Phoenix-Mesa-Chandler, AZ",
+        "categories": {
+          "Goods": 94.746,
+          "Housing": 121.16,
+          "Utilities": 89.253,
+          "Other": 104.958
+        },
+        "rppIndex": 103.476
+      },
+      {
+        "slug": "pinehurst-southern-pines-nc",
+        "name": "Pinehurst-Southern Pines, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 59.556,
+          "Utilities": 87.433,
+          "Other": 94.914
+        },
+        "rppIndex": 86.226
+      },
+      {
+        "slug": "pittsburgh-pa",
+        "name": "Pittsburgh, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 72.14,
+          "Utilities": 108.302,
+          "Other": 98.231
+        },
+        "rppIndex": 95.178
+      },
+      {
+        "slug": "pittsfield-ma",
+        "name": "Pittsfield, MA",
+        "categories": {
+          "Goods": 99.46,
+          "Housing": 73.263,
+          "Utilities": 154.201,
+          "Other": 99.054
+        },
+        "rppIndex": 94.901
+      },
+      {
+        "slug": "pocatello-id",
+        "name": "Pocatello, ID",
+        "categories": {
+          "Goods": 99.305,
+          "Housing": 66.509,
+          "Utilities": 64.993,
+          "Other": 101.528
+        },
+        "rppIndex": 90.693
+      },
+      {
+        "slug": "portland-south-portland-me",
+        "name": "Portland-South Portland, ME",
+        "categories": {
+          "Goods": 98.863,
+          "Housing": 104.988,
+          "Utilities": 142.772,
+          "Other": 101.673
+        },
+        "rppIndex": 101.746
+      },
+      {
+        "slug": "portland-vancouver-hillsboro-or-wa",
+        "name": "Portland-Vancouver-Hillsboro, OR-WA",
+        "categories": {
+          "Goods": 105.906,
+          "Housing": 125.06,
+          "Utilities": 103.228,
+          "Other": 103.804
+        },
+        "rppIndex": 107.484
+      },
+      {
+        "slug": "port-st-lucie-fl",
+        "name": "Port St. Lucie, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 113.698,
+          "Utilities": 90.323,
+          "Other": 95.435
+        },
+        "rppIndex": 98.114
+      },
+      {
+        "slug": "prescott-valley-prescott-az",
+        "name": "Prescott Valley-Prescott, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 98.836,
+          "Utilities": 87.777,
+          "Other": 102.747
+        },
+        "rppIndex": 100.056
+      },
+      {
+        "slug": "providence-warwick-ri-ma",
+        "name": "Providence-Warwick, RI-MA",
+        "categories": {
+          "Goods": 99.931,
+          "Housing": 103.323,
+          "Utilities": 146.009,
+          "Other": 100.188
+        },
+        "rppIndex": 101.421
+      },
+      {
+        "slug": "provo-orem-lehi-ut",
+        "name": "Provo-Orem-Lehi, UT",
+        "categories": {
+          "Goods": 101.335,
+          "Housing": 104.15,
+          "Utilities": 72.237,
+          "Other": 101.929
+        },
+        "rppIndex": 101.124
+      },
+      {
+        "slug": "pueblo-co",
+        "name": "Pueblo, CO",
+        "categories": {
+          "Goods": 98.11,
+          "Housing": 71.505,
+          "Utilities": 80.096,
+          "Other": 102.139
+        },
+        "rppIndex": 93.337
+      },
+      {
+        "slug": "punta-gorda-fl",
+        "name": "Punta Gorda, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 113.378,
+          "Utilities": 91.044,
+          "Other": 95.435
+        },
+        "rppIndex": 98.6
+      },
+      {
+        "slug": "racine-mount-pleasant-wi",
+        "name": "Racine-Mount Pleasant, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 92.029,
+          "Utilities": 90.557,
+          "Other": 96.812
+        },
+        "rppIndex": 95.287
+      },
+      {
+        "slug": "raleigh-cary-nc",
+        "name": "Raleigh-Cary, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 103.376,
+          "Utilities": 88.419,
+          "Other": 94.914
+        },
+        "rppIndex": 95.91
+      },
+      {
+        "slug": "rapid-city-sd",
+        "name": "Rapid City, SD",
+        "categories": {
+          "Goods": 94.067,
+          "Housing": 72.635,
+          "Utilities": 77.581,
+          "Other": 97.676
+        },
+        "rppIndex": 91.5
+      },
+      {
+        "slug": "reading-pa",
+        "name": "Reading, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 85.376,
+          "Utilities": 108.639,
+          "Other": 98.231
+        },
+        "rppIndex": 97.634
+      },
+      {
+        "slug": "redding-ca",
+        "name": "Redding, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 89.516,
+          "Utilities": 158.621,
+          "Other": 104.075
+        },
+        "rppIndex": 102.901
+      },
+      {
+        "slug": "reno-nv",
+        "name": "Reno, NV",
+        "categories": {
+          "Goods": 98.202,
+          "Housing": 123.269,
+          "Utilities": 76.934,
+          "Other": 101.459
+        },
+        "rppIndex": 102.683
+      },
+      {
+        "slug": "richmond-va",
+        "name": "Richmond, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 99.02,
+          "Utilities": 92.161,
+          "Other": 95.245
+        },
+        "rppIndex": 95.701
+      },
+      {
+        "slug": "riverside-san-bernardino-ontario-ca",
+        "name": "Riverside-San Bernardino-Ontario, CA",
+        "categories": {
+          "Goods": 104.525,
+          "Housing": 129.396,
+          "Utilities": 133.643,
+          "Other": 102.296
+        },
+        "rppIndex": 107.802
+      },
+      {
+        "slug": "roanoke-va",
+        "name": "Roanoke, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 78.542,
+          "Utilities": 91.432,
+          "Other": 95.245
+        },
+        "rppIndex": 91.691
+      },
+      {
+        "slug": "rochester-mn",
+        "name": "Rochester, MN",
+        "categories": {
+          "Goods": 94.848,
+          "Housing": 78.698,
+          "Utilities": 85.608,
+          "Other": 96.064
+        },
+        "rppIndex": 92.537
+      },
+      {
+        "slug": "rochester-ny",
+        "name": "Rochester, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 87.457,
+          "Utilities": 133.722,
+          "Other": 98.555
+        },
+        "rppIndex": 97.735
+      },
+      {
+        "slug": "rockford-il",
+        "name": "Rockford, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 70.218,
+          "Utilities": 87.57,
+          "Other": 97.153
+        },
+        "rppIndex": 91.407
+      },
+      {
+        "slug": "rocky-mount-nc",
+        "name": "Rocky Mount, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 56.137,
+          "Utilities": 86.952,
+          "Other": 94.914
+        },
+        "rppIndex": 86.027
+      },
+      {
+        "slug": "rome-ga",
+        "name": "Rome, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 60.369,
+          "Utilities": 92.067,
+          "Other": 95.183
+        },
+        "rppIndex": 88.217
+      },
+      {
+        "slug": "sacramento-roseville-folsom-ca",
+        "name": "Sacramento-Roseville-Folsom, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 130.419,
+          "Utilities": 151.726,
+          "Other": 104.075
+        },
+        "rppIndex": 109.404
+      },
+      {
+        "slug": "saginaw-mi",
+        "name": "Saginaw, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 63.485,
+          "Utilities": 95.273,
+          "Other": 97.151
+        },
+        "rppIndex": 90.194
+      },
+      {
+        "slug": "st-cloud-mn",
+        "name": "St. Cloud, MN",
+        "categories": {
+          "Goods": 94.848,
+          "Housing": 64.984,
+          "Utilities": 86.998,
+          "Other": 96.064
+        },
+        "rppIndex": 88.951
+      },
+      {
+        "slug": "st-george-ut",
+        "name": "St. George, UT",
+        "categories": {
+          "Goods": 101.335,
+          "Housing": 98.235,
+          "Utilities": 72.866,
+          "Other": 101.929
+        },
+        "rppIndex": 100.121
+      },
+      {
+        "slug": "st-joseph-mo-ks",
+        "name": "St. Joseph, MO-KS",
+        "categories": {
+          "Goods": 93.728,
+          "Housing": 55.327,
+          "Utilities": 85.836,
+          "Other": 96.764
+        },
+        "rppIndex": 87.892
+      },
+      {
+        "slug": "st-louis-mo-il",
+        "name": "St. Louis, MO-IL",
+        "categories": {
+          "Goods": 102.314,
+          "Housing": 78.888,
+          "Utilities": 68.852,
+          "Other": 94.723
+        },
+        "rppIndex": 93.623
+      },
+      {
+        "slug": "salem-or",
+        "name": "Salem, OR",
+        "categories": {
+          "Goods": 105.966,
+          "Housing": 110.234,
+          "Utilities": 100.892,
+          "Other": 103.869
+        },
+        "rppIndex": 105.582
+      },
+      {
+        "slug": "salinas-ca",
+        "name": "Salinas, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 146.153,
+          "Utilities": 151.492,
+          "Other": 104.075
+        },
+        "rppIndex": 111.84
+      },
+      {
+        "slug": "salisbury-md",
+        "name": "Salisbury, MD",
+        "categories": {
+          "Goods": 94.864,
+          "Housing": 87.218,
+          "Utilities": 106.597,
+          "Other": 94.834
+        },
+        "rppIndex": 93.352
+      },
+      {
+        "slug": "salt-lake-city-murray-ut",
+        "name": "Salt Lake City-Murray, UT",
+        "categories": {
+          "Goods": 101.335,
+          "Housing": 123.214,
+          "Utilities": 72.188,
+          "Other": 101.929
+        },
+        "rppIndex": 103.897
+      },
+      {
+        "slug": "san-angelo-tx",
+        "name": "San Angelo, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 81.694,
+          "Utilities": 85.069,
+          "Other": 95.666
+        },
+        "rppIndex": 91.838
+      },
+      {
+        "slug": "san-antonio-new-braunfels-tx",
+        "name": "San Antonio-New Braunfels, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 94.661,
+          "Utilities": 84.753,
+          "Other": 95.666
+        },
+        "rppIndex": 94.018
+      },
+      {
+        "slug": "san-diego-chula-vista-carlsbad-ca",
+        "name": "San Diego-Chula Vista-Carlsbad, CA",
+        "categories": {
+          "Goods": 109.16,
+          "Housing": 179.303,
+          "Utilities": 183.995,
+          "Other": 101.159
+        },
+        "rppIndex": 113.288
+      },
+      {
+        "slug": "sandusky-oh",
+        "name": "Sandusky, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 59.73,
+          "Utilities": 92.49,
+          "Other": 96.7
+        },
+        "rppIndex": 88.625
+      },
+      {
+        "slug": "san-francisco-oakland-fremont-ca",
+        "name": "San Francisco-Oakland-Fremont, CA",
+        "categories": {
+          "Goods": 104.56,
+          "Housing": 194.81,
+          "Utilities": 171.297,
+          "Other": 109.957
+        },
+        "rppIndex": 116.511
+      },
+      {
+        "slug": "san-jose-sunnyvale-santa-clara-ca",
+        "name": "San Jose-Sunnyvale-Santa Clara, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 211.406,
+          "Utilities": 152.315,
+          "Other": 104.075
+        },
+        "rppIndex": 113.133
+      },
+      {
+        "slug": "san-luis-obispo-paso-robles-ca",
+        "name": "San Luis Obispo-Paso Robles, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 144.236,
+          "Utilities": 150.12,
+          "Other": 104.075
+        },
+        "rppIndex": 111.267
+      },
+      {
+        "slug": "santa-cruz-watsonville-ca",
+        "name": "Santa Cruz-Watsonville, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 164.353,
+          "Utilities": 152.013,
+          "Other": 104.075
+        },
+        "rppIndex": 112.656
+      },
+      {
+        "slug": "santa-fe-nm",
+        "name": "Santa Fe, NM",
+        "categories": {
+          "Goods": 97.486,
+          "Housing": 108.104,
+          "Utilities": 74.501,
+          "Other": 100.818
+        },
+        "rppIndex": 100.338
+      },
+      {
+        "slug": "santa-maria-santa-barbara-ca",
+        "name": "Santa Maria-Santa Barbara, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 151.798,
+          "Utilities": 148.428,
+          "Other": 104.075
+        },
+        "rppIndex": 111.548
+      },
+      {
+        "slug": "santa-rosa-petaluma-ca",
+        "name": "Santa Rosa-Petaluma, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 139.711,
+          "Utilities": 154.188,
+          "Other": 104.075
+        },
+        "rppIndex": 110.413
+      },
+      {
+        "slug": "savannah-ga",
+        "name": "Savannah, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 85.832,
+          "Utilities": 90.281,
+          "Other": 95.183
+        },
+        "rppIndex": 93.079
+      },
+      {
+        "slug": "scranton-wilkes-barre-pa",
+        "name": "Scranton--Wilkes-Barre, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 66.959,
+          "Utilities": 107.353,
+          "Other": 98.231
+        },
+        "rppIndex": 94.045
+      },
+      {
+        "slug": "seattle-tacoma-bellevue-wa",
+        "name": "Seattle-Tacoma-Bellevue, WA",
+        "categories": {
+          "Goods": 106.723,
+          "Housing": 151.088,
+          "Utilities": 97.236,
+          "Other": 106.476
+        },
+        "rppIndex": 111.934
+      },
+      {
+        "slug": "sebastian-vero-beach-west-vero-corridor-fl",
+        "name": "Sebastian-Vero Beach-West Vero Corridor, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 101.689,
+          "Utilities": 90.352,
+          "Other": 95.435
+        },
+        "rppIndex": 96.216
+      },
+      {
+        "slug": "sebring-fl",
+        "name": "Sebring, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 73.414,
+          "Utilities": 90.364,
+          "Other": 95.435
+        },
+        "rppIndex": 90.571
+      },
+      {
+        "slug": "sheboygan-wi",
+        "name": "Sheboygan, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 80.654,
+          "Utilities": 88.491,
+          "Other": 96.812
+        },
+        "rppIndex": 93.331
+      },
+      {
+        "slug": "sherman-denison-tx",
+        "name": "Sherman-Denison, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 89.013,
+          "Utilities": 86.476,
+          "Other": 95.666
+        },
+        "rppIndex": 93.022
+      },
+      {
+        "slug": "shreveport-bossier-city-la",
+        "name": "Shreveport-Bossier City, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 52.319,
+          "Utilities": 76.503,
+          "Other": 94.999
+        },
+        "rppIndex": 84.464
+      },
+      {
+        "slug": "sierra-vista-douglas-az",
+        "name": "Sierra Vista-Douglas, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 61.693,
+          "Utilities": 88.563,
+          "Other": 102.747
+        },
+        "rppIndex": 90.978
+      },
+      {
+        "slug": "sioux-city-ia-ne-sd",
+        "name": "Sioux City, IA-NE-SD",
+        "categories": {
+          "Goods": 93.532,
+          "Housing": 58.115,
+          "Utilities": 81.187,
+          "Other": 97.052
+        },
+        "rppIndex": 88.43
+      },
+      {
+        "slug": "sioux-falls-sd-mn",
+        "name": "Sioux Falls, SD-MN",
+        "categories": {
+          "Goods": 94.087,
+          "Housing": 77.606,
+          "Utilities": 79.529,
+          "Other": 97.639
+        },
+        "rppIndex": 93.194
+      },
+      {
+        "slug": "slidell-mandeville-covington-la",
+        "name": "Slidell-Mandeville-Covington, LA",
+        "categories": {
+          "Goods": 92.315,
+          "Housing": 85.479,
+          "Utilities": 74.654,
+          "Other": 94.999
+        },
+        "rppIndex": 92.071
+      },
+      {
+        "slug": "south-bend-mishawaka-in-mi",
+        "name": "South Bend-Mishawaka, IN-MI",
+        "categories": {
+          "Goods": 95.11,
+          "Housing": 74.422,
+          "Utilities": 87.07,
+          "Other": 96.454
+        },
+        "rppIndex": 91.773
+      },
+      {
+        "slug": "spartanburg-sc",
+        "name": "Spartanburg, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 68.275,
+          "Utilities": 90.806,
+          "Other": 95.346
+        },
+        "rppIndex": 89.369
+      },
+      {
+        "slug": "spokane-spokane-valley-wa",
+        "name": "Spokane-Spokane Valley, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 96.955,
+          "Utilities": 91.632,
+          "Other": 103.537
+        },
+        "rppIndex": 102.481
+      },
+      {
+        "slug": "springfield-il",
+        "name": "Springfield, IL",
+        "categories": {
+          "Goods": 95.588,
+          "Housing": 71.44,
+          "Utilities": 91.319,
+          "Other": 97.153
+        },
+        "rppIndex": 91.967
+      },
+      {
+        "slug": "springfield-ma",
+        "name": "Springfield, MA",
+        "categories": {
+          "Goods": 99.46,
+          "Housing": 75.729,
+          "Utilities": 156.981,
+          "Other": 99.054
+        },
+        "rppIndex": 95.835
+      },
+      {
+        "slug": "springfield-mo",
+        "name": "Springfield, MO",
+        "categories": {
+          "Goods": 93.736,
+          "Housing": 65.509,
+          "Utilities": 83.301,
+          "Other": 96.712
+        },
+        "rppIndex": 89.96
+      },
+      {
+        "slug": "springfield-oh",
+        "name": "Springfield, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 61.755,
+          "Utilities": 92.948,
+          "Other": 96.7
+        },
+        "rppIndex": 89.646
+      },
+      {
+        "slug": "state-college-pa",
+        "name": "State College, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 85.565,
+          "Utilities": 109.299,
+          "Other": 98.231
+        },
+        "rppIndex": 97.195
+      },
+      {
+        "slug": "staunton-stuarts-draft-va",
+        "name": "Staunton-Stuarts Draft, VA",
+        "categories": {
+          "Goods": 94.976,
+          "Housing": 68.076,
+          "Utilities": 92.295,
+          "Other": 95.245
+        },
+        "rppIndex": 89.157
+      },
+      {
+        "slug": "stockton-lodi-ca",
+        "name": "Stockton-Lodi, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 115.66,
+          "Utilities": 156.527,
+          "Other": 104.075
+        },
+        "rppIndex": 107.715
+      },
+      {
+        "slug": "sumter-sc",
+        "name": "Sumter, SC",
+        "categories": {
+          "Goods": 94.403,
+          "Housing": 60.797,
+          "Utilities": 89.188,
+          "Other": 95.346
+        },
+        "rppIndex": 85.984
+      },
+      {
+        "slug": "syracuse-ny",
+        "name": "Syracuse, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 80.895,
+          "Utilities": 133.619,
+          "Other": 98.555
+        },
+        "rppIndex": 96.437
+      },
+      {
+        "slug": "tallahassee-fl",
+        "name": "Tallahassee, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 78.643,
+          "Utilities": 91.028,
+          "Other": 95.435
+        },
+        "rppIndex": 92.004
+      },
+      {
+        "slug": "tampa-st-petersburg-clearwater-fl",
+        "name": "Tampa-St. Petersburg-Clearwater, FL",
+        "categories": {
+          "Goods": 98.953,
+          "Housing": 125.745,
+          "Utilities": 93.215,
+          "Other": 99.851
+        },
+        "rppIndex": 103.428
+      },
+      {
+        "slug": "terre-haute-in",
+        "name": "Terre Haute, IN",
+        "categories": {
+          "Goods": 95.068,
+          "Housing": 52.091,
+          "Utilities": 87.329,
+          "Other": 96.312
+        },
+        "rppIndex": 86.928
+      },
+      {
+        "slug": "texarkana-tx-ar",
+        "name": "Texarkana, TX-AR",
+        "categories": {
+          "Goods": 92.048,
+          "Housing": 49.431,
+          "Utilities": 81.684,
+          "Other": 95.308
+        },
+        "rppIndex": 83.603
+      },
+      {
+        "slug": "toledo-oh",
+        "name": "Toledo, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 67.473,
+          "Utilities": 92.247,
+          "Other": 96.7
+        },
+        "rppIndex": 90.777
+      },
+      {
+        "slug": "topeka-ks",
+        "name": "Topeka, KS",
+        "categories": {
+          "Goods": 93.635,
+          "Housing": 65.432,
+          "Utilities": 89.663,
+          "Other": 97.383
+        },
+        "rppIndex": 90.116
+      },
+      {
+        "slug": "traverse-city-mi",
+        "name": "Traverse City, MI",
+        "categories": {
+          "Goods": 95.334,
+          "Housing": 78.11,
+          "Utilities": 90.044,
+          "Other": 97.151
+        },
+        "rppIndex": 92.645
+      },
+      {
+        "slug": "trenton-princeton-nj",
+        "name": "Trenton-Princeton, NJ",
+        "categories": {
+          "Goods": 100.552,
+          "Housing": 134.884,
+          "Utilities": 116.483,
+          "Other": 98.372
+        },
+        "rppIndex": 103.819
+      },
+      {
+        "slug": "tucson-az",
+        "name": "Tucson, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 91.782,
+          "Utilities": 86.143,
+          "Other": 102.747
+        },
+        "rppIndex": 98.726
+      },
+      {
+        "slug": "tulsa-ok",
+        "name": "Tulsa, OK",
+        "categories": {
+          "Goods": 91.807,
+          "Housing": 68.534,
+          "Utilities": 77.799,
+          "Other": 94.855
+        },
+        "rppIndex": 88.684
+      },
+      {
+        "slug": "tuscaloosa-al",
+        "name": "Tuscaloosa, AL",
+        "categories": {
+          "Goods": 96.008,
+          "Housing": 58.912,
+          "Utilities": 89.284,
+          "Other": 99.234
+        },
+        "rppIndex": 88.883
+      },
+      {
+        "slug": "twin-falls-id",
+        "name": "Twin Falls, ID",
+        "categories": {
+          "Goods": 99.305,
+          "Housing": 73.814,
+          "Utilities": 65.204,
+          "Other": 101.528
+        },
+        "rppIndex": 93.72
+      },
+      {
+        "slug": "tyler-tx",
+        "name": "Tyler, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 79.741,
+          "Utilities": 87.098,
+          "Other": 95.666
+        },
+        "rppIndex": 91.511
+      },
+      {
+        "slug": "urban-honolulu-hi",
+        "name": "Urban Honolulu, HI",
+        "categories": {
+          "Goods": 113.685,
+          "Housing": 135.859,
+          "Utilities": 167.891,
+          "Other": 102.359
+        },
+        "rppIndex": 110.757
+      },
+      {
+        "slug": "utica-rome-ny",
+        "name": "Utica-Rome, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 66.239,
+          "Utilities": 131.471,
+          "Other": 98.555
+        },
+        "rppIndex": 93.3
+      },
+      {
+        "slug": "valdosta-ga",
+        "name": "Valdosta, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 59.284,
+          "Utilities": 89.643,
+          "Other": 95.183
+        },
+        "rppIndex": 86.391
+      },
+      {
+        "slug": "vallejo-ca",
+        "name": "Vallejo, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 142.159,
+          "Utilities": 152.974,
+          "Other": 104.075
+        },
+        "rppIndex": 111.167
+      },
+      {
+        "slug": "victoria-tx",
+        "name": "Victoria, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 69.125,
+          "Utilities": 88.485,
+          "Other": 95.666
+        },
+        "rppIndex": 89.249
+      },
+      {
+        "slug": "vineland-nj",
+        "name": "Vineland, NJ",
+        "categories": {
+          "Goods": 100.552,
+          "Housing": 83.554,
+          "Utilities": 113.333,
+          "Other": 98.372
+        },
+        "rppIndex": 96.538
+      },
+      {
+        "slug": "virginia-beach-chesapeake-norfolk-va-nc",
+        "name": "Virginia Beach-Chesapeake-Norfolk, VA-NC",
+        "categories": {
+          "Goods": 94.971,
+          "Housing": 99.959,
+          "Utilities": 92.768,
+          "Other": 95.235
+        },
+        "rppIndex": 95.896
+      },
+      {
+        "slug": "visalia-ca",
+        "name": "Visalia, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 84.152,
+          "Utilities": 158.467,
+          "Other": 104.075
+        },
+        "rppIndex": 102.167
+      },
+      {
+        "slug": "waco-tx",
+        "name": "Waco, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 83.807,
+          "Utilities": 84.372,
+          "Other": 95.666
+        },
+        "rppIndex": 91.972
+      },
+      {
+        "slug": "walla-walla-wa",
+        "name": "Walla Walla, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 86.301,
+          "Utilities": 94.292,
+          "Other": 103.537
+        },
+        "rppIndex": 100.586
+      },
+      {
+        "slug": "warner-robins-ga",
+        "name": "Warner Robins, GA",
+        "categories": {
+          "Goods": 94.456,
+          "Housing": 79.265,
+          "Utilities": 90.276,
+          "Other": 95.183
+        },
+        "rppIndex": 91.61
+      },
+      {
+        "slug": "washington-arlington-alexandria-dc-va-md-wv",
+        "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+        "categories": {
+          "Goods": 105.145,
+          "Housing": 150.852,
+          "Utilities": 114.507,
+          "Other": 99.936
+        },
+        "rppIndex": 107.68
+      },
+      {
+        "slug": "waterbury-shelton-ct",
+        "name": "Waterbury-Shelton, CT",
+        "categories": {
+          "Goods": 100.401,
+          "Housing": 89.616,
+          "Utilities": 141.96,
+          "Other": 101.382
+        },
+        "rppIndex": 99.966
+      },
+      {
+        "slug": "waterloo-cedar-falls-ia",
+        "name": "Waterloo-Cedar Falls, IA",
+        "categories": {
+          "Goods": 93.345,
+          "Housing": 62.791,
+          "Utilities": 81.63,
+          "Other": 96.856
+        },
+        "rppIndex": 88.833
+      },
+      {
+        "slug": "watertown-fort-drum-ny",
+        "name": "Watertown-Fort Drum, NY",
+        "categories": {
+          "Goods": 100.791,
+          "Housing": 53.176,
+          "Utilities": 132.495,
+          "Other": 98.555
+        },
+        "rppIndex": 88.745
+      },
+      {
+        "slug": "wausau-wi",
+        "name": "Wausau, WI",
+        "categories": {
+          "Goods": 95.433,
+          "Housing": 71.411,
+          "Utilities": 91.351,
+          "Other": 96.812
+        },
+        "rppIndex": 92.004
+      },
+      {
+        "slug": "weirton-steubenville-wv-oh",
+        "name": "Weirton-Steubenville, WV-OH",
+        "categories": {
+          "Goods": 94.544,
+          "Housing": 52.614,
+          "Utilities": 93.239,
+          "Other": 95.551
+        },
+        "rppIndex": 86.763
+      },
+      {
+        "slug": "wenatchee-east-wenatchee-wa",
+        "name": "Wenatchee-East Wenatchee, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 115.454,
+          "Utilities": 99.047,
+          "Other": 103.537
+        },
+        "rppIndex": 106.364
+      },
+      {
+        "slug": "wheeling-wv-oh",
+        "name": "Wheeling, WV-OH",
+        "categories": {
+          "Goods": 94.536,
+          "Housing": 51.68,
+          "Utilities": 92.574,
+          "Other": 95.542
+        },
+        "rppIndex": 85.93
+      },
+      {
+        "slug": "wichita-ks",
+        "name": "Wichita, KS",
+        "categories": {
+          "Goods": 93.635,
+          "Housing": 66.315,
+          "Utilities": 89.283,
+          "Other": 97.383
+        },
+        "rppIndex": 90.35
+      },
+      {
+        "slug": "wichita-falls-tx",
+        "name": "Wichita Falls, TX",
+        "categories": {
+          "Goods": 92.218,
+          "Housing": 68.164,
+          "Utilities": 86.94,
+          "Other": 95.666
+        },
+        "rppIndex": 88.858
+      },
+      {
+        "slug": "wildwood-the-villages-fl",
+        "name": "Wildwood-The Villages, FL",
+        "categories": {
+          "Goods": 94.594,
+          "Housing": 51.692,
+          "Utilities": 93.119,
+          "Other": 95.435
+        },
+        "rppIndex": 83.745
+      },
+      {
+        "slug": "williamsport-pa",
+        "name": "Williamsport, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 64.364,
+          "Utilities": 108.291,
+          "Other": 98.231
+        },
+        "rppIndex": 92.542
+      },
+      {
+        "slug": "wilmington-nc",
+        "name": "Wilmington, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 93.407,
+          "Utilities": 86.934,
+          "Other": 94.914
+        },
+        "rppIndex": 94.39
+      },
+      {
+        "slug": "winchester-va-wv",
+        "name": "Winchester, VA-WV",
+        "categories": {
+          "Goods": 94.905,
+          "Housing": 91.957,
+          "Utilities": 92.209,
+          "Other": 95.284
+        },
+        "rppIndex": 94.549
+      },
+      {
+        "slug": "winston-salem-nc",
+        "name": "Winston-Salem, NC",
+        "categories": {
+          "Goods": 94.84,
+          "Housing": 71.481,
+          "Utilities": 87.593,
+          "Other": 94.914
+        },
+        "rppIndex": 89.979
+      },
+      {
+        "slug": "worcester-ma",
+        "name": "Worcester, MA",
+        "categories": {
+          "Goods": 99.46,
+          "Housing": 112.665,
+          "Utilities": 155.84,
+          "Other": 99.054
+        },
+        "rppIndex": 101.973
+      },
+      {
+        "slug": "yakima-wa",
+        "name": "Yakima, WA",
+        "categories": {
+          "Goods": 105.615,
+          "Housing": 72.492,
+          "Utilities": 92.053,
+          "Other": 103.537
+        },
+        "rppIndex": 97.91
+      },
+      {
+        "slug": "york-hanover-pa",
+        "name": "York-Hanover, PA",
+        "categories": {
+          "Goods": 101.766,
+          "Housing": 79.837,
+          "Utilities": 108.27,
+          "Other": 98.231
+        },
+        "rppIndex": 96.515
+      },
+      {
+        "slug": "youngstown-warren-oh",
+        "name": "Youngstown-Warren, OH",
+        "categories": {
+          "Goods": 95.116,
+          "Housing": 53.422,
+          "Utilities": 92.175,
+          "Other": 96.7
+        },
+        "rppIndex": 86.68
+      },
+      {
+        "slug": "yuba-city-ca",
+        "name": "Yuba City, CA",
+        "categories": {
+          "Goods": 106.495,
+          "Housing": 108.845,
+          "Utilities": 159.75,
+          "Other": 104.075
+        },
+        "rppIndex": 106.974
+      },
+      {
+        "slug": "yuma-az",
+        "name": "Yuma, AZ",
+        "categories": {
+          "Goods": 98.127,
+          "Housing": 73.781,
+          "Utilities": 84.718,
+          "Other": 102.747
+        },
+        "rppIndex": 94.531
+      }
+    ]
+  }
+}

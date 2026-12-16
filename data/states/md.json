@@ -1,0 +1,247 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "MD",
+    "name": "Maryland",
+    "slug": "maryland",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 1000,
+            "rate": 0.02
+          },
+          {
+            "from": 1000,
+            "to": 2000,
+            "rate": 0.03
+          },
+          {
+            "from": 2000,
+            "to": 3000,
+            "rate": 0.04
+          },
+          {
+            "from": 3000,
+            "to": 100000,
+            "rate": 0.0475
+          },
+          {
+            "from": 100000,
+            "to": 125000,
+            "rate": 0.05
+          },
+          {
+            "from": 125000,
+            "to": 150000,
+            "rate": 0.0525
+          },
+          {
+            "from": 150000,
+            "to": 250000,
+            "rate": 0.055
+          },
+          {
+            "from": 250000,
+            "to": 500000,
+            "rate": 0.0575
+          },
+          {
+            "from": 500000,
+            "to": 1000000,
+            "rate": 0.0625
+          },
+          {
+            "from": 1000000,
+            "to": null,
+            "rate": 0.065
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 1000,
+            "rate": 0.02
+          },
+          {
+            "from": 1000,
+            "to": 2000,
+            "rate": 0.03
+          },
+          {
+            "from": 2000,
+            "to": 3000,
+            "rate": 0.04
+          },
+          {
+            "from": 3000,
+            "to": 150000,
+            "rate": 0.0475
+          },
+          {
+            "from": 150000,
+            "to": 175000,
+            "rate": 0.05
+          },
+          {
+            "from": 175000,
+            "to": 225000,
+            "rate": 0.0525
+          },
+          {
+            "from": 225000,
+            "to": 300000,
+            "rate": 0.055
+          },
+          {
+            "from": 300000,
+            "to": 600000,
+            "rate": 0.0575
+          },
+          {
+            "from": 600000,
+            "to": 1200000,
+            "rate": 0.0625
+          },
+          {
+            "from": 1200000,
+            "to": null,
+            "rate": 0.065
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 1000,
+            "rate": 0.02
+          },
+          {
+            "from": 1000,
+            "to": 2000,
+            "rate": 0.03
+          },
+          {
+            "from": 2000,
+            "to": 3000,
+            "rate": 0.04
+          },
+          {
+            "from": 3000,
+            "to": 150000,
+            "rate": 0.0475
+          },
+          {
+            "from": 150000,
+            "to": 175000,
+            "rate": 0.05
+          },
+          {
+            "from": 175000,
+            "to": 225000,
+            "rate": 0.0525
+          },
+          {
+            "from": 225000,
+            "to": 300000,
+            "rate": 0.055
+          },
+          {
+            "from": 300000,
+            "to": 600000,
+            "rate": 0.0575
+          },
+          {
+            "from": 600000,
+            "to": 1200000,
+            "rate": 0.0625
+          },
+          {
+            "from": 1200000,
+            "to": null,
+            "rate": 0.065
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3350,
+        "mfj": 6700,
+        "hoh": 6700
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the 2026 estimated-tax worksheet and adjusted wages as federal AGI. Counts the filer, joint spouse and eligible dependents. Excludes local tax, credits, and special age and blindness allowances."
+      ],
+      "exemptionTiers": {
+        "single": [
+          {
+            "through": 100000,
+            "amount": 3200
+          },
+          {
+            "through": 125000,
+            "amount": 1600
+          },
+          {
+            "through": 150000,
+            "amount": 800
+          },
+          {
+            "amount": 0
+          }
+        ],
+        "mfj": [
+          {
+            "through": 150000,
+            "amount": 3200
+          },
+          {
+            "through": 175000,
+            "amount": 1600
+          },
+          {
+            "through": 200000,
+            "amount": 800
+          },
+          {
+            "amount": 0
+          }
+        ],
+        "hoh": [
+          {
+            "through": 150000,
+            "amount": 3200
+          },
+          {
+            "through": 175000,
+            "amount": 1600
+          },
+          {
+            "through": 200000,
+            "amount": 800
+          },
+          {
+            "amount": 0
+          }
+        ]
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "estimate"
+  }
+}

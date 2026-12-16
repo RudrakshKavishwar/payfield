@@ -1,0 +1,149 @@
+{
+  "taxYear": 2026,
+  "source": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2026_D40ES_Book_wLinks04012026.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "DC",
+    "name": "District of Columbia",
+    "slug": "district-of-columbia",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0.04
+          },
+          {
+            "from": 10000,
+            "to": 40000,
+            "rate": 0.06
+          },
+          {
+            "from": 40000,
+            "to": 60000,
+            "rate": 0.065
+          },
+          {
+            "from": 60000,
+            "to": 250000,
+            "rate": 0.085
+          },
+          {
+            "from": 250000,
+            "to": 500000,
+            "rate": 0.0925
+          },
+          {
+            "from": 500000,
+            "to": 1000000,
+            "rate": 0.0975
+          },
+          {
+            "from": 1000000,
+            "to": null,
+            "rate": 0.1075
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0.04
+          },
+          {
+            "from": 10000,
+            "to": 40000,
+            "rate": 0.06
+          },
+          {
+            "from": 40000,
+            "to": 60000,
+            "rate": 0.065
+          },
+          {
+            "from": 60000,
+            "to": 250000,
+            "rate": 0.085
+          },
+          {
+            "from": 250000,
+            "to": 500000,
+            "rate": 0.0925
+          },
+          {
+            "from": 500000,
+            "to": 1000000,
+            "rate": 0.0975
+          },
+          {
+            "from": 1000000,
+            "to": null,
+            "rate": 0.1075
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 10000,
+            "rate": 0.04
+          },
+          {
+            "from": 10000,
+            "to": 40000,
+            "rate": 0.06
+          },
+          {
+            "from": 40000,
+            "to": 60000,
+            "rate": 0.065
+          },
+          {
+            "from": 60000,
+            "to": 250000,
+            "rate": 0.085
+          },
+          {
+            "from": 250000,
+            "to": 500000,
+            "rate": 0.0925
+          },
+          {
+            "from": 500000,
+            "to": 1000000,
+            "rate": 0.0975
+          },
+          {
+            "from": 1000000,
+            "to": null,
+            "rate": 0.1075
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15000,
+        "mfj": 30000,
+        "hoh": 22500
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the 2026 Office of Tax and Revenue standard deductions by filing status under DC Law 26-189. Excludes credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

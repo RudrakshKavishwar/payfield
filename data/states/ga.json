@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://dor.georgia.gov/taxes/important-tax-updates",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "GA",
+    "name": "Georgia",
+    "slug": "georgia",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0499,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 15000,
+        "mfj": 30000,
+        "hoh": 15000
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

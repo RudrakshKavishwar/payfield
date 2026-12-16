@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.revenue.nh.gov/efile/interest-dividends.htm",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "NH",
+    "name": "New Hampshire",
+    "slug": "new-hampshire",
+    "incomeTax": {
+      "type": "none",
+      "base": "wages",
+      "flatRate": null,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "No state tax on wages."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

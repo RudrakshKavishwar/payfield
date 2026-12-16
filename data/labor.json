@@ -1,0 +1,317 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.bls.gov/oes/tables.htm",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "observationYear": 2025,
+    "states": [
+      {
+        "code": "AL",
+        "series": "OEUS010000000000000000001",
+        "employment": 2113660,
+        "annualMean": 57500
+      },
+      {
+        "code": "AK",
+        "series": "OEUS020000000000000000001",
+        "employment": 325570,
+        "annualMean": 74720
+      },
+      {
+        "code": "AZ",
+        "series": "OEUS040000000000000000001",
+        "employment": 3239430,
+        "annualMean": 67620
+      },
+      {
+        "code": "AR",
+        "series": "OEUS050000000000000000001",
+        "employment": 1303630,
+        "annualMean": 54890
+      },
+      {
+        "code": "CA",
+        "series": "OEUS060000000000000000001",
+        "employment": 18213700,
+        "annualMean": 80690
+      },
+      {
+        "code": "CO",
+        "series": "OEUS080000000000000000001",
+        "employment": 2873900,
+        "annualMean": 77190
+      },
+      {
+        "code": "CT",
+        "series": "OEUS090000000000000000001",
+        "employment": 1696170,
+        "annualMean": 77420
+      },
+      {
+        "code": "DE",
+        "series": "OEUS100000000000000000001",
+        "employment": 484790,
+        "annualMean": 69880
+      },
+      {
+        "code": "DC",
+        "series": "OEUS110000000000000000001",
+        "employment": 701920,
+        "annualMean": 111010
+      },
+      {
+        "code": "FL",
+        "series": "OEUS120000000000000000001",
+        "employment": 9929860,
+        "annualMean": 64670
+      },
+      {
+        "code": "GA",
+        "series": "OEUS130000000000000000001",
+        "employment": 4889170,
+        "annualMean": 65920
+      },
+      {
+        "code": "HI",
+        "series": "OEUS150000000000000000001",
+        "employment": 627530,
+        "annualMean": 70270
+      },
+      {
+        "code": "ID",
+        "series": "OEUS160000000000000000001",
+        "employment": 857440,
+        "annualMean": 61170
+      },
+      {
+        "code": "IL",
+        "series": "OEUS170000000000000000001",
+        "employment": 6098130,
+        "annualMean": 71130
+      },
+      {
+        "code": "IN",
+        "series": "OEUS180000000000000000001",
+        "employment": 3201220,
+        "annualMean": 60840
+      },
+      {
+        "code": "IA",
+        "series": "OEUS190000000000000000001",
+        "employment": 1559240,
+        "annualMean": 59830
+      },
+      {
+        "code": "KS",
+        "series": "OEUS200000000000000000001",
+        "employment": 1437520,
+        "annualMean": 60640
+      },
+      {
+        "code": "KY",
+        "series": "OEUS210000000000000000001",
+        "employment": 2000360,
+        "annualMean": 58990
+      },
+      {
+        "code": "LA",
+        "series": "OEUS220000000000000000001",
+        "employment": 1934900,
+        "annualMean": 56600
+      },
+      {
+        "code": "ME",
+        "series": "OEUS230000000000000000001",
+        "employment": 640610,
+        "annualMean": 65780
+      },
+      {
+        "code": "MD",
+        "series": "OEUS240000000000000000001",
+        "employment": 2763030,
+        "annualMean": 77580
+      },
+      {
+        "code": "MA",
+        "series": "OEUS250000000000000000001",
+        "employment": 3637650,
+        "annualMean": 85610
+      },
+      {
+        "code": "MI",
+        "series": "OEUS260000000000000000001",
+        "employment": 4403730,
+        "annualMean": 64920
+      },
+      {
+        "code": "MN",
+        "series": "OEUS270000000000000000001",
+        "employment": 2949820,
+        "annualMean": 71160
+      },
+      {
+        "code": "MS",
+        "series": "OEUS280000000000000000001",
+        "employment": 1163030,
+        "annualMean": 50810
+      },
+      {
+        "code": "MO",
+        "series": "OEUS290000000000000000001",
+        "employment": 2936050,
+        "annualMean": 62160
+      },
+      {
+        "code": "MT",
+        "series": "OEUS300000000000000000001",
+        "employment": 511580,
+        "annualMean": 60880
+      },
+      {
+        "code": "NE",
+        "series": "OEUS310000000000000000001",
+        "employment": 1024370,
+        "annualMean": 62400
+      },
+      {
+        "code": "NV",
+        "series": "OEUS320000000000000000001",
+        "employment": 1551540,
+        "annualMean": 62050
+      },
+      {
+        "code": "NH",
+        "series": "OEUS330000000000000000001",
+        "employment": 683290,
+        "annualMean": 71360
+      },
+      {
+        "code": "NJ",
+        "series": "OEUS340000000000000000001",
+        "employment": 4285720,
+        "annualMean": 78040
+      },
+      {
+        "code": "NM",
+        "series": "OEUS350000000000000000001",
+        "employment": 870970,
+        "annualMean": 62330
+      },
+      {
+        "code": "NY",
+        "series": "OEUS360000000000000000001",
+        "employment": 9688000,
+        "annualMean": 82460
+      },
+      {
+        "code": "NC",
+        "series": "OEUS370000000000000000001",
+        "employment": 4941820,
+        "annualMean": 64290
+      },
+      {
+        "code": "ND",
+        "series": "OEUS380000000000000000001",
+        "employment": 429430,
+        "annualMean": 64050
+      },
+      {
+        "code": "OH",
+        "series": "OEUS390000000000000000001",
+        "employment": 5550180,
+        "annualMean": 64390
+      },
+      {
+        "code": "OK",
+        "series": "OEUS400000000000000000001",
+        "employment": 1707680,
+        "annualMean": 56950
+      },
+      {
+        "code": "OR",
+        "series": "OEUS410000000000000000001",
+        "employment": 1967130,
+        "annualMean": 72460
+      },
+      {
+        "code": "PA",
+        "series": "OEUS420000000000000000001",
+        "employment": 6064600,
+        "annualMean": 65730
+      },
+      {
+        "code": "RI",
+        "series": "OEUS440000000000000000001",
+        "employment": 501340,
+        "annualMean": 71900
+      },
+      {
+        "code": "SC",
+        "series": "OEUS450000000000000000001",
+        "employment": 2305080,
+        "annualMean": 59280
+      },
+      {
+        "code": "SD",
+        "series": "OEUS460000000000000000001",
+        "employment": 457380,
+        "annualMean": 57610
+      },
+      {
+        "code": "TN",
+        "series": "OEUS470000000000000000001",
+        "employment": 3278760,
+        "annualMean": 60800
+      },
+      {
+        "code": "TX",
+        "series": "OEUS480000000000000000001",
+        "employment": 14071160,
+        "annualMean": 65750
+      },
+      {
+        "code": "UT",
+        "series": "OEUS490000000000000000001",
+        "employment": 1735590,
+        "annualMean": 66290
+      },
+      {
+        "code": "VT",
+        "series": "OEUS500000000000000000001",
+        "employment": 303890,
+        "annualMean": 69050
+      },
+      {
+        "code": "VA",
+        "series": "OEUS510000000000000000001",
+        "employment": 4109320,
+        "annualMean": 74040
+      },
+      {
+        "code": "WA",
+        "series": "OEUS530000000000000000001",
+        "employment": 3550970,
+        "annualMean": 83330
+      },
+      {
+        "code": "WV",
+        "series": "OEUS540000000000000000001",
+        "employment": 701610,
+        "annualMean": 56470
+      },
+      {
+        "code": "WI",
+        "series": "OEUS550000000000000000001",
+        "employment": 2941540,
+        "annualMean": 64270
+      },
+      {
+        "code": "WY",
+        "series": "OEUS560000000000000000001",
+        "employment": 280740,
+        "annualMean": 61560
+      }
+    ]
+  }
+}

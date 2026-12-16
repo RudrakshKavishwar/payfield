@@ -1,0 +1,215 @@
+{
+  "taxYear": 2026,
+  "source": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "MO",
+    "name": "Missouri",
+    "slug": "missouri",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "federal",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 1348,
+            "rate": 0,
+            "baseTax": 0
+          },
+          {
+            "from": 1348,
+            "to": 2696,
+            "rate": 0.02,
+            "baseTax": 0
+          },
+          {
+            "from": 2696,
+            "to": 4044,
+            "rate": 0.025,
+            "baseTax": 27
+          },
+          {
+            "from": 4044,
+            "to": 5392,
+            "rate": 0.03,
+            "baseTax": 61
+          },
+          {
+            "from": 5392,
+            "to": 6740,
+            "rate": 0.035,
+            "baseTax": 101
+          },
+          {
+            "from": 6740,
+            "to": 8088,
+            "rate": 0.04,
+            "baseTax": 148
+          },
+          {
+            "from": 8088,
+            "to": 9436,
+            "rate": 0.045,
+            "baseTax": 202
+          },
+          {
+            "from": 9436,
+            "to": null,
+            "rate": 0.047,
+            "baseTax": 263
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 1348,
+            "rate": 0,
+            "baseTax": 0
+          },
+          {
+            "from": 1348,
+            "to": 2696,
+            "rate": 0.02,
+            "baseTax": 0
+          },
+          {
+            "from": 2696,
+            "to": 4044,
+            "rate": 0.025,
+            "baseTax": 27
+          },
+          {
+            "from": 4044,
+            "to": 5392,
+            "rate": 0.03,
+            "baseTax": 61
+          },
+          {
+            "from": 5392,
+            "to": 6740,
+            "rate": 0.035,
+            "baseTax": 101
+          },
+          {
+            "from": 6740,
+            "to": 8088,
+            "rate": 0.04,
+            "baseTax": 148
+          },
+          {
+            "from": 8088,
+            "to": 9436,
+            "rate": 0.045,
+            "baseTax": 202
+          },
+          {
+            "from": 9436,
+            "to": null,
+            "rate": 0.047,
+            "baseTax": 263
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 1348,
+            "rate": 0,
+            "baseTax": 0
+          },
+          {
+            "from": 1348,
+            "to": 2696,
+            "rate": 0.02,
+            "baseTax": 0
+          },
+          {
+            "from": 2696,
+            "to": 4044,
+            "rate": 0.025,
+            "baseTax": 27
+          },
+          {
+            "from": 4044,
+            "to": 5392,
+            "rate": 0.03,
+            "baseTax": 61
+          },
+          {
+            "from": 5392,
+            "to": 6740,
+            "rate": 0.035,
+            "baseTax": 101
+          },
+          {
+            "from": 6740,
+            "to": 8088,
+            "rate": 0.04,
+            "baseTax": 148
+          },
+          {
+            "from": 8088,
+            "to": 9436,
+            "rate": 0.045,
+            "baseTax": 202
+          },
+          {
+            "from": 9436,
+            "to": null,
+            "rate": 0.047,
+            "baseTax": 263
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "One wage earner. Includes the percentage deduction for net federal tax, using adjusted wages as Missouri income. Assumes no separate state adjustments."
+      ],
+      "federalOffset": {
+        "method": "share",
+        "cap": {
+          "single": 5000,
+          "mfj": 10000,
+          "hoh": 5000
+        },
+        "bands": [
+          {
+            "through": 25000,
+            "rate": 0.35
+          },
+          {
+            "through": 50000,
+            "rate": 0.25
+          },
+          {
+            "through": 100000,
+            "rate": 0.15
+          },
+          {
+            "through": 125000,
+            "rate": 0.05
+          }
+        ]
+      },
+      "computation": "upperInclusive"
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.pa.gov/agencies/revenue/resources/tax-rates/personal-income-tax-rates",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "PA",
+    "name": "Pennsylvania",
+    "slug": "pennsylvania",
+    "incomeTax": {
+      "type": "flat",
+      "base": "wages",
+      "flatRate": 0.0307,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses wages before traditional retirement deferrals. Assumes health premiums qualify."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

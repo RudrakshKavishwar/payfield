@@ -1,0 +1,132 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "OR",
+    "name": "Oregon",
+    "slug": "oregon",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 4550,
+            "rate": 0.0475,
+            "baseTax": 0
+          },
+          {
+            "from": 4550,
+            "to": 11400,
+            "rate": 0.0675,
+            "baseTax": 216
+          },
+          {
+            "from": 11400,
+            "to": 125000,
+            "rate": 0.0875,
+            "baseTax": 678
+          },
+          {
+            "from": 125000,
+            "to": null,
+            "rate": 0.099,
+            "baseTax": 10618
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 9100,
+            "rate": 0.0475,
+            "baseTax": 0
+          },
+          {
+            "from": 9100,
+            "to": 22800,
+            "rate": 0.0675,
+            "baseTax": 432
+          },
+          {
+            "from": 22800,
+            "to": 250000,
+            "rate": 0.0875,
+            "baseTax": 1357
+          },
+          {
+            "from": 250000,
+            "to": null,
+            "rate": 0.099,
+            "baseTax": 21237
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 9100,
+            "rate": 0.0475,
+            "baseTax": 0
+          },
+          {
+            "from": 9100,
+            "to": 22800,
+            "rate": 0.0675,
+            "baseTax": 432
+          },
+          {
+            "from": 22800,
+            "to": 250000,
+            "rate": 0.0875,
+            "baseTax": 1357
+          },
+          {
+            "from": 250000,
+            "to": null,
+            "rate": 0.099,
+            "baseTax": 21237
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2900,
+        "mfj": 5800,
+        "hoh": 4650
+      },
+      "personalExemption": null,
+      "notes": [
+        "Federal income tax subtraction follows ORS 316.695, including joint limits for heads of household. Excludes state credits."
+      ],
+      "federalOffset": {
+        "method": "limit",
+        "cap": 8750,
+        "start": {
+          "single": 125000,
+          "mfj": 250000,
+          "hoh": 250000
+        },
+        "width": {
+          "single": 5000,
+          "mfj": 10000,
+          "hoh": 10000
+        },
+        "drop": 0.2
+      },
+      "computation": "upperInclusive"
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

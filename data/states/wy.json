@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://wyoleg.gov/Statutes/Compress/title39.pdf#page=41",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "WY",
+    "name": "Wyoming",
+    "slug": "wyoming",
+    "incomeTax": {
+      "type": "none",
+      "base": "wages",
+      "flatRate": null,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Wyoming has no state individual income tax. Title 39, chapter 12 also prevents local governments from levying income or wage taxes."
+      ]
+    },
+    "localTaxes": {
+      "exists": false,
+      "notes": "Section 39-12-101 preempts local taxes on wages and income."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

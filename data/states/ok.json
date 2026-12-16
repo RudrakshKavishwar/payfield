@@ -1,0 +1,109 @@
+{
+  "taxYear": 2026,
+  "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/legislation/2025LegislativeUpdate.pdf",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "OK",
+    "name": "Oklahoma",
+    "slug": "oklahoma",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 3750,
+            "rate": 0
+          },
+          {
+            "from": 3750,
+            "to": 4900,
+            "rate": 0.025
+          },
+          {
+            "from": 4900,
+            "to": 7200,
+            "rate": 0.035
+          },
+          {
+            "from": 7200,
+            "to": null,
+            "rate": 0.045
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 7500,
+            "rate": 0
+          },
+          {
+            "from": 7500,
+            "to": 9800,
+            "rate": 0.025
+          },
+          {
+            "from": 9800,
+            "to": 14400,
+            "rate": 0.035
+          },
+          {
+            "from": 14400,
+            "to": null,
+            "rate": 0.045
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 7500,
+            "rate": 0
+          },
+          {
+            "from": 7500,
+            "to": 9800,
+            "rate": 0.025
+          },
+          {
+            "from": 9800,
+            "to": 14400,
+            "rate": 0.035
+          },
+          {
+            "from": 14400,
+            "to": null,
+            "rate": 0.045
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 6350,
+        "mfj": 12700,
+        "hoh": 9350
+      },
+      "personalExemption": 1000,
+      "exemptions": {
+        "single": 1000,
+        "mfj": 2000,
+        "hoh": 1000
+      },
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

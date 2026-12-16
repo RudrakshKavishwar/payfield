@@ -1,0 +1,75 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.illinois.gov/forms/withholding/currentyear/il-700-t-withholding-guide-tables.html",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "IL",
+    "name": "Illinois",
+    "slug": "illinois",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0495,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "mfj": 0,
+        "hoh": 0
+      },
+      "personalExemption": 2925,
+      "exemptions": {
+        "single": 2925,
+        "mfj": 5850,
+        "hoh": 2925
+      },
+      "notes": [
+        "Includes eligible dependent exemptions and the federal AGI ceiling. Excludes age and blindness adjustments."
+      ],
+      "exemptionTiers": {
+        "single": [
+          {
+            "through": 250000,
+            "amount": 2925
+          },
+          {
+            "amount": 0
+          }
+        ],
+        "mfj": [
+          {
+            "through": 500000,
+            "amount": 2925
+          },
+          {
+            "amount": 0
+          }
+        ],
+        "hoh": [
+          {
+            "through": 250000,
+            "amount": 2925
+          },
+          {
+            "amount": 0
+          }
+        ]
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

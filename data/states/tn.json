@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.support.tn.gov/hc/en-us/articles/360057371832-HIT-18-Pension-Income-Social-Security-401-k-and-IRA-Distributions",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "TN",
+    "name": "Tennessee",
+    "slug": "tennessee",
+    "incomeTax": {
+      "type": "none",
+      "base": "wages",
+      "flatRate": null,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "No state tax on wages."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "taxYear": 2026,
+  "source": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "IA",
+    "name": "Iowa",
+    "slug": "iowa",
+    "incomeTax": {
+      "type": "flat",
+      "base": "federal",
+      "flatRate": 0.038,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses federal taxable income before state adjustments and credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

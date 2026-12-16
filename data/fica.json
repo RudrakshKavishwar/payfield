@@ -1,0 +1,20 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.ssa.gov/oact/cola/cbb.html",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "socialSecurityRate": 0.062,
+    "wageBase": 184500,
+    "medicareSource": "https://www.irs.gov/publications/p15",
+    "medicareRate": 0.0145,
+    "additionalMedicareRate": 0.009,
+    "employerWithholdingThreshold": 200000,
+    "additionalMedicareThreshold": {
+      "single": 200000,
+      "mfj": 250000,
+      "hoh": 200000
+    },
+    "thresholdSource": "https://www.irs.gov/businesses/small-businesses-self-employed/questions-and-answers-for-the-additional-medicare-tax"
+  }
+}

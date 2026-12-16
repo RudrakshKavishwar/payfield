@@ -1,0 +1,510 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.huduser.gov/portal/datasets/fmr.html",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "cities": [
+      {
+        "slug": "new-york-ny",
+        "hudFmr": {
+          "studio": 2529,
+          "1br": 2655,
+          "2br": 2910,
+          "3br": 3644
+        },
+        "area": "New York, NY HMFA"
+      },
+      {
+        "slug": "los-angeles-ca",
+        "hudFmr": {
+          "studio": 2079,
+          "1br": 2328,
+          "2br": 2903,
+          "3br": 3681
+        },
+        "area": "Los Angeles-Long Beach-Glendale, CA HMFA"
+      },
+      {
+        "slug": "chicago-il",
+        "hudFmr": {
+          "studio": 1480,
+          "1br": 1581,
+          "2br": 1781,
+          "3br": 2294
+        },
+        "area": "Chicago-Joliet-Naperville, IL HMFA"
+      },
+      {
+        "slug": "dallas-tx",
+        "hudFmr": {
+          "studio": 1582,
+          "1br": 1648,
+          "2br": 1931,
+          "3br": 2431
+        },
+        "area": "Dallas, TX HMFA"
+      },
+      {
+        "slug": "houston-tx",
+        "hudFmr": {
+          "studio": 1280,
+          "1br": 1323,
+          "2br": 1573,
+          "3br": 2116
+        },
+        "area": "Houston-The Woodlands-Sugar Land, TX HMFA"
+      },
+      {
+        "slug": "washington-dc",
+        "hudFmr": {
+          "studio": 1953,
+          "1br": 2015,
+          "2br": 2246,
+          "3br": 2835
+        },
+        "area": "Washington-Arlington-Alexandria, DC-VA-MD HMFA"
+      },
+      {
+        "slug": "philadelphia-pa",
+        "hudFmr": {
+          "studio": 1397,
+          "1br": 1520,
+          "2br": 1810,
+          "3br": 2170
+        },
+        "area": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD MSA"
+      },
+      {
+        "slug": "atlanta-ga",
+        "hudFmr": {
+          "studio": 1585,
+          "1br": 1660,
+          "2br": 1820,
+          "3br": 2182
+        },
+        "area": "Atlanta-Sandy Springs-Roswell, GA HMFA"
+      },
+      {
+        "slug": "miami-fl",
+        "hudFmr": {
+          "studio": 1828,
+          "1br": 1995,
+          "2br": 2436,
+          "3br": 3127
+        },
+        "area": "Miami-Miami Beach-Kendall, FL HMFA"
+      },
+      {
+        "slug": "boston-ma",
+        "hudFmr": {
+          "studio": 2359,
+          "1br": 2476,
+          "2br": 2941,
+          "3br": 3526
+        },
+        "area": "Boston-Cambridge-Quincy, MA-NH HMFA"
+      },
+      {
+        "slug": "phoenix-az",
+        "hudFmr": {
+          "studio": 1457,
+          "1br": 1583,
+          "2br": 1839,
+          "3br": 2452
+        },
+        "area": "Phoenix-Mesa-Chandler, AZ MSA"
+      },
+      {
+        "slug": "san-francisco-ca",
+        "hudFmr": {
+          "studio": 2485,
+          "1br": 2977,
+          "2br": 3604,
+          "3br": 4604
+        },
+        "area": "San Francisco, CA HMFA"
+      },
+      {
+        "slug": "seattle-wa",
+        "hudFmr": {
+          "studio": 2074,
+          "1br": 2146,
+          "2br": 2501,
+          "3br": 3272
+        },
+        "area": "Seattle-Bellevue, WA HMFA"
+      },
+      {
+        "slug": "minneapolis-mn",
+        "hudFmr": {
+          "studio": 1242,
+          "1br": 1405,
+          "2br": 1709,
+          "3br": 2262
+        },
+        "area": "Minneapolis-St. Paul-Bloomington, MN-WI HMFA"
+      },
+      {
+        "slug": "detroit-mi",
+        "hudFmr": {
+          "studio": 1009,
+          "1br": 1122,
+          "2br": 1411,
+          "3br": 1724
+        },
+        "area": "Detroit-Warren-Livonia, MI HMFA"
+      },
+      {
+        "slug": "riverside-ca",
+        "hudFmr": {
+          "studio": 1692,
+          "1br": 1777,
+          "2br": 2201,
+          "3br": 2912
+        },
+        "area": "Riverside-San Bernardino-Ontario, CA MSA"
+      },
+      {
+        "slug": "denver-co",
+        "hudFmr": {
+          "studio": 1643,
+          "1br": 1754,
+          "2br": 2089,
+          "3br": 2734
+        },
+        "area": "Denver-Aurora-Centennial, CO MSA"
+      },
+      {
+        "slug": "san-diego-ca",
+        "hudFmr": {
+          "studio": 2288,
+          "1br": 2459,
+          "2br": 3001,
+          "3br": 3998
+        },
+        "area": "San Diego-Chula Vista-Carlsbad, CA MSA"
+      },
+      {
+        "slug": "tampa-fl",
+        "hudFmr": {
+          "studio": 1593,
+          "1br": 1696,
+          "2br": 1977,
+          "3br": 2527
+        },
+        "area": "Tampa-St. Petersburg-Clearwater, FL MSA"
+      },
+      {
+        "slug": "orlando-fl",
+        "hudFmr": {
+          "studio": 1650,
+          "1br": 1731,
+          "2br": 1972,
+          "3br": 2476
+        },
+        "area": "Orlando-Kissimmee-Sanford, FL MSA"
+      },
+      {
+        "slug": "charlotte-nc",
+        "hudFmr": {
+          "studio": 1469,
+          "1br": 1538,
+          "2br": 1686,
+          "3br": 2076
+        },
+        "area": "Charlotte-Concord-Gastonia, NC-SC HMFA"
+      },
+      {
+        "slug": "baltimore-md",
+        "hudFmr": {
+          "studio": 1362,
+          "1br": 1511,
+          "2br": 1857,
+          "3br": 2358
+        },
+        "area": "Baltimore-Columbia-Towson, MD MSA"
+      },
+      {
+        "slug": "st-louis-mo",
+        "hudFmr": {
+          "studio": 955,
+          "1br": 995,
+          "2br": 1218,
+          "3br": 1568
+        },
+        "area": "St. Louis, MO-IL HMFA"
+      },
+      {
+        "slug": "austin-tx",
+        "hudFmr": {
+          "studio": 1474,
+          "1br": 1562,
+          "2br": 1852,
+          "3br": 2347
+        },
+        "area": "Austin-Round Rock-San Marcos, TX MSA"
+      },
+      {
+        "slug": "portland-or",
+        "hudFmr": {
+          "studio": 1570,
+          "1br": 1677,
+          "2br": 1922,
+          "3br": 2619
+        },
+        "area": "Portland-Vancouver-Hillsboro, OR-WA MSA"
+      },
+      {
+        "slug": "las-vegas-nv",
+        "hudFmr": {
+          "studio": 1333,
+          "1br": 1478,
+          "2br": 1735,
+          "3br": 2413
+        },
+        "area": "Las Vegas-Henderson-North Las Vegas, NV MSA"
+      },
+      {
+        "slug": "san-jose-ca",
+        "hudFmr": {
+          "studio": 2621,
+          "1br": 2982,
+          "2br": 3483,
+          "3br": 4602
+        },
+        "area": "San Jose-Sunnyvale-Santa Clara, CA HMFA"
+      },
+      {
+        "slug": "san-antonio-tx",
+        "hudFmr": {
+          "studio": 1077,
+          "1br": 1177,
+          "2br": 1426,
+          "3br": 1830
+        },
+        "area": "San Antonio-New Braunfels, TX HMFA"
+      },
+      {
+        "slug": "pittsburgh-pa",
+        "hudFmr": {
+          "studio": 1001,
+          "1br": 1077,
+          "2br": 1299,
+          "3br": 1661
+        },
+        "area": "Pittsburgh, PA HMFA"
+      },
+      {
+        "slug": "columbus-oh",
+        "hudFmr": {
+          "studio": 1111,
+          "1br": 1194,
+          "2br": 1430,
+          "3br": 1715
+        },
+        "area": "Columbus, OH HMFA"
+      },
+      {
+        "slug": "indianapolis-in",
+        "hudFmr": {
+          "studio": 1118,
+          "1br": 1267,
+          "2br": 1473,
+          "3br": 1907
+        },
+        "area": "Indianapolis-Carmel, IN HMFA"
+      },
+      {
+        "slug": "cincinnati-oh",
+        "hudFmr": {
+          "studio": 958,
+          "1br": 1051,
+          "2br": 1353,
+          "3br": 1785
+        },
+        "area": "Cincinnati, OH-KY-IN HMFA"
+      },
+      {
+        "slug": "nashville-tn",
+        "hudFmr": {
+          "studio": 1507,
+          "1br": 1578,
+          "2br": 1730,
+          "3br": 2211
+        },
+        "area": "Nashville-Davidson--Murfreesboro--Franklin, TN HMFA"
+      },
+      {
+        "slug": "kansas-city-mo",
+        "hudFmr": {
+          "studio": 1095,
+          "1br": 1197,
+          "2br": 1358,
+          "3br": 1769
+        },
+        "area": "Kansas City, MO-KS HMFA"
+      },
+      {
+        "slug": "sacramento-ca",
+        "hudFmr": {
+          "studio": 1748,
+          "1br": 1832,
+          "2br": 2255,
+          "3br": 3002
+        },
+        "area": "Sacramento--Roseville--Arden-Arcade, CA HMFA"
+      },
+      {
+        "slug": "cleveland-oh",
+        "hudFmr": {
+          "studio": 933,
+          "1br": 1058,
+          "2br": 1279,
+          "3br": 1646
+        },
+        "area": "Cleveland, OH HMFA"
+      },
+      {
+        "slug": "salt-lake-city-ut",
+        "hudFmr": {
+          "studio": 1259,
+          "1br": 1456,
+          "2br": 1747,
+          "3br": 2333
+        },
+        "area": "Salt Lake City, UT HMFA"
+      },
+      {
+        "slug": "milwaukee-wi",
+        "hudFmr": {
+          "studio": 1027,
+          "1br": 1119,
+          "2br": 1338,
+          "3br": 1648
+        },
+        "area": "Milwaukee-Waukesha, WI MSA"
+      },
+      {
+        "slug": "jacksonville-fl",
+        "hudFmr": {
+          "studio": 1355,
+          "1br": 1382,
+          "2br": 1658,
+          "3br": 2043
+        },
+        "area": "Jacksonville, FL HMFA"
+      },
+      {
+        "slug": "virginia-beach-va",
+        "hudFmr": {
+          "studio": 1492,
+          "1br": 1512,
+          "2br": 1713,
+          "3br": 2376
+        },
+        "area": "Virginia Beach-Norfolk-Newport News, VA-NC HMFA"
+      },
+      {
+        "slug": "raleigh-nc",
+        "hudFmr": {
+          "studio": 1524,
+          "1br": 1596,
+          "2br": 1750,
+          "3br": 2196
+        },
+        "area": "Raleigh-Cary, NC MSA"
+      },
+      {
+        "slug": "providence-ri",
+        "hudFmr": {
+          "studio": 1318,
+          "1br": 1402,
+          "2br": 1729,
+          "3br": 2087
+        },
+        "area": "Providence-Fall River, RI-MA HMFA"
+      },
+      {
+        "slug": "louisville-ky",
+        "hudFmr": {
+          "studio": 966,
+          "1br": 1047,
+          "2br": 1272,
+          "3br": 1625
+        },
+        "area": "Louisville, KY-IN HMFA"
+      },
+      {
+        "slug": "oklahoma-city-ok",
+        "hudFmr": {
+          "studio": 939,
+          "1br": 1017,
+          "2br": 1244,
+          "3br": 1675
+        },
+        "area": "Oklahoma City, OK HMFA"
+      },
+      {
+        "slug": "richmond-va",
+        "hudFmr": {
+          "studio": 1442,
+          "1br": 1507,
+          "2br": 1655,
+          "3br": 2072
+        },
+        "area": "Richmond, VA HMFA"
+      },
+      {
+        "slug": "memphis-tn",
+        "hudFmr": {
+          "studio": 1060,
+          "1br": 1154,
+          "2br": 1274,
+          "3br": 1683
+        },
+        "area": "Memphis, TN-MS-AR HMFA"
+      },
+      {
+        "slug": "hartford-ct",
+        "hudFmr": {
+          "studio": 1286,
+          "1br": 1477,
+          "2br": 1865,
+          "3br": 2236
+        },
+        "area": "Hartford-West Hartford-East Hartford, CT MSA"
+      },
+      {
+        "slug": "grand-rapids-mi",
+        "hudFmr": {
+          "studio": 1232,
+          "1br": 1278,
+          "2br": 1531,
+          "3br": 1980
+        },
+        "area": "Grand Rapids-Wyoming, MI HMFA"
+      },
+      {
+        "slug": "buffalo-ny",
+        "hudFmr": {
+          "studio": 1105,
+          "1br": 1139,
+          "2br": 1343,
+          "3br": 1640
+        },
+        "area": "Buffalo-Cheektowaga, NY MSA"
+      },
+      {
+        "slug": "birmingham-al",
+        "hudFmr": {
+          "studio": 1024,
+          "1br": 1155,
+          "2br": 1266,
+          "3br": 1583
+        },
+        "area": "Birmingham-Hoover, AL HMFA"
+      }
+    ]
+  }
+}

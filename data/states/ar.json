@@ -1,0 +1,837 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "AR",
+    "name": "Arkansas",
+    "slug": "arkansas",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 5600,
+            "baseTax": 0,
+            "rate": 0
+          },
+          {
+            "from": 5600,
+            "to": 11200,
+            "baseTax": 0,
+            "rate": 0.02,
+            "excessOver": 5599.99
+          },
+          {
+            "from": 11200,
+            "to": 16000,
+            "baseTax": 111,
+            "rate": 0.03,
+            "excessOver": 11199.99
+          },
+          {
+            "from": 16000,
+            "to": 26400,
+            "baseTax": 255,
+            "rate": 0.034,
+            "excessOver": 15999.99
+          },
+          {
+            "from": 26400,
+            "to": 30000,
+            "baseTax": 608,
+            "rate": 0.037,
+            "excessOver": 26399.99
+          },
+          {
+            "from": 30000,
+            "to": 40000,
+            "baseTax": 741,
+            "rate": 0.037,
+            "excessOver": 29999.99
+          },
+          {
+            "from": 40000,
+            "to": 50000,
+            "baseTax": 1111,
+            "rate": 0.037,
+            "excessOver": 39999.99
+          },
+          {
+            "from": 50000,
+            "to": 60000,
+            "baseTax": 1481,
+            "rate": 0.037,
+            "excessOver": 49999.99
+          },
+          {
+            "from": 60000,
+            "to": 70000,
+            "baseTax": 1851,
+            "rate": 0.037,
+            "excessOver": 59999.99
+          },
+          {
+            "from": 70000,
+            "to": 80001,
+            "baseTax": 2221,
+            "rate": 0.037,
+            "excessOver": 69999.99
+          },
+          {
+            "from": 80001,
+            "to": 94701,
+            "baseTax": 2591,
+            "rate": 0.037,
+            "excessOver": 80000.99
+          },
+          {
+            "from": 94701,
+            "to": 94801,
+            "baseTax": 3136,
+            "rate": 0
+          },
+          {
+            "from": 94801,
+            "to": 94901,
+            "baseTax": 3150,
+            "rate": 0
+          },
+          {
+            "from": 94901,
+            "to": 95001,
+            "baseTax": 3163,
+            "rate": 0
+          },
+          {
+            "from": 95001,
+            "to": 95101,
+            "baseTax": 3177,
+            "rate": 0
+          },
+          {
+            "from": 95101,
+            "to": 95201,
+            "baseTax": 3191,
+            "rate": 0
+          },
+          {
+            "from": 95201,
+            "to": 95301,
+            "baseTax": 3204,
+            "rate": 0
+          },
+          {
+            "from": 95301,
+            "to": 95401,
+            "baseTax": 3218,
+            "rate": 0
+          },
+          {
+            "from": 95401,
+            "to": 95501,
+            "baseTax": 3232,
+            "rate": 0
+          },
+          {
+            "from": 95501,
+            "to": 95601,
+            "baseTax": 3245,
+            "rate": 0
+          },
+          {
+            "from": 95601,
+            "to": 95701,
+            "baseTax": 3259,
+            "rate": 0
+          },
+          {
+            "from": 95701,
+            "to": 95801,
+            "baseTax": 3273,
+            "rate": 0
+          },
+          {
+            "from": 95801,
+            "to": 95901,
+            "baseTax": 3287,
+            "rate": 0
+          },
+          {
+            "from": 95901,
+            "to": 96001,
+            "baseTax": 3300,
+            "rate": 0
+          },
+          {
+            "from": 96001,
+            "to": 96101,
+            "baseTax": 3314,
+            "rate": 0
+          },
+          {
+            "from": 96101,
+            "to": 96201,
+            "baseTax": 3328,
+            "rate": 0
+          },
+          {
+            "from": 96201,
+            "to": 96301,
+            "baseTax": 3341,
+            "rate": 0
+          },
+          {
+            "from": 96301,
+            "to": 96401,
+            "baseTax": 3355,
+            "rate": 0
+          },
+          {
+            "from": 96401,
+            "to": 96501,
+            "baseTax": 3369,
+            "rate": 0
+          },
+          {
+            "from": 96501,
+            "to": 96601,
+            "baseTax": 3382,
+            "rate": 0
+          },
+          {
+            "from": 96601,
+            "to": 96701,
+            "baseTax": 3396,
+            "rate": 0
+          },
+          {
+            "from": 96701,
+            "to": 96801,
+            "baseTax": 3410,
+            "rate": 0
+          },
+          {
+            "from": 96801,
+            "to": 96901,
+            "baseTax": 3424,
+            "rate": 0
+          },
+          {
+            "from": 96901,
+            "to": 97001,
+            "baseTax": 3437,
+            "rate": 0
+          },
+          {
+            "from": 97001,
+            "to": 97101,
+            "baseTax": 3451,
+            "rate": 0
+          },
+          {
+            "from": 97101,
+            "to": 97201,
+            "baseTax": 3465,
+            "rate": 0
+          },
+          {
+            "from": 97201,
+            "to": 97301,
+            "baseTax": 3478,
+            "rate": 0
+          },
+          {
+            "from": 97301,
+            "to": 97401,
+            "baseTax": 3492,
+            "rate": 0
+          },
+          {
+            "from": 97401,
+            "to": 97501,
+            "baseTax": 3506,
+            "rate": 0
+          },
+          {
+            "from": 97501,
+            "to": 97601,
+            "baseTax": 3519,
+            "rate": 0
+          },
+          {
+            "from": 97601,
+            "to": 100000,
+            "baseTax": 3533,
+            "rate": 0.037,
+            "excessOver": 97600.99
+          },
+          {
+            "from": 100000,
+            "to": null,
+            "baseTax": 3618,
+            "rate": 0.037,
+            "excessOver": 99999.99
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 5600,
+            "baseTax": 0,
+            "rate": 0
+          },
+          {
+            "from": 5600,
+            "to": 11200,
+            "baseTax": 0,
+            "rate": 0.02,
+            "excessOver": 5599.99
+          },
+          {
+            "from": 11200,
+            "to": 16000,
+            "baseTax": 111,
+            "rate": 0.03,
+            "excessOver": 11199.99
+          },
+          {
+            "from": 16000,
+            "to": 26400,
+            "baseTax": 255,
+            "rate": 0.034,
+            "excessOver": 15999.99
+          },
+          {
+            "from": 26400,
+            "to": 30000,
+            "baseTax": 608,
+            "rate": 0.037,
+            "excessOver": 26399.99
+          },
+          {
+            "from": 30000,
+            "to": 40000,
+            "baseTax": 741,
+            "rate": 0.037,
+            "excessOver": 29999.99
+          },
+          {
+            "from": 40000,
+            "to": 50000,
+            "baseTax": 1111,
+            "rate": 0.037,
+            "excessOver": 39999.99
+          },
+          {
+            "from": 50000,
+            "to": 60000,
+            "baseTax": 1481,
+            "rate": 0.037,
+            "excessOver": 49999.99
+          },
+          {
+            "from": 60000,
+            "to": 70000,
+            "baseTax": 1851,
+            "rate": 0.037,
+            "excessOver": 59999.99
+          },
+          {
+            "from": 70000,
+            "to": 80001,
+            "baseTax": 2221,
+            "rate": 0.037,
+            "excessOver": 69999.99
+          },
+          {
+            "from": 80001,
+            "to": 94701,
+            "baseTax": 2591,
+            "rate": 0.037,
+            "excessOver": 80000.99
+          },
+          {
+            "from": 94701,
+            "to": 94801,
+            "baseTax": 3136,
+            "rate": 0
+          },
+          {
+            "from": 94801,
+            "to": 94901,
+            "baseTax": 3150,
+            "rate": 0
+          },
+          {
+            "from": 94901,
+            "to": 95001,
+            "baseTax": 3163,
+            "rate": 0
+          },
+          {
+            "from": 95001,
+            "to": 95101,
+            "baseTax": 3177,
+            "rate": 0
+          },
+          {
+            "from": 95101,
+            "to": 95201,
+            "baseTax": 3191,
+            "rate": 0
+          },
+          {
+            "from": 95201,
+            "to": 95301,
+            "baseTax": 3204,
+            "rate": 0
+          },
+          {
+            "from": 95301,
+            "to": 95401,
+            "baseTax": 3218,
+            "rate": 0
+          },
+          {
+            "from": 95401,
+            "to": 95501,
+            "baseTax": 3232,
+            "rate": 0
+          },
+          {
+            "from": 95501,
+            "to": 95601,
+            "baseTax": 3245,
+            "rate": 0
+          },
+          {
+            "from": 95601,
+            "to": 95701,
+            "baseTax": 3259,
+            "rate": 0
+          },
+          {
+            "from": 95701,
+            "to": 95801,
+            "baseTax": 3273,
+            "rate": 0
+          },
+          {
+            "from": 95801,
+            "to": 95901,
+            "baseTax": 3287,
+            "rate": 0
+          },
+          {
+            "from": 95901,
+            "to": 96001,
+            "baseTax": 3300,
+            "rate": 0
+          },
+          {
+            "from": 96001,
+            "to": 96101,
+            "baseTax": 3314,
+            "rate": 0
+          },
+          {
+            "from": 96101,
+            "to": 96201,
+            "baseTax": 3328,
+            "rate": 0
+          },
+          {
+            "from": 96201,
+            "to": 96301,
+            "baseTax": 3341,
+            "rate": 0
+          },
+          {
+            "from": 96301,
+            "to": 96401,
+            "baseTax": 3355,
+            "rate": 0
+          },
+          {
+            "from": 96401,
+            "to": 96501,
+            "baseTax": 3369,
+            "rate": 0
+          },
+          {
+            "from": 96501,
+            "to": 96601,
+            "baseTax": 3382,
+            "rate": 0
+          },
+          {
+            "from": 96601,
+            "to": 96701,
+            "baseTax": 3396,
+            "rate": 0
+          },
+          {
+            "from": 96701,
+            "to": 96801,
+            "baseTax": 3410,
+            "rate": 0
+          },
+          {
+            "from": 96801,
+            "to": 96901,
+            "baseTax": 3424,
+            "rate": 0
+          },
+          {
+            "from": 96901,
+            "to": 97001,
+            "baseTax": 3437,
+            "rate": 0
+          },
+          {
+            "from": 97001,
+            "to": 97101,
+            "baseTax": 3451,
+            "rate": 0
+          },
+          {
+            "from": 97101,
+            "to": 97201,
+            "baseTax": 3465,
+            "rate": 0
+          },
+          {
+            "from": 97201,
+            "to": 97301,
+            "baseTax": 3478,
+            "rate": 0
+          },
+          {
+            "from": 97301,
+            "to": 97401,
+            "baseTax": 3492,
+            "rate": 0
+          },
+          {
+            "from": 97401,
+            "to": 97501,
+            "baseTax": 3506,
+            "rate": 0
+          },
+          {
+            "from": 97501,
+            "to": 97601,
+            "baseTax": 3519,
+            "rate": 0
+          },
+          {
+            "from": 97601,
+            "to": 100000,
+            "baseTax": 3533,
+            "rate": 0.037,
+            "excessOver": 97600.99
+          },
+          {
+            "from": 100000,
+            "to": null,
+            "baseTax": 3618,
+            "rate": 0.037,
+            "excessOver": 99999.99
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 5600,
+            "baseTax": 0,
+            "rate": 0
+          },
+          {
+            "from": 5600,
+            "to": 11200,
+            "baseTax": 0,
+            "rate": 0.02,
+            "excessOver": 5599.99
+          },
+          {
+            "from": 11200,
+            "to": 16000,
+            "baseTax": 111,
+            "rate": 0.03,
+            "excessOver": 11199.99
+          },
+          {
+            "from": 16000,
+            "to": 26400,
+            "baseTax": 255,
+            "rate": 0.034,
+            "excessOver": 15999.99
+          },
+          {
+            "from": 26400,
+            "to": 30000,
+            "baseTax": 608,
+            "rate": 0.037,
+            "excessOver": 26399.99
+          },
+          {
+            "from": 30000,
+            "to": 40000,
+            "baseTax": 741,
+            "rate": 0.037,
+            "excessOver": 29999.99
+          },
+          {
+            "from": 40000,
+            "to": 50000,
+            "baseTax": 1111,
+            "rate": 0.037,
+            "excessOver": 39999.99
+          },
+          {
+            "from": 50000,
+            "to": 60000,
+            "baseTax": 1481,
+            "rate": 0.037,
+            "excessOver": 49999.99
+          },
+          {
+            "from": 60000,
+            "to": 70000,
+            "baseTax": 1851,
+            "rate": 0.037,
+            "excessOver": 59999.99
+          },
+          {
+            "from": 70000,
+            "to": 80001,
+            "baseTax": 2221,
+            "rate": 0.037,
+            "excessOver": 69999.99
+          },
+          {
+            "from": 80001,
+            "to": 94701,
+            "baseTax": 2591,
+            "rate": 0.037,
+            "excessOver": 80000.99
+          },
+          {
+            "from": 94701,
+            "to": 94801,
+            "baseTax": 3136,
+            "rate": 0
+          },
+          {
+            "from": 94801,
+            "to": 94901,
+            "baseTax": 3150,
+            "rate": 0
+          },
+          {
+            "from": 94901,
+            "to": 95001,
+            "baseTax": 3163,
+            "rate": 0
+          },
+          {
+            "from": 95001,
+            "to": 95101,
+            "baseTax": 3177,
+            "rate": 0
+          },
+          {
+            "from": 95101,
+            "to": 95201,
+            "baseTax": 3191,
+            "rate": 0
+          },
+          {
+            "from": 95201,
+            "to": 95301,
+            "baseTax": 3204,
+            "rate": 0
+          },
+          {
+            "from": 95301,
+            "to": 95401,
+            "baseTax": 3218,
+            "rate": 0
+          },
+          {
+            "from": 95401,
+            "to": 95501,
+            "baseTax": 3232,
+            "rate": 0
+          },
+          {
+            "from": 95501,
+            "to": 95601,
+            "baseTax": 3245,
+            "rate": 0
+          },
+          {
+            "from": 95601,
+            "to": 95701,
+            "baseTax": 3259,
+            "rate": 0
+          },
+          {
+            "from": 95701,
+            "to": 95801,
+            "baseTax": 3273,
+            "rate": 0
+          },
+          {
+            "from": 95801,
+            "to": 95901,
+            "baseTax": 3287,
+            "rate": 0
+          },
+          {
+            "from": 95901,
+            "to": 96001,
+            "baseTax": 3300,
+            "rate": 0
+          },
+          {
+            "from": 96001,
+            "to": 96101,
+            "baseTax": 3314,
+            "rate": 0
+          },
+          {
+            "from": 96101,
+            "to": 96201,
+            "baseTax": 3328,
+            "rate": 0
+          },
+          {
+            "from": 96201,
+            "to": 96301,
+            "baseTax": 3341,
+            "rate": 0
+          },
+          {
+            "from": 96301,
+            "to": 96401,
+            "baseTax": 3355,
+            "rate": 0
+          },
+          {
+            "from": 96401,
+            "to": 96501,
+            "baseTax": 3369,
+            "rate": 0
+          },
+          {
+            "from": 96501,
+            "to": 96601,
+            "baseTax": 3382,
+            "rate": 0
+          },
+          {
+            "from": 96601,
+            "to": 96701,
+            "baseTax": 3396,
+            "rate": 0
+          },
+          {
+            "from": 96701,
+            "to": 96801,
+            "baseTax": 3410,
+            "rate": 0
+          },
+          {
+            "from": 96801,
+            "to": 96901,
+            "baseTax": 3424,
+            "rate": 0
+          },
+          {
+            "from": 96901,
+            "to": 97001,
+            "baseTax": 3437,
+            "rate": 0
+          },
+          {
+            "from": 97001,
+            "to": 97101,
+            "baseTax": 3451,
+            "rate": 0
+          },
+          {
+            "from": 97101,
+            "to": 97201,
+            "baseTax": 3465,
+            "rate": 0
+          },
+          {
+            "from": 97201,
+            "to": 97301,
+            "baseTax": 3478,
+            "rate": 0
+          },
+          {
+            "from": 97301,
+            "to": 97401,
+            "baseTax": 3492,
+            "rate": 0
+          },
+          {
+            "from": 97401,
+            "to": 97501,
+            "baseTax": 3506,
+            "rate": 0
+          },
+          {
+            "from": 97501,
+            "to": 97601,
+            "baseTax": 3519,
+            "rate": 0
+          },
+          {
+            "from": 97601,
+            "to": 100000,
+            "baseTax": 3533,
+            "rate": 0.037,
+            "excessOver": 97600.99
+          },
+          {
+            "from": 100000,
+            "to": null,
+            "baseTax": 3618,
+            "rate": 0.037,
+            "excessOver": 99999.99
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2470,
+        "mfj": 4940,
+        "hoh": 2470
+      },
+      "personalExemption": null,
+      "notes": [
+        "Uses the 2026 AR1000ES estimate before credits. A joint estimate combines wages and allows two standard deductions. The transition table assigns fixed dollar amounts, so additional income can briefly lower net pay."
+      ],
+      "computation": "lowerInclusive"
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "estimate"
+  }
+}

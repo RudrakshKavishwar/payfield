@@ -1,0 +1,53 @@
+{
+  "taxYear": 2026,
+  "source": "https://legislature.idaho.gov/statutesrules/idstat/title63/t63ch30/sect63-3024/",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "ID",
+    "name": "Idaho",
+    "slug": "idaho",
+    "incomeTax": {
+      "type": "flat",
+      "base": "federal",
+      "flatRate": 0.053,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": null,
+        "mfj": null,
+        "hoh": null
+      },
+      "personalExemption": null,
+      "notes": [
+        "Estimated using the statutory CPI-U formula before state adjustments and credits. The final 2026 Tax Commission threshold is pending. The unrounded indexed threshold is used for estimates. Joint and household filers share the higher threshold."
+      ],
+      "indexedThreshold": {
+        "original": {
+          "single": 2500,
+          "mfj": 5000,
+          "hoh": 5000
+        },
+        "baseYear": 1998,
+        "baseIndex": 163,
+        "priorYear": 2025,
+        "priorIndex": 321.943,
+        "published": null
+      }
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "estimate"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "taxYear": 2026,
+  "source": "https://secure.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+  "retrievedAt": "2026-12-15",
+  "verified": false,
+  "data": {
+    "code": "IN",
+    "name": "Indiana",
+    "slug": "indiana",
+    "incomeTax": {
+      "type": "flat",
+      "base": "adjusted",
+      "flatRate": 0.0295,
+      "brackets": {
+        "single": [],
+        "mfj": [],
+        "hoh": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "mfj": 0,
+        "hoh": 0
+      },
+      "personalExemption": 1000,
+      "exemptions": {
+        "single": 1000,
+        "mfj": 2000,
+        "hoh": 1000
+      },
+      "notes": [
+        "Uses the regular wage schedule before state credits."
+      ]
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}

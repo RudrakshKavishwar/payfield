@@ -1,0 +1,100 @@
+{
+  "taxYear": 2026,
+  "source": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/ADV_2026_24_Inflation_Adjustments.pdf",
+  "retrievedAt": "2026-12-16",
+  "verified": false,
+  "data": {
+    "code": "RI",
+    "name": "Rhode Island",
+    "slug": "rhode-island",
+    "incomeTax": {
+      "type": "progressive",
+      "base": "adjusted",
+      "flatRate": null,
+      "brackets": {
+        "single": [
+          {
+            "from": 0,
+            "to": 82050,
+            "rate": 0.0375
+          },
+          {
+            "from": 82050,
+            "to": 186450,
+            "rate": 0.0475
+          },
+          {
+            "from": 186450,
+            "to": null,
+            "rate": 0.0599
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "to": 82050,
+            "rate": 0.0375
+          },
+          {
+            "from": 82050,
+            "to": 186450,
+            "rate": 0.0475
+          },
+          {
+            "from": 186450,
+            "to": null,
+            "rate": 0.0599
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "to": 82050,
+            "rate": 0.0375
+          },
+          {
+            "from": 82050,
+            "to": 186450,
+            "rate": 0.0475
+          },
+          {
+            "from": 186450,
+            "to": null,
+            "rate": 0.0599
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 11200,
+        "mfj": 22400,
+        "hoh": 16800
+      },
+      "personalExemption": 5250,
+      "exemptions": {
+        "single": 5250,
+        "mfj": 10500,
+        "hoh": 5250
+      },
+      "notes": [
+        "Both standard deductions and exemptions, including eligible dependents, phase out in steps based on modified federal AGI."
+      ],
+      "allowanceSteps": {
+        "start": 261000,
+        "width": 7450,
+        "drop": 0.2
+      },
+      "perPerson": true
+    },
+    "localTaxes": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "salesTaxStateRate": null,
+    "propertyTaxAvgEffectiveRate": null,
+    "unemploymentOrDisabilityPayroll": {
+      "exists": null,
+      "notes": "Outside the wage tax model."
+    },
+    "confidence": "complete"
+  }
+}
