@@ -1138,3 +1138,21 @@ main .verification-warning {
   color: #57370d;
   margin: 1rem 0;
 }
+
+.india .estimate-label {
+  display: inline;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  vertical-align: middle;
+  color: #546e65;
+  margin-inline-start: 0.25rem;
+}
+.quick-net h3 {
+  margin: 0;
+  font: inherit;
+  letter-spacing: normal;
+}
+.quick-net .estimate-label {
+  color: #bbd6cc;
+}

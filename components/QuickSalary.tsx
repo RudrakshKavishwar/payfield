@@ -1,4 +1,5 @@
 "use client";
+import { EstimateLabel } from "./EstimateLabel";
 import Link from "next/link";
 import { useState, useContext } from "react";
 import { compute, forms, type Values, type Output } from "@/lib/calc/in/ui";
@@ -98,21 +99,22 @@ export function QuickSalary() {
           )}
         </div>
         <p>
-          <b>Estimate.</b> Age {v.age}, basic {v.basic}% of CTC, HRA{" "}
-          {v.received}% of basic, capped PF and ₹
-          {BigInt(v.gratuity).toLocaleString("en-IN")} gratuity cost. Old regime
-          assumes ₹{BigInt(v.rent).toLocaleString("en-IN")} annual non-metro
-          rent.
+          Age {v.age}, basic {v.basic}% of CTC, HRA {v.received}% of basic,
+          capped PF and ₹{BigInt(v.gratuity).toLocaleString("en-IN")} gratuity
+          cost. Old regime assumes ₹{BigInt(v.rent).toLocaleString("en-IN")}{" "}
+          annual non-metro rent.
         </p>
       </div>
       <div className="quick-net">
+        <h3>
+          Monthly take-home <EstimateLabel />
+        </h3>
         <div aria-live="polite">
           {error ? (
             <span>{error}</span>
           ) : (
             <>
-              Monthly take-home<strong>{result?.items[0][1]}</strong>Annual
-              income tax
+              <strong>{result?.items[0][1]}</strong>Annual income tax
               <b>
                 {result?.rows?.find(([label]) => label === "Income tax")?.[1]}
               </b>

@@ -29,6 +29,7 @@ test("all pages expose distinct metadata and usable layouts", async ({
     "/take-home-pay",
     "/salary-needed-to-rent",
     "/cost-of-living",
+    "/take-home-pay/texas",
     "/take-home-pay/california",
     "/take-home-pay/new-mexico",
     ...[
@@ -53,9 +54,21 @@ test("all pages expose distinct metadata and usable layouts", async ({
     await expect(
       page.locator('meta[name="robots"][content*="noindex"]'),
     ).toHaveCount(isIndexable(path) ? 0 : 1);
-    await expect(page.locator("[data-estimate]")).toHaveCount(
-      isIndexable(path) ? 0 : 1,
-    );
+    const usResult =
+      /^\/(calculators|take-home-pay|salary-needed-to-rent|cost-of-living)\//.test(
+        path,
+      );
+    const banner = page.locator("[data-estimate]");
+    await expect(banner).toHaveCount(usResult && !isIndexable(path) ? 1 : 0);
+    if (
+      ["/calculators/paycheck", "/take-home-pay/texas"].includes(path) &&
+      !isIndexable(path)
+    ) {
+      await expect(banner).toBeVisible();
+      await expect(banner).toContainText(
+        "Estimate. Some source data is awaiting verification",
+      );
+    }
     if (path === "/") {
       await expect(page.locator(".hero + p")).toHaveText("For US taxpayers");
     } else if (

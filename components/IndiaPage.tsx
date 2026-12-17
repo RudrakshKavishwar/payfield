@@ -1,4 +1,4 @@
-import { EstimateBanner } from "./EstimateBanner";
+import { EstimateLabel } from "./EstimateLabel";
 import { QuickSalary } from "./QuickSalary";
 import { SalaryLevels } from "./Directory";
 import { Card } from "@/components/Card";
@@ -10,6 +10,7 @@ import { notFound } from "next/navigation";
 import { SITE_NAME } from "@/lib/site-config";
 import { ReviewNote } from "@/components/ReviewNote";
 import {
+  estimate,
   indiaPages,
   tools,
   toolKeys,
@@ -198,7 +199,9 @@ function Hub() {
 function Summary({ example }: { example: Example }) {
   return (
     <>
-      <h2>Worked comparison</h2>
+      <h2>
+        Worked comparison <EstimateLabel />
+      </h2>
       <div
         className="scroller"
         role="region"
@@ -308,7 +311,6 @@ export function IndiaPage({ path }: { path: string }) {
       {tool && <Link href="/in">← India calculators</Link>}
       <p className="font-semibold">For Indian taxpayers</p>
       <h1>{title}</h1>
-      <EstimateBanner path={path} />
       {!tool && <QuickSalary />}
       <p className="lead">{description}</p>
       <p>
@@ -325,7 +327,9 @@ export function IndiaPage({ path }: { path: string }) {
           ) : (
             <>
               {example && <Summary example={example} />}
-              <p>{instructions[tool]}</p>
+              <p>
+                {instructions[tool]} {estimate(path)}
+              </p>
               <CalculatorShell
                 key={path}
                 india={tool}

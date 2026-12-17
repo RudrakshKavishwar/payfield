@@ -39,10 +39,7 @@ export function Page({
         }}
       />
       {path === "/" ? (
-        <>
-          <EstimateBanner path={path} />
-          {children}
-        </>
+        children
       ) : (
         <article
           className={

@@ -69,11 +69,17 @@ function read(path: string) {
   const route = new URL(canonical).pathname;
   documents.set(route, html);
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  const usResult =
+    /^\/(calculators|take-home-pay|salary-needed-to-rent|cost-of-living)\//.test(
+      route,
+    );
+  const indiaResult =
+    route === "/in" || /^\/in\/(calculators|in-hand-salary|emi)\//.test(route);
   if (
-    noindex !== html.includes('data-estimate="true"') ||
-    (noindex && !html.includes("Estimate."))
+    (usResult && noindex) !== html.includes('data-estimate="true"') ||
+    indiaResult !== html.includes('class="estimate-label">Estimate</span>')
   )
-    throw Error("Indexing or warning mismatch " + route);
+    throw Error("Unexpected estimate notice on " + route);
   if (noindex) excluded.add(new URL(canonical).href);
   return html;
 }

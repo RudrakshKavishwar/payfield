@@ -37,9 +37,32 @@ test("India pages have the right language, warnings, sitemap policy and layouts"
     ).toBeVisible();
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator("#sources a").first()).toBeVisible();
+    await expect(
+      page.locator("[data-estimate], .verification-warning"),
+    ).toHaveCount(0);
+    await expect(page.locator("body")).not.toContainText(
+      "Some source data is awaiting verification",
+    );
+    const result =
+      path === "/in"
+        ? ".quick-net h3"
+        : /^\/in\/(calculators|emi|in-hand-salary)\//.test(path)
+          ? ".workspace h2"
+          : null;
+    if (result) {
+      const label = page.locator(result + " .estimate-label");
+      await expect(label).toHaveText("Estimate");
+      await expect(label).toBeVisible();
+      if (/^\/in\/(emi|in-hand-salary)\//.test(path))
+        await expect(
+          page
+            .locator("h2")
+            .filter({ hasText: "Worked comparison" })
+            .locator(".estimate-label"),
+        ).toBeVisible();
+    } else await expect(page.locator(".estimate-label")).toHaveCount(0);
     expect(xml.includes(path + "</loc>"), path).toBe(isIndexable(path));
     if (!isIndexable(path)) {
-      await expect(page.locator(".note").first()).toContainText("Estimate.");
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
         "content",
         /noindex/,

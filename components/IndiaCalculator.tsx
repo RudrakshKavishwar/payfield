@@ -1,4 +1,5 @@
 "use client";
+import { EstimateLabel } from "./EstimateLabel";
 import { SalaryDraft } from "./SalaryDraft";
 import { useState, useContext, useEffect } from "react";
 import type { Tool } from "@/lib/india";
@@ -110,7 +111,9 @@ export function IndiaCalculator({
         </div>
       </section>
       <section className="inputs">
-        <h2>Results</h2>
+        <h2>
+          Results <EstimateLabel />
+        </h2>
         <div aria-live="polite">
           {error ? (
             <p className="error" role="alert">
