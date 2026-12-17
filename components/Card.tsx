@@ -31,7 +31,6 @@ export function Card({ href, caption }: { href: string; caption?: string }) {
   if (type !== "Guide" && type !== "Calculator")
     throw Error("Cards are for tools and guides only");
   const icon = type === "Guide" ? "book" : (aliases[slug] ?? slug);
-  const country = href.startsWith("/in/") ? "India" : "US";
   return (
     <Link prefetch={false} className="site-card" href={href}>
       <span className="card-meta">
@@ -48,10 +47,7 @@ export function Card({ href, caption }: { href: string; caption?: string }) {
         >
           <path d={icons[icon] ?? icons.pin} />
         </svg>
-        <span>
-          {country}
-          {type === "Guide" ? " · Guide" : ""}
-        </span>
+        {type === "Guide" && <span>Guide</span>}
         <b aria-hidden="true">→</b>
       </span>
       <strong>{title}</strong>
