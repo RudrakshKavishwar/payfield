@@ -47,7 +47,6 @@ export function Card({ href, caption }: { href: string; caption?: string }) {
         >
           <path d={icons[icon] ?? icons.pin} />
         </svg>
-        {type === "Guide" && <span>Guide</span>}
         <b aria-hidden="true">→</b>
       </span>
       <strong>{title}</strong>
