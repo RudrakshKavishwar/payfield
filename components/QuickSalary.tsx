@@ -24,7 +24,11 @@ export function QuickSalary() {
         : "Check your CTC.";
   }
   return (
-    <section className="quick" aria-label="Quick in-hand salary">
+    <section
+      id="quick-salary"
+      className="quick"
+      aria-label="Quick in-hand salary"
+    >
       <div>
         <h2>Quick in-hand salary</h2>
         <div className="quick-fields">

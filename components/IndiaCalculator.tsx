@@ -1,4 +1,6 @@
 "use client";
+import { PayInsights } from "./PayInsights";
+import { indiaOffer } from "@/lib/calc/in/offer";
 import { EstimateLabel } from "./EstimateLabel";
 import { SalaryDraft } from "./SalaryDraft";
 import { useState, useContext, useEffect } from "react";
@@ -128,6 +130,13 @@ export function IndiaCalculator({
             ))
           )}
         </div>
+        {india === "in-hand-salary" && (
+          <PayInsights
+            offer={result ? indiaOffer(v) : undefined}
+            values={v}
+            restore={set}
+          />
+        )}
         {india === "emi" && table ? (
           <details>
             <summary>Full amortization schedule</summary>

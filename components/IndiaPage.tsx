@@ -1,3 +1,4 @@
+import { IndiaHero } from "./IndiaHero";
 import { EstimateLabel } from "./EstimateLabel";
 import { QuickSalary } from "./QuickSalary";
 import { SalaryLevels } from "./Directory";
@@ -310,9 +311,17 @@ export function IndiaPage({ path }: { path: string }) {
       />
       {tool && <Link href="/in">← India calculators</Link>}
       <p className="font-semibold">For Indian taxpayers</p>
-      <h1>{title}</h1>
-      {!tool && <QuickSalary />}
-      <p className="lead">{description}</p>
+      {tool ? (
+        <>
+          <h1>{title}</h1>
+          <p className="lead">{description}</p>
+        </>
+      ) : (
+        <>
+          <IndiaHero />
+          <QuickSalary />
+        </>
+      )}
       <p>
         FY 2026–27 is Tax Year 2026–27 under the Income-tax Act, 2025, effective
         1 April 2026. No separate assessment year applies. ₹1 lakh = ₹1,00,000.

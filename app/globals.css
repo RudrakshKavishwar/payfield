@@ -1176,3 +1176,206 @@ main .verification-warning {
 .quick-net .estimate-label {
   color: #bbd6cc;
 }
+
+.in-welcome {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  align-items: center;
+  gap: 4%;
+  margin: 0 0 36px;
+}
+.in-welcome svg {
+  width: 100%;
+  max-width: 450px;
+  justify-self: center;
+}
+.india .in-welcome h1 {
+  font-size: clamp(2.4rem, 5.1vw, 4.55rem);
+  margin: 0 0 18px;
+  max-width: 15ch;
+}
+.in-welcome p {
+  margin: 0;
+  max-width: 48ch;
+}
+#quick-salary {
+  scroll-margin-top: 100px;
+}
+.pay-insights {
+  container-type: inline-size;
+  min-width: 0;
+}
+.pay-insights:empty {
+  display: none;
+}
+.pay-insights h3 {
+  font-size: 1.15rem;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px;
+}
+.pay-chart,
+.compare-panel {
+  margin: 16px 0;
+  background: #f2f7f1;
+  border: 1px solid #d3e1d6;
+  padding: 18px;
+  border-radius: 16px;
+}
+.pay-split {
+  display: grid;
+  grid-template-columns: 34% minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+.pay-ring {
+  display: grid;
+  place-items: center;
+  font-size: clamp(0.85rem, 3.6cqw, 1.15rem);
+  font-weight: 700;
+}
+.pay-ring > * {
+  grid-area: 1/1;
+}
+.pay-ring svg {
+  width: 100%;
+  max-width: 178px;
+}
+.pay-ring circle {
+  cursor: pointer;
+}
+.pay-ring div {
+  pointer-events: none;
+}
+.workspace .pay-key button {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  align-items: center;
+  gap: 7px;
+  padding: 7px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #103f37;
+  font-size: 0.84rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.pay-key button[aria-pressed="true"] {
+  background: #dcece1;
+}
+.pay-key button span:first-child {
+  height: 10px;
+  border-radius: 50%;
+}
+.pay-key b {
+  font-variant-numeric: tabular-nums;
+}
+.workspace .compare-start {
+  background: #103f37;
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 13px 18px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+.workspace .compare-start:hover {
+  background: #07654d;
+}
+.compare-panel p {
+  font-size: 0.9rem;
+  margin: 12px 0;
+}
+.offer-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.offer-fields fieldset {
+  margin: 4px 0;
+  border: 0;
+  padding: 0;
+  font-size: 0.85rem;
+}
+.offer-fields legend {
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+.offer-fields label {
+  margin-top: 12px;
+  font-size: 0.83rem;
+}
+.offer-fields input {
+  background: white;
+}
+.offer-scroll {
+  overflow-x: auto;
+}
+.offer-scroll table {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.83rem;
+}
+.offer-scroll :is(th, td) {
+  padding: 10px 5px;
+}
+.offer-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+.offer-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.compare-panel .offer-delta {
+  background: #103f37;
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 650;
+  font-size: 1rem;
+}
+@container (max-width:435px) {
+  .pay-split {
+    grid-template-columns: 100%;
+    gap: 8px;
+  }
+  .pay-ring svg {
+    max-width: 138px;
+  }
+  .pay-ring {
+    font-size: 1rem;
+  }
+  .offer-fields {
+    grid-template-columns: 100%;
+  }
+  .offer-fields fieldset {
+    display: grid;
+    gap: 6px;
+  }
+  .pay-chart,
+  .compare-panel {
+    padding: 12px;
+  }
+  .pay-key b {
+    max-width: 34cqw;
+    text-align: right;
+  }
+}
+@media (max-width: 700px) {
+  .in-welcome {
+    grid-template-columns: 100%;
+    gap: 20px;
+    margin-bottom: 24px;
+  }
+  .in-welcome svg {
+    max-width: 280px;
+  }
+  .in-welcome p {
+    font-size: 1rem;
+  }
+}

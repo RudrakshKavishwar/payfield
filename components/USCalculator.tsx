@@ -1,4 +1,6 @@
 "use client";
+import { PayInsights } from "./PayInsights";
+import { usOffer } from "@/lib/calc/us-offer";
 import { useState } from "react";
 import type { Slug } from "@/lib/tools";
 import {
@@ -283,6 +285,13 @@ export function USCalculator({
           <div role="alert" className="note error">
             {error} {state && <a href={state.source}>State source ↗</a>}
           </div>
+        )}
+        {slug === "paycheck" && (
+          <PayInsights
+            offer={result ? usOffer(v) : undefined}
+            values={v}
+            restore={set}
+          />
         )}
         {(slug === "paycheck" || slug === "salary-after-tax-by-state") && (
           <p className="note">
