@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 import { states } from "../lib/data/states";
-import { isIndexable } from "../lib/seo/indexing";
+import { inputsFor, isIndexable } from "../lib/seo/indexing";
 import sitemap from "../app/sitemap";
 import { validateSite } from "../lib/site-config";
 import { stateReport } from "../lib/calc/local/state";
@@ -10,8 +10,11 @@ it("excludes all incomplete jurisdictions from the sitemap and indexing", () => 
     const path = "/take-home-pay/" + data.slug;
     if (["AZ", "ID", "AR", "MD", "OH", "VT"].includes(data.code))
       expect(data.confidence).not.toBe("complete");
-    expect(isIndexable(path)).toBe(data.confidence === "complete");
-    expect(urls.has(path)).toBe(data.confidence === "complete");
+    const eligible =
+      data.confidence === "complete" &&
+      inputsFor(path).every((file) => file.verified);
+    expect(isIndexable(path)).toBe(eligible);
+    expect(urls.has(path)).toBe(eligible);
   }
 });
 it("rejects missing and placeholder publication values", () => {

@@ -166,13 +166,16 @@ export function Search() {
   const matches = hasQuery && entries ? search(entries, query) : [];
   const rows = matches.length
     ? matches
-    : popular.map(([title, url]) => ({
-        title,
-        url,
-        type: "Popular calculators",
-        description: "",
-      }));
+    : popular
+        .filter(([, url]) => entries?.some((entry) => entry.url === url))
+        .map(([title, url]) => ({
+          title,
+          url,
+          type: "Popular calculators",
+          description: "",
+        }));
   function keys(e: React.KeyboardEvent<HTMLInputElement>) {
+    if (!rows.length) return;
     if (e.key === "Enter") {
       e.preventDefault();
       if (active >= 0 || matches.length)

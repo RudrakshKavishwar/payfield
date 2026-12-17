@@ -1,3 +1,4 @@
+import { EstimateBanner } from "./EstimateBanner";
 import { QuickSalary } from "./QuickSalary";
 import { SalaryLevels } from "./Directory";
 import { Card } from "@/components/Card";
@@ -19,7 +20,6 @@ import {
   titleAmount,
   guideKeys,
   guides,
-  estimate,
   type Tool,
   type Guide,
 } from "@/lib/india";
@@ -132,10 +132,7 @@ function detail(path: string) {
 }
 export function indiaMeta(path: string) {
   const { title, description } = detail(path);
-  return {
-    ...meta(path, title, description),
-    robots: { index: !estimate(path), follow: true },
-  };
+  return meta(path, title, description);
 }
 function Examples() {
   return (
@@ -266,7 +263,7 @@ export function IndiaPage({ path }: { path: string }) {
     : salary
       ? payExample(salary)
       : undefined;
-  const warning = estimate(path);
+
   const refs = tool
     ? sources[tool]
     : [...sources["in-hand-salary"], ppf.source];
@@ -311,11 +308,7 @@ export function IndiaPage({ path }: { path: string }) {
       {tool && <Link href="/in">← India calculators</Link>}
       <p className="font-semibold">For Indian taxpayers</p>
       <h1>{title}</h1>
-      {warning && (
-        <p className="note">
-          <strong>Estimate.</strong> {warning}
-        </p>
-      )}
+      <EstimateBanner path={path} />
       {!tool && <QuickSalary />}
       <p className="lead">{description}</p>
       <p>

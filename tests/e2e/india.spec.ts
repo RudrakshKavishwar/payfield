@@ -1,3 +1,4 @@
+import { isIndexable } from "./eligibility";
 import { expect, test } from "@playwright/test";
 import { readdirSync } from "node:fs";
 const root = ".next/server/app/in";
@@ -7,10 +8,6 @@ const paths = [
     .filter((x) => x.endsWith(".html"))
     .map((x) => "/in/" + x.replaceAll("\\", "/").slice(0, -5)),
 ];
-const estimate = (path: string) =>
-  /\/(in-hand-salary|epf-gratuity|epf-explained|ppf|ppf-basics)(\/|$)/.test(
-    path,
-  );
 const toolKeys = paths
   .filter((p) => p.startsWith("/in/calculators/"))
   .map((p) => p.split("/").at(-1)!);
@@ -40,8 +37,8 @@ test("India pages have the right language, warnings, sitemap policy and layouts"
     ).toBeVisible();
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator("#sources a").first()).toBeVisible();
-    expect(xml.includes(path + "</loc>"), path).toBe(!estimate(path));
-    if (estimate(path)) {
+    expect(xml.includes(path + "</loc>"), path).toBe(isIndexable(path));
+    if (!isIndexable(path)) {
       await expect(page.locator(".note").first()).toContainText("Estimate.");
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
         "content",

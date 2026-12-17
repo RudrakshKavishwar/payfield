@@ -1,3 +1,4 @@
+import { isIndexable } from "./indexing";
 import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from "../site-config";
 import type { Metadata } from "next";
 export const origin = new URL(SITE_URL);
@@ -13,6 +14,7 @@ export function meta(
   const image = new URL("/share/" + imageKey(path), origin).href;
   const full = title + " | " + SITE_NAME;
   return {
+    robots: { index: isIndexable(path), follow: true },
     openGraph: {
       type: path.includes("/guides/") ? "article" : "website",
       title: full,

@@ -1,3 +1,4 @@
+import { EstimateBanner } from "./EstimateBanner";
 import { SITE_NAME } from "@/lib/site-config";
 import Link from "next/link";
 import { origin, updated } from "@/lib/seo/site";
@@ -38,7 +39,10 @@ export function Page({
         }}
       />
       {path === "/" ? (
-        children
+        <>
+          <EstimateBanner path={path} />
+          {children}
+        </>
       ) : (
         <article
           className={
@@ -55,6 +59,7 @@ export function Page({
         >
           <Link href="/">&larr; Home</Link>
           <h1>{title}</h1>
+          <EstimateBanner path={path} />
           {children}
         </article>
       )}

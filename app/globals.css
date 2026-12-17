@@ -1131,3 +1131,10 @@ main a.site-card:is(:hover, :focus-visible) {
     padding: 9px 12px;
   }
 }
+
+main .verification-warning {
+  border-left: 4px solid #986218;
+  background: #fff2d8;
+  color: #57370d;
+  margin: 1rem 0;
+}

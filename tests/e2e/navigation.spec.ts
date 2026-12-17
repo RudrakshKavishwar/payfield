@@ -1,3 +1,4 @@
+import { isIndexable } from "./eligibility";
 import { test, expect } from "@playwright/test";
 test("drawer traps focus and restores focus, locks scroll and follows navigation", async ({
   page,
@@ -43,8 +44,12 @@ test("search loads once and supports shortcuts, fallback and keyboard selection"
   await field.fill("qwertyuiopxxx");
   await expect(page.getByText("No results.", { exact: false })).toBeVisible();
   await expect(
-    page.getByRole("option", { name: "Paycheck calculator" }),
+    page.getByRole("option", { name: "Mortgage calculator" }),
   ).toBeVisible();
+  for (const href of ["/calculators/paycheck", "/in/calculators/income-tax"])
+    await expect(page.locator('#results a[href="' + href + '"]')).toHaveCount(
+      isIndexable(href) ? 1 : 0,
+    );
   await page.keyboard.press("Escape");
   await expect(field).not.toBeVisible();
   await page.keyboard.press("Control+k");

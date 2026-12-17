@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { searchIndex } from "../lib/directory";
+import { directoryItem, searchIndex } from "../lib/directory";
 import { search } from "../lib/search";
 import sitemap from "../app/sitemap";
 import { pages } from "../lib/seo/paths";
@@ -25,7 +25,9 @@ it.each([
   ["New York", "/take-home-pay/new-york"],
   ["Austin", "/salary-needed-to-rent/austin-tx"],
 ])("finds %s", (term, url) => {
-  expect(search(entries, term).map((r) => r.url)).toContain(url);
+  expect(
+    search(Object.keys(pages).map(directoryItem), term).map((r) => r.url),
+  ).toContain(url);
 });
 it("does not invent results", () =>
   expect(search(entries, "zzzzxxqq")).toEqual([]));

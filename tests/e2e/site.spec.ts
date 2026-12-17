@@ -1,3 +1,4 @@
+import { isIndexable } from "./eligibility";
 import { readFileSync, readdirSync } from "node:fs";
 const states = readdirSync("data/states")
   .filter((f) => f.endsWith(".json"))
@@ -49,6 +50,12 @@ test("all pages expose distinct metadata and usable layouts", async ({
       (await page.goto(path, { waitUntil: "networkidle" }))?.ok(),
     ).toBeTruthy();
     await expect(page.locator("h1")).toHaveCount(1);
+    await expect(
+      page.locator('meta[name="robots"][content*="noindex"]'),
+    ).toHaveCount(isIndexable(path) ? 0 : 1);
+    await expect(page.locator("[data-estimate]")).toHaveCount(
+      isIndexable(path) ? 0 : 1,
+    );
     if (path === "/") {
       await expect(page.locator(".hero + p")).toHaveText("For US taxpayers");
     } else if (

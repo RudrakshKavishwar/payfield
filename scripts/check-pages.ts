@@ -22,6 +22,7 @@ function output(name: string, directory = false) {
   }
   return path;
 }
+output(".", true);
 const excluded = new Set<string>();
 const documents = new Map<string, string>();
 const unique = [
@@ -68,6 +69,11 @@ function read(path: string) {
   const route = new URL(canonical).pathname;
   documents.set(route, html);
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  if (
+    noindex !== html.includes('data-estimate="true"') ||
+    (noindex && !html.includes("Estimate."))
+  )
+    throw Error("Indexing or warning mismatch " + route);
   if (noindex) excluded.add(new URL(canonical).href);
   return html;
 }
@@ -148,16 +154,7 @@ for (const [folder, count] of Object.entries({
     throw Error("Unexpected India route count " + folder);
   for (const file of files) {
     const html = read(output(join("in", folder, file)));
-    const manual =
-      folder === "in-hand-salary" ||
-      /^(in-hand-salary|epf-gratuity|epf-explained|ppf|ppf-basics)\.html$/.test(
-        file,
-      );
-    if (
-      manual !== /<meta name="robots" content="[^"]*noindex/.test(html) ||
-      (manual && !html.includes("Estimate."))
-    )
-      throw Error("Indexing or warning mismatch " + file);
+
     if (folder === "guides") {
       const body =
         html.match(/<div class="guidecopy">([\s\S]*?)<\/div>/)?.[1] ?? "";
@@ -220,6 +217,15 @@ for (const url of urls) {
     throw Error("Invalid image " + key);
 }
 
+const search: { url: string }[] = JSON.parse(
+  readFileSync(output("search-index.json.body"), "utf8"),
+);
+const allowed = new Set(urls.map((url) => new URL(url).pathname));
+if (
+  search.length !== allowed.size ||
+  search.some(({ url }) => !allowed.delete(url))
+)
+  throw Error("Search index differs from sitemap");
 let links = 0;
 for (const [route, html] of documents) {
   for (const [, href] of html.matchAll(/<a [^>]*?href="([/#][^"]*)"/g)) {

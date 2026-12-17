@@ -1,5 +1,4 @@
 import { Directory } from "./Directory";
-import { isIndexable } from "@/lib/seo/indexing";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "./Page";
@@ -71,9 +70,7 @@ export function metadataFor(hub: Hub, slug: string) {
           ? "See income targets for studio through three-bedroom rentals under two budget rules."
           : "Compare equivalent salaries, wage benchmarks, housing, goods and utilities."),
   );
-  return isIndexable("/" + hub + "/" + slug)
-    ? metadata
-    : { ...metadata, robots: { index: false, follow: true } };
+  return metadata;
 }
 function details(hub: Hub, slug: string): [Report, string[]] {
   if (hub === "take-home-pay") {
@@ -147,13 +144,7 @@ export function Local({ hub, slug }: { hub: Hub; slug: string }) {
       <Link prefetch={false} className="hubback" href={"/" + hub}>
         ← {hubs[hub]}
       </Link>
-      {!isIndexable(path) && (
-        <p className="note">
-          Estimate. Final{" "}
-          {jurisdictions.find((x) => x.data.slug === slug)?.taxYear} figures not
-          yet published/verified
-        </p>
-      )}
+
       <p className="intro">{r.intro}</p>
       <dl className="highlights">
         {r.metrics.map(([k, v]) => (

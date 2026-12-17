@@ -1,3 +1,4 @@
+import { inputsFor } from "../../../lib/seo/indexing";
 import { expect, it } from "vitest";
 import { audit } from "../../../lib/seo/quality";
 import {
@@ -33,7 +34,9 @@ it("excludes all manually dependent India pages", () => {
         path,
       );
     expect(!!estimate(path)).toBe(manual);
-    expect(urls.includes(path)).toBe(!manual);
+    expect(urls.includes(path)).toBe(
+      !manual && inputsFor(path).every((file) => file.verified),
+    );
   }
 });
 it.each(toolKeys)("computes form results for %s", (tool) => {
