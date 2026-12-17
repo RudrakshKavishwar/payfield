@@ -159,8 +159,15 @@ test("all pages expose distinct metadata and usable layouts", async ({
         await expect(page.locator("tbody tr")).toHaveCount(360);
       }
     }
-    if (path === "/data-status")
-      await expect(page.locator("tbody tr")).toHaveCount(59);
+    if (path === "/data-status") {
+      const files = readdirSync("data", { recursive: true, encoding: "utf8" })
+        .filter((file) => file.endsWith(".json"))
+        .map((file) => file.replaceAll("\\", "/"))
+        .sort();
+      expect((await page.locator("tbody th").allTextContents()).sort()).toEqual(
+        files,
+      );
+    }
     if (path.startsWith("/guides/"))
       await expect(page.locator('.byline a[href="/about"]')).toBeVisible();
     if (path === "/contact")
@@ -196,7 +203,9 @@ test("missing pages and privacy defaults", async ({ page }) => {
   expect(response?.headers()["content-security-policy"]).toContain(
     "frame-ancestors 'none'",
   );
-  await expect(page.locator('a[href="/calculators/paycheck"]')).toBeVisible();
+  await expect(
+    page.locator('main a[href="/calculators/paycheck"]'),
+  ).toBeVisible();
   await expect(page.locator('script[src*="plausible.io"]')).toHaveCount(0);
   if (process.env.PLAUSIBLE_SCRIPT_ID) {
     await page.route("https://plausible.io/**", (r) =>

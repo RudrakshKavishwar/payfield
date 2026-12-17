@@ -4,13 +4,16 @@
   "packageManager": "pnpm@10.15.1",
   "scripts": {
     "dev": "next dev",
-    "build": "node --experimental-strip-types scripts/validate.ts && next build --webpack && node scripts/check-pages.ts",
+    "build": "node --experimental-strip-types scripts/validate.ts && next build --webpack",
+    "check:pages": "node scripts/check-pages.ts",
+    "verify:all": "pnpm build && pnpm check:pages",
     "start": "next start",
     "test": "vitest run",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "smoke": "playwright test",
     "lighthouse": "node scripts/lighthouse.mjs",
+    "lighthouse:india": "node scripts/lighthouse.mjs --india",
     "verify:report": "node scripts/verify.ts"
   },
   "dependencies": {

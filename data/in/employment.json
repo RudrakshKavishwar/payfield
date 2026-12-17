@@ -1,0 +1,31 @@
+{
+  "taxYear": 2026,
+  "source": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "manual",
+    "references": [
+      "https://www.epfindia.gov.in/site_docs/PDFs/PQ_PDFs/PQ_BudgetSession2015_LS_English.pdf",
+      "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+      "https://egazette.gov.in/WriteReadData/2025/267882.pdf",
+      "https://egazette.gov.in/WriteReadData/2018/184299.pdf"
+    ],
+    "employee": 12,
+    "employer": 12,
+    "pension": 8.33,
+    "wageCeiling": 15000,
+    "epfInterest": null,
+    "historical": {
+      "year": "2023-24",
+      "rate": 8.25
+    },
+    "gratuity": {
+      "days": 15,
+      "divisor": 26,
+      "afterMonths": 6,
+      "minYears": 5,
+      "ceiling": 2000000
+    }
+  }
+}

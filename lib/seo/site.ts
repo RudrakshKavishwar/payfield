@@ -14,12 +14,12 @@ export function meta(
   const full = title + " | " + SITE_NAME;
   return {
     openGraph: {
-      type: path.startsWith("/guides/") ? "article" : "website",
+      type: path.includes("/guides/") ? "article" : "website",
       title: full,
       description,
       url: new URL(path, origin),
       siteName: SITE_NAME,
-      locale: "en_US",
+      locale: path.startsWith("/in") ? "en_IN" : "en_US",
       images: [{ url: image, width: 1200, height: 630, alt: title }],
     },
     twitter: {

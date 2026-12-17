@@ -18,6 +18,30 @@ For each file check taxYear, source, retrievedAt and verified. Compare each fiel
 
   `data.socialSecurityRate`, `data.wageBase`, `data.medicareSource`, `data.medicareRate`, `data.additionalMedicareRate`, `data.employerWithholdingThreshold`, `data.additionalMedicareThreshold.single`, `data.additionalMedicareThreshold.mfj`, `data.additionalMedicareThreshold.hoh`, `data.thresholdSource`
 
+- [ ] [data/in/employment.json](data/in/employment.json) · <https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf>
+
+  `data.confidence`, `data.references[*]`, `data.employee`, `data.employer`, `data.pension`, `data.wageCeiling`, `data.epfInterest`, `data.historical.year`, `data.historical.rate`, `data.gratuity.days`, `data.gratuity.divisor`, `data.gratuity.afterMonths`, `data.gratuity.minYears`, `data.gratuity.ceiling`
+
+- [ ] [data/in/gst.json](data/in/gst.json) · <https://courier.cbic.gov.in/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf>
+
+  `data.confidence`, `data.references[*]`, `data.rates[*]`, `data.centralShare`
+
+- [ ] [data/in/hra.json](data/in/hra.json) · <https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf>
+
+  `data.confidence`, `data.references[*]`, `data.metro`, `data.other`, `data.rentFloor`, `data.cities[*]`
+
+- [ ] [data/in/income-tax.json](data/in/income-tax.json) · <https://egazette.gov.in/WriteReadData/2025/265620.pdf>
+
+  `data.confidence`, `data.references[*]`, `data.year`, `data.assessmentYear`, `data.commencement`, `data.senior`, `data.superSenior`, `data.cess`, `data.old.standard`, `data.old.rebateLimit`, `data.old.rebateMax`, `data.old.first[*]`, `data.old.slabs[*][*]`, `data.old.initialRate`, `data.old.surcharge[*][*]`, `data.new.standard`, `data.new.rebateLimit`, `data.new.rebateMax`, `data.new.slabs[*][*]`, `data.new.surcharge[*][*]`, `data.caps.savings`, `data.caps.health`, `data.caps.seniorHealth`, `data.caps.npsExtra`, `data.caps.home`, `data.caps.homeOther`, `data.caps.savingsInterest`, `data.caps.seniorInterest`, `data.bankTds.regular`, `data.bankTds.senior`
+
+- [ ] [data/in/ppf.json](data/in/ppf.json) · <https://www.indiapost.gov.in/banking-services/savings>
+
+  `data.confidence`, `data.references[*]`, `data.rate`, `data.min`, `data.max`, `data.multiple`, `data.cutoff`, `data.fullYears`
+
+- [ ] [data/in/professional-tax.json](data/in/professional-tax.json) · <https://mahagst.gov.in/public/uploads/menufiles/PT%20Rate%20Schedule%20updated%20upto%2031.03.2025%20%281%29%20%281%29.pdf>
+
+  `data.confidence`, `data.references[*]`, `data.MH.men[*][*]`, `data.MH.women[*][*]`, `data.TG[*][*]`, `data.otherAnnual`, `data.GJ[*][*]`
+
 - [ ] [data/labor.json](data/labor.json) · <https://www.bls.gov/oes/tables.htm>
 
   `data.observationYear`, `data.states[*].code`, `data.states[*].series`, `data.states[*].employment`, `data.states[*].annualMean`

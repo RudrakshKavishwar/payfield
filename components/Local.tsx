@@ -1,3 +1,4 @@
+import { Card } from "@/components/Card";
 import { isIndexable } from "@/lib/seo/indexing";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -35,11 +36,9 @@ export function HubPage({ hub }: { hub: Hub }) {
   return (
     <Page path={"/" + hub} title={hubs[hub]}>
       <p>{summaries[hub]}</p>
-      <div className="directory">
+      <div className="card-grid">
         {titles(hub).map(([slug, label]) => (
-          <Link prefetch={false} key={slug} href={"/" + hub + "/" + slug}>
-            {label} →
-          </Link>
+          <Card key={slug} label={label} href={"/" + hub + "/" + slug} />
         ))}
       </div>
       <nav aria-label="Data references">

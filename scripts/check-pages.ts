@@ -1,6 +1,27 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, statSync } from "node:fs";
 import { audit } from "../lib/seo/quality.ts";
-const root = ".next/server/app/";
+import { join, resolve } from "node:path";
+
+const root = resolve(
+  import.meta.dirname,
+  "..",
+  process.env.NEXT_DIST_DIR?.trim() || ".next",
+  "server",
+  "app",
+);
+function output(name: string, directory = false) {
+  const path = join(root, name);
+  const stat = statSync(path, { throwIfNoEntry: false });
+  if (directory ? !stat?.isDirectory() : !stat?.isFile()) {
+    console.error(
+      "Page audit failed. Missing Next.js build output at " +
+        path +
+        ". Run pnpm build locally before pnpm check:pages, or run pnpm verify:all. For a custom build directory, set NEXT_DIST_DIR to the Next.js distDir.",
+    );
+    process.exit(1);
+  }
+  return path;
+}
 const excluded = new Set<string>();
 const documents = new Map<string, string>();
 const unique = [
@@ -31,7 +52,16 @@ function read(path: string) {
     'name="twitter:card"',
     "Last updated",
     'id="sources"',
-    "For informational purposes only. Not financial or tax advice.",
+    ...(path.includes(join("app", "in") + ".html") ||
+    path.includes(
+      join("app", "in") + (process.platform === "win32" ? "\\" : "/"),
+    )
+      ? [
+          'lang="en-IN"',
+          "For Indian taxpayers",
+          "For informational purposes only. Not tax or financial advice.",
+        ]
+      : ["For informational purposes only. Not financial or tax advice."]),
   ])
     if (!html.includes(term)) throw Error("Missing " + term + " on " + path);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)![1];
@@ -54,7 +84,7 @@ for (const key of [
   "salary-needed-to-rent",
   "cost-of-living",
 ])
-  read(root + key + ".html");
+  read(output(key + ".html"));
 for (const [hub, expected] of Object.entries({
   "take-home-pay": 51,
   "salary-needed-to-rent": 50,
@@ -62,12 +92,14 @@ for (const [hub, expected] of Object.entries({
   calculators: 10,
   guides: 10,
 })) {
-  const files = readdirSync(root + hub).filter((f) => f.endsWith(".html"));
+  const files = readdirSync(output(hub, true)).filter((f) =>
+    f.endsWith(".html"),
+  );
   if (files.length !== expected)
     throw Error("Expected " + expected + " pages under " + hub);
   const group: Record<string, string> = {};
   for (const f of files) {
-    const html = read(root + hub + "/" + f);
+    const html = read(output(join(hub, f)));
     if (hub === "guides") {
       const body =
         html.match(/<div class="guidecopy">([\s\S]*?)<\/div>/)?.[1] ?? "";
@@ -96,25 +128,94 @@ for (const [hub, expected] of Object.entries({
   }
   if (hub !== "calculators" && hub !== "guides") console.log(hub, audit(group));
 }
+read(output("in.html"));
+const indiaGroups: Record<string, Record<string, string>> = {
+  salary: {},
+  emi: {},
+};
+for (const [folder, count] of Object.entries({
+  calculators: 9,
+  "in-hand-salary": 25,
+  guides: 8,
+  emi: 6,
+})) {
+  const directory = output(join("in", folder), true);
+  const files = readdirSync(directory, {
+    recursive: true,
+    encoding: "utf8",
+  }).filter((x) => x.endsWith(".html"));
+  if (files.length !== count)
+    throw Error("Unexpected India route count " + folder);
+  for (const file of files) {
+    const html = read(output(join("in", folder, file)));
+    const manual =
+      folder === "in-hand-salary" ||
+      /^(in-hand-salary|epf-gratuity|epf-explained|ppf|ppf-basics)\.html$/.test(
+        file,
+      );
+    if (
+      manual !== /<meta name="robots" content="[^"]*noindex/.test(html) ||
+      (manual && !html.includes("Estimate."))
+    )
+      throw Error("Indexing or warning mismatch " + file);
+    if (folder === "guides") {
+      const body =
+        html.match(/<div class="guidecopy">([\s\S]*?)<\/div>/)?.[1] ?? "";
+      const words = body
+        .replace(/<h2>.*?<\/h2>/gs, " ")
+        .replace(/<[^>]*>/g, " ")
+        .trim()
+        .split(/\s+/).length;
+      const links = [...body.matchAll(/href="([^"]+)"/g)];
+      if (
+        words < 800 ||
+        words > 1000 ||
+        !links.length ||
+        links.some(
+          (m) =>
+            !/^https:\/\/([\w-]+\.)*(egazette.gov.in|incometax.gov.in|epfindia.gov.in|mahagst.gov.in|tgct.gov.in|rbi.org.in|cbic.gov.in|gstcouncil.gov.in|nsiindia.gov.in|indiapost.gov.in)\//.test(
+              m[1],
+            ),
+        )
+      )
+        throw Error(file + " India guide length or citations " + words);
+      console.log(file, words);
+    } else if (folder !== "calculators") {
+      const prose =
+        html.match(/data-editorial="body">([\s\S]*?)<\/div>/)?.[1] ?? "";
+      indiaGroups[folder === "emi" ? "emi" : "salary"][file] = [
+        ...prose.matchAll(/<p>([\s\S]*?)<\/p>/g),
+      ]
+        .map((m) => m[1].replace(/<[^>]*>|&\w+;|&#\d+;/g, " "))
+        .join(" ");
+    }
+  }
+}
+for (const [key, group] of Object.entries(indiaGroups)) {
+  const report = audit(group);
+  if (report.max >= 0.8)
+    throw Error("India similarity limit " + report.closest);
+  console.log("India", key, report);
+}
 console.log(
   "Checked unique metadata and page requirements on",
   unique[0].size,
   "pages",
 );
-const xml = readFileSync(root + "sitemap.xml.body", "utf8");
+const xml = readFileSync(output("sitemap.xml.body"), "utf8");
 const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 if (
   urls.length !== unique[3].size - excluded.size ||
   new Set(urls).size !== urls.length ||
   xml.split("<lastmod>").length !== urls.length + 1 ||
-  !readFileSync(root + "robots.txt.body", "utf8").includes("sitemap.xml")
+  !readFileSync(output("robots.txt.body"), "utf8").includes("sitemap.xml")
 )
   throw Error("Invalid crawler metadata");
 for (const url of urls) {
   if (excluded.has(url) || !unique[3].has(url))
     throw Error("Unexpected sitemap URL " + url);
   const key = new URL(url).pathname.slice(1).replaceAll("/", "--") || "home";
-  const png = readFileSync(root + "share/" + key + ".png.body");
+  const png = readFileSync(output(join("share", key + ".png.body")));
   if (png.readUInt32BE(16) !== 1200 || png.readUInt32BE(20) !== 630)
     throw Error("Invalid image " + key);
 }

@@ -35,7 +35,12 @@ try {
   }
   for (const command of ["collect", "assert"]) {
     const [code] = await once(
-      run("@lhci/cli/src/cli.js", [command, "--config=./lighthouserc.json"]),
+      run("@lhci/cli/src/cli.js", [
+        command,
+        process.argv.includes("--india")
+          ? "--config=./lighthouse-india.json"
+          : "--config=./lighthouserc.json",
+      ]),
       "exit",
     );
     if (code !== 0) {

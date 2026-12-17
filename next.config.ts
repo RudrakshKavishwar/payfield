@@ -1,6 +1,7 @@
 import { validateSite } from "./lib/site-config";
 import { PHASE_PRODUCTION_BUILD } from "next/constants";
 const config = {
+  experimental: { globalNotFound: true },
   async headers() {
     return [
       {

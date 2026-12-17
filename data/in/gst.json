@@ -1,0 +1,22 @@
+{
+  "taxYear": 2026,
+  "source": "https://courier.cbic.gov.in/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20%28RATE%29%20-1759486719.pdf",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "complete",
+    "references": [
+      "https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf",
+      "https://www.gstcouncil.gov.in/sites/default/files/2024-02/final-gst-faq-edition.pdf"
+    ],
+    "rates": [
+      0.25,
+      1.5,
+      3,
+      5,
+      18,
+      40
+    ],
+    "centralShare": 50
+  }
+}

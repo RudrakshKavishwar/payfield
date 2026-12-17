@@ -1,6 +1,8 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { validate } from "../lib/data/schemas.ts";
+import { india, validateIndia } from "../lib/data/india.ts";
 const files = new Set([
+  ...Object.keys(india).map((key) => "in/" + key + ".json"),
   "federal.json",
   "fica.json",
   "retirement.json",
@@ -19,7 +21,8 @@ const pending = [];
 for (const file of files) {
   const path = "data/" + file;
   try {
-    const record = validate(file, JSON.parse(readFileSync(path, "utf8")));
+    const parse = file.startsWith("in/") ? validateIndia : validate;
+    const record = parse(file, JSON.parse(readFileSync(path, "utf8")));
     if (
       record.verified &&
       Date.parse(record.retrievedAt) + 365 * 86400000 <

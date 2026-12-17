@@ -1,0 +1,48 @@
+import { Header } from "./Header";
+import { SITE_NAME } from "@/lib/site-config";
+import { ConsentBanner } from "@/components/ConsentBanner";
+import Link from "next/link";
+import "@/app/globals.css";
+export const metadata = {
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION?.trim() || undefined,
+  },
+};
+export default function Layout({
+  children,
+  india = false,
+}: {
+  children: React.ReactNode;
+  india?: boolean;
+}) {
+  return (
+    <html lang={india ? "en-IN" : "en-US"}>
+      <body>
+        <a className="sr-only focus:not-sr-only" href="#content">
+          Skip to content
+        </a>
+        <Header india={india} />
+        <main className="wrap" id="content">
+          {children}
+        </main>
+        <ConsentBanner scriptId={process.env.PLAUSIBLE_SCRIPT_ID?.trim()} />
+        <footer>
+          <div className="wrap">
+            <strong>{SITE_NAME}</strong>
+            <nav aria-label="Legal">
+              <Link href="/data-status">Data status</Link>
+              <Link href="/privacy">Privacy</Link>
+              <Link href="/terms">Terms</Link>
+              <Link href="/disclaimer">Disclaimer</Link>
+            </nav>
+            <p>
+              {india
+                ? "For informational purposes only. Not tax or financial advice."
+                : "For informational purposes only. Not financial or tax advice."}
+            </p>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}

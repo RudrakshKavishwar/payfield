@@ -1,0 +1,117 @@
+{
+  "taxYear": 2026,
+  "source": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "complete",
+    "references": [
+      "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+      "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq"
+    ],
+    "year": "2026-27",
+    "assessmentYear": null,
+    "commencement": "2026-04-01",
+    "senior": 60,
+    "superSenior": 80,
+    "cess": 4,
+    "old": {
+      "standard": 50000,
+      "rebateLimit": 500000,
+      "rebateMax": 12500,
+      "first": [
+        250000,
+        300000,
+        500000
+      ],
+      "slabs": [
+        [
+          500000,
+          20
+        ],
+        [
+          1000000,
+          30
+        ]
+      ],
+      "initialRate": 5,
+      "surcharge": [
+        [
+          5000000,
+          10
+        ],
+        [
+          10000000,
+          15
+        ],
+        [
+          20000000,
+          25
+        ],
+        [
+          50000000,
+          37
+        ]
+      ]
+    },
+    "new": {
+      "standard": 75000,
+      "rebateLimit": 1200000,
+      "rebateMax": 60000,
+      "slabs": [
+        [
+          400000,
+          5
+        ],
+        [
+          800000,
+          10
+        ],
+        [
+          1200000,
+          15
+        ],
+        [
+          1600000,
+          20
+        ],
+        [
+          2000000,
+          25
+        ],
+        [
+          2400000,
+          30
+        ]
+      ],
+      "surcharge": [
+        [
+          5000000,
+          10
+        ],
+        [
+          10000000,
+          15
+        ],
+        [
+          20000000,
+          25
+        ]
+      ]
+    },
+    "caps": {
+      "savings": 150000,
+      "health": 25000,
+      "seniorHealth": 50000,
+      "npsExtra": 50000,
+      "home": 200000,
+      "homeOther": 30000,
+      "savingsInterest": 10000,
+      "seniorInterest": 50000
+    },
+    "bankTds": {
+      "regular": 50000,
+      "senior": 100000
+    }
+  }
+}

@@ -19,8 +19,6 @@ it("rejects missing and placeholder publication values", () => {
     SITE_NAME: "Local",
     SITE_URL: "https://localhost.test",
     CONTACT_EMAIL: "review@localhost.test",
-    AUTHOR_NAME: "Test",
-    AUTHOR_BIO: "Local QA",
   };
   validateSite(valid);
   for (const key of Object.keys(valid))

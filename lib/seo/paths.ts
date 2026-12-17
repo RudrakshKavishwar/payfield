@@ -1,3 +1,4 @@
+import { indiaPages } from "../india";
 import { SITE_NAME } from "../site-config";
 import { guides } from "../guides";
 import { slugs, tools } from "../tools";
@@ -24,3 +25,5 @@ for (const hub of Object.keys(hubs) as Hub[]) {
           ? "Rent and salary in " + name
           : name;
 }
+
+Object.assign(pages, indiaPages);

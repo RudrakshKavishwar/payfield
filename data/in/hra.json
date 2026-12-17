@@ -1,0 +1,23 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "complete",
+    "references": ["https://egazette.gov.in/WriteReadData/2025/265620.pdf"],
+    "metro": 50,
+    "other": 40,
+    "rentFloor": 10,
+    "cities": [
+      "Mumbai",
+      "Kolkata",
+      "Delhi",
+      "Chennai",
+      "Hyderabad",
+      "Pune",
+      "Ahmedabad",
+      "Bengaluru"
+    ]
+  }
+}

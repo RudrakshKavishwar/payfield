@@ -1,0 +1,18 @@
+{
+  "taxYear": 2026,
+  "source": "https://www.indiapost.gov.in/banking-services/savings",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "complete",
+    "references": [
+      "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    ],
+    "rate": 7.1,
+    "min": 500,
+    "max": 150000,
+    "multiple": 50,
+    "cutoff": 5,
+    "fullYears": 15
+  }
+}

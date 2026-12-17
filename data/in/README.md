@@ -1,0 +1,26 @@
+# India calculation notes
+
+Reviewed 17 December 2026. Every envelope has a primary source and a retrieval date that also applies to its references. Monetary inputs use rupees. Rates use percentage points. Only the owner may approve a record.
+
+## Tax period and page wording for Stage 7B
+
+For Indian taxpayers/residents
+
+These estimates cover income earned from 1 April 2026 to 31 March 2027. FY 2026–27 is Tax Year 2026–27 under the Income-tax Act, 2025, effective 1 April 2026. The new Act uses one tax year. No separate assessment year applies to these earnings. AY 2026–27 refers to income earned in FY 2025–26 under the Income-tax Act, 1961. Do not select these estimates to file that earlier return. ₹1 lakh is ₹1,00,000 and ₹1 crore is ₹1,00,00,000.
+
+For informational purposes only. Not tax or financial advice
+
+See [section 1 and section 536](https://egazette.gov.in/WriteReadData/2025/265620.pdf) and the [Income Tax Department transition FAQ](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq). The assessmentYear null is intentional. Use taxYear for the starting calendar year.
+
+## Calculation boundaries
+
+- Income tax covers ordinary income of residents. Enter age attained during the tax year. Compare both regimes only where the taxpayer can elect either. Excludes special-rate income, business elections, arrears, tax credits, and return-level rounding. Effective rate is a fraction. Use the [Finance Act 2026](https://egazette.gov.in/WriteReadData/2026/271439.pdf) section 3 and First Schedule Part III, and the 2025 Act sections 19, 22, 156 and 202. Slabs store lower limits. Surcharges apply strictly above each threshold. Marginal relief precedes cess. Net pay can fall at the old rebate cutoff.
+- Legacy labels 80C, 80CCD(1B) and 80D correspond to sections 123, 124 and 126 here. Enter eligible amounts only. Savings include any shared-limit pension contributions, excluding the separate additional pension claim. Enter qualifying insurance premiums by insured age group, without preventive checkups or duplicate claims. Use the higher self-occupied interest limit only for qualifying acquisition or construction completed within the required five years with certification. Section 153 covers eligible savings interest and senior deposit interest. Enter these separately from other ordinary income.
+- Use [Income-tax Rules 2026, PDF page 244](https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=244). Match rent, actual HRA and qualifying salary to the same occupancy period. Metro applies only to the listed locations. The salary model assumes constant basic pay, no DA, basic as percentage of CTC and HRA as percentage of basic. Employee PF is added to savings automatically. Employer PF and gratuity accrual are annual costs. Variable pay is fully earned and spread over twelve months. Monthly results are averages. Excludes ESI, bonuses outside CTC and taxable perquisites.
+- PT tiers contain inclusive monthly maximum, ordinary month tax and February tax. Use the override for exemptions, uneven pay or unsupported jurisdictions. Annual PF uses twelve monthly ceilings. EPF projects the regular contribution class, with optional pension diversion on capped wages, end-month deposits, opening balance at the start of April and annual interest credit. Historical interest is context only. Gratuity assumes a monthly rated ordinary employee leaving after continuous service. Use eligible last wages. See Social Security Code sections 53 and 164, commencement S.O. 5319(E) and the saved gratuity notification linked in employment.json. Special employment and termination exceptions are outside scope.
+- EMI uses nominal annual reducing interest divided by twelve. Fees are paid separately at inception and extra principal follows the scheduled payment. SIP uses beginning-month investments, annual increases and an effective yearly return. Lumpsum uses an effective annual return. FD and RD use a nominal rate with quarterly compounding by default. RD uses beginning-month deposits with equivalent monthly growth. Bank TDS flags compare each April–March year's estimated interest at one bank plus other interest there against section 393, table 5(ii). No TDS is subtracted. Age advances each projected year with thresholds held constant.
+- GST offers selected notified rates and direct percentage input. Confirm current classification, exemptions, place of supply and any compensation cess separately. PPF assumes a continuing account, one April deposit per year and no withdrawals. The fifth-day cutoff affects April interest. The default projection covers fifteen full years after the opening financial year. Include its closing balance as opening funds. Rates can change. Future projections hold the displayed rate constant.
+
+## Integration
+
+The pure functions live in lib/calc/in. The manual confidence on professional tax and employment requires estimate banners, manual controls and noindex on affected pages in 7B. Keep sources visible and exclude those routes from the sitemap. Stage 7B adds /in and applies these controls to salary, provident fund and PPF content.

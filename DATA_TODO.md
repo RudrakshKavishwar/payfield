@@ -1,3 +1,12 @@
+## India Stage 7B - 2026-12-17
+
+All six India files are pending review. See [India methodology](data/in/README.md) and each record's references. These records are additional to the 59 US files below.
+
+- income-tax.json assessmentYear is null by design under the new tax-year system. Recheck the Finance Act and rules before publication.
+- employment.json epfInterest remains null. Require a manual projection rate until EPFO declares a 2026-27 rate. Do not reuse the historical rate. Check the continuing gratuity notification, contribution class and pension eligibility.
+- professional-tax.json otherAnnual remains null. Gujarat, Maharashtra and Telangana have salary schedules. Require explicit annual tax elsewhere, including explicit zero only when applicable. Recheck state exemptions and monthly wage definitions. Final null row limits mean open ended.
+- Check hra.json locations, GST selections against the latest classification amendments and ppf.json against the applicable quarter. Review projection assumptions before release. Salary, EPF and PPF calculators and guides, plus every salary comparison, carry estimate notices and noindex. Keep them out of the sitemap until their dependencies have been resolved and reviewed. All six records appear in VERIFY.md and /data-status.
+
 # 2026 data review queue
 
 All 59 envelopes are pending owner review. Retrieved 2026-12-15 and 2026-12-16. Source links for each file live in its JSON. Consult the additional DOR references below for base definitions, exemptions or deductions. Keep verified false until the owner completes a line-by-line check.

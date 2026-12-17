@@ -160,6 +160,22 @@ it("preserves net and tax bounds and monotonicity", () =>
                 .clamp(-1, 4),
           ]);
         };
+        // NY IT-2105-I worksheet 11. Recapture plus ordinary marginal
+        // taxes can exceed the raise. Compare net before incremental
+        // recapture only when this interval intersects a recapture band.
+        const incremental = (r: typeof first) => {
+          const rec = rules.recapture;
+          const row = rec?.schedules[status].steps.findLast((item) =>
+            r.base?.gt(item.over),
+          );
+          if (!rec || !row) return r.annual.gross.mul(0);
+          return r.annual.gross
+            .minus(row.over)
+            .div(rec.width)
+            .clamp(0, 1)
+            .mul(row.increment)
+            .plus(row.base);
+        };
         const crossesStep =
           transition(x.gross) !== transition(y.gross) ||
           ((rules.computation || rules.step) &&
@@ -168,7 +184,12 @@ it("preserves net and tax bounds and monotonicity", () =>
             !first.base!.minus(second.base!).eq(x.gross.minus(y.gross)));
         return (
           x.net.lte(x.gross) &&
-          (!!crossesStep || y.net.gte(x.net)) &&
+          (!!crossesStep ||
+            y.net.gte(x.net) ||
+            (!!rules.recapture &&
+              y.net
+                .plus(incremental(second))
+                .gte(x.net.plus(incremental(first))))) &&
           [
             x.stateTax,
             x.incomeTax,
@@ -181,6 +202,16 @@ it("preserves net and tax bounds and monotonicity", () =>
     ),
     { numRuns: 500 },
   ));
+// NY 2026 IT-2105-I worksheet 11. A $1,000 increase within this band
+// adds $96.50 regular tax plus 1/50 of the $30,172 incremental benefit.
+it("reconciles a raise within New York's recapture band", () => {
+  const sample = (pay: number) =>
+    paycheck({ ...base, state: "NY", pay }).annual;
+  const a = sample(1100000),
+    b = sample(1101000);
+  expect(b.stateTax.minus(a.stateTax).toFixed(2)).toBe("699.94");
+  expect(b.net.lt(a.net)).toBe(true);
+});
 // 25*40*52 gross. Only 100*26 section 125 reduces payroll wages. 10% deferral reduces income tax base.
 it("separates FICA wages and tax credits", () => {
   const x = paycheck({

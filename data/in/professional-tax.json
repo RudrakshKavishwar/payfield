@@ -1,0 +1,74 @@
+{
+  "taxYear": 2026,
+  "source": "https://mahagst.gov.in/public/uploads/menufiles/PT%20Rate%20Schedule%20updated%20upto%2031.03.2025%20%281%29%20%281%29.pdf",
+  "retrievedAt": "2026-12-17",
+  "verified": false,
+  "data": {
+    "confidence": "manual",
+    "references": [
+      "https://tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+      "https://commercialtax.gujarat.gov.in/vatwebsite/download/schedule/Rate_of_Profession_Tax.pdf"
+    ],
+    "MH": {
+      "men": [
+        [
+          7500,
+          0,
+          0
+        ],
+        [
+          10000,
+          175,
+          175
+        ],
+        [
+          null,
+          200,
+          300
+        ]
+      ],
+      "women": [
+        [
+          25000,
+          0,
+          0
+        ],
+        [
+          null,
+          200,
+          300
+        ]
+      ]
+    },
+    "TG": [
+      [
+        15000,
+        0,
+        0
+      ],
+      [
+        20000,
+        150,
+        150
+      ],
+      [
+        null,
+        200,
+        200
+      ]
+    ],
+    "otherAnnual": null,
+    "GJ": [
+      [
+        12000,
+        0,
+        0
+      ],
+      [
+        null,
+        200,
+        200
+      ]
+    ]
+  }
+}

@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter(isIndexable)
     .map((path) => ({
       url: new URL(path, origin).href,
-      lastModified: updated,
+      lastModified:
+        path === "/in" || path.startsWith("/in/") ? "2026-12-17" : updated,
     }));
 }
