@@ -80,6 +80,16 @@ export default function Home() {
               strokeWidth="8"
               strokeLinecap="round"
             />
+            <g transform="translate(255 306)">
+              <circle cx="-5" cy="5" r="52" fill="#103f37" />
+              <circle r="52" fill="#ffbd48" />
+              <circle r="41" strokeWidth="2" />
+              <path
+                d="M-17-25h34M-17-12h34M-9-25c25 0 25 27 0 27h-8l27 26"
+                strokeWidth="6"
+                strokeLinecap="round"
+              />
+            </g>
             <path
               d="M396 53q1 32 32 32-31 1-32 32-1-31-32-32 31 0 32-32ZM65 241q1 22 22 22-21 1-22 22-1-21-22-22 21 0 22-22Z"
               fill="#ffbd48"
