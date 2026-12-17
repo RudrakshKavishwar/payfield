@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { SalaryDraft } from "./SalaryDraft";
+import { useState, useContext, useEffect } from "react";
 import type { Tool } from "@/lib/india";
 import {
   active,
@@ -19,7 +20,13 @@ export function IndiaCalculator({
     ...Object.fromEntries(forms[india].map(([k, , x]) => [k, x])),
     ...values,
   });
-  const [v, set] = useState<Values>(initial);
+  const { values: draft, save } = useContext(SalaryDraft);
+  const [v, set] = useState<Values>(() =>
+    india === "in-hand-salary" && !values && draft ? draft : initial(),
+  );
+  useEffect(() => {
+    save();
+  }, [save]);
   let result: Output | undefined,
     error = "";
   try {

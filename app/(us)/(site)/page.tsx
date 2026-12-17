@@ -98,11 +98,19 @@ export default function Home() {
       </section>
       <section id="locations">
         <h2>Compare places</h2>
-        <div className="card-grid">
-          <Card href="/take-home-pay" label="Pay by state" />
-          <Card href="/salary-needed-to-rent" label="Rent by city" />
-          <Card href="/cost-of-living" label="Cost of living" />
-        </div>
+        <nav className="places" aria-label="Place directories">
+          {[
+            ["take-home-pay", "Pay by state", "50 states + DC"],
+            ["salary-needed-to-rent", "Rent by city", "50 cities"],
+            ["cost-of-living", "Cost of living", "30 comparisons"],
+          ].map(([slug, title, count]) => (
+            <a key={slug} href={"/" + slug}>
+              <strong>{title}</strong>
+              <span>{count}</span>
+              <b aria-hidden="true">→</b>
+            </a>
+          ))}
+        </nav>
       </section>
       <section>
         <h2>Featured guides</h2>
@@ -114,7 +122,7 @@ export default function Home() {
       </section>
       <section id="topics">
         <h2>Where does your pay go?</h2>
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="max-w-3xl">
           {[
             [
               "Federal income tax",
@@ -132,8 +140,8 @@ export default function Home() {
               "IRS employer guide",
             ],
           ].map(([heading, copy, label], i) => (
-            <section key={label}>
-              <h3>{heading}</h3>
+            <details key={label}>
+              <summary>{heading}</summary>
               <p>{copy}</p>
               <a
                 href={
@@ -142,7 +150,7 @@ export default function Home() {
               >
                 {label} ↗
               </a>
-            </section>
+            </details>
           ))}
         </div>
       </section>

@@ -1,3 +1,5 @@
+import { QuickSalary } from "./QuickSalary";
+import { SalaryLevels } from "./Directory";
 import { Card } from "@/components/Card";
 import Link from "next/link";
 import { readFileSync } from "node:fs";
@@ -11,9 +13,9 @@ import {
   tools,
   toolKeys,
   levels,
+  payPath,
   loans,
   loanPath,
-  payPath,
   titleAmount,
   guideKeys,
   guides,
@@ -138,30 +140,49 @@ export function indiaMeta(path: string) {
 function Examples() {
   return (
     <section id="examples">
-      <h2>Compare salary offers</h2>
-      <p>Annual CTC in lakh or crore. Each example compares both regimes.</p>
-      <div className="card-grid">
-        {levels.map((n) => (
-          <Card key={n} href={payPath(n)} label={titleAmount(n) + " CTC"} />
-        ))}
-      </div>
+      <h2>Salary by CTC</h2>
+      <SalaryLevels />
       <h2>Loan examples</h2>
-      <div className="card-grid">
-        {loans.map((l) => (
-          <Card key={loanPath(l)} href={loanPath(l)} />
-        ))}
-      </div>
+      {["Home", "Car", "Personal"].map((name) => (
+        <div key={name} className="loan-line">
+          <strong>{name}</strong>
+          <div className="chips">
+            {loans
+              .filter((l) => l[0] === name.toLowerCase())
+              .map((l) => (
+                <a
+                  key={loanPath(l)}
+                  href={loanPath(l)}
+                  aria-label={name + " loan " + titleAmount(l[1])}
+                >
+                  {titleAmount(l[1])}
+                </a>
+              ))}
+          </div>
+        </div>
+      ))}
     </section>
   );
 }
+const captions: Record<Tool, string> = {
+  "income-tax": "Compare old and new regime tax.",
+  "in-hand-salary": "See what lands in your bank.",
+  emi: "Plan instalments and prepayments.",
+  sip: "Project a growing monthly SIP.",
+  "lumpsum-fd-rd": "Compare deposit maturity values.",
+  gst: "Add GST or extract it from a bill.",
+  "hra-exemption": "Check how much rent qualifies.",
+  "epf-gratuity": "Estimate retirement benefits.",
+  ppf: "Track your PPF balance by year.",
+};
 function Hub() {
   return (
     <>
       <section id="calculators">
-        <h2>Choose a calculator</h2>
+        <h2>Calculators</h2>
         <div className="card-grid">
           {toolKeys.map((k) => (
-            <Card key={k} href={"/in/calculators/" + k} />
+            <Card caption={captions[k]} key={k} href={"/in/calculators/" + k} />
           ))}
         </div>
       </section>
@@ -248,7 +269,7 @@ export function IndiaPage({ path }: { path: string }) {
   const warning = estimate(path);
   const refs = tool
     ? sources[tool]
-    : [tax.source, tax.data.references[1], employment.source, ppf.source];
+    : [...sources["in-hand-salary"], ppf.source];
   const graph = {
     "@context": "https://schema.org",
     "@type": guide
@@ -295,6 +316,7 @@ export function IndiaPage({ path }: { path: string }) {
           <strong>Estimate.</strong> {warning}
         </p>
       )}
+      {!tool && <QuickSalary />}
       <p className="lead">{description}</p>
       <p>
         FY 2026–27 is Tax Year 2026–27 under the Income-tax Act, 2025, effective

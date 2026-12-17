@@ -37,9 +37,11 @@ try {
     const [code] = await once(
       run("@lhci/cli/src/cli.js", [
         command,
-        process.argv.includes("--india")
-          ? "--config=./lighthouse-india.json"
-          : "--config=./lighthouserc.json",
+        process.argv.includes("--hubs")
+          ? "--config=./lighthouse-hubs.json"
+          : process.argv.includes("--india")
+            ? "--config=./lighthouse-india.json"
+            : "--config=./lighthouserc.json",
       ]),
       "exit",
     );

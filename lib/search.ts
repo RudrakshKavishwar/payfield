@@ -67,3 +67,16 @@ export function search(entries: Entry[], input: string) {
   }
   return [...groups.values()].flat();
 }
+
+let pending: Promise<Entry[]> | undefined;
+export function index() {
+  return (pending ??= fetch("/search-index.json")
+    .then((r) => {
+      if (!r.ok) throw Error();
+      return r.json();
+    })
+    .catch(() => {
+      pending = undefined;
+      throw Error("Search unavailable");
+    }));
+}

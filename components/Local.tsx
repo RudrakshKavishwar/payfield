@@ -1,4 +1,4 @@
-import { Card } from "@/components/Card";
+import { Directory } from "./Directory";
 import { isIndexable } from "@/lib/seo/indexing";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -27,7 +27,7 @@ const summaries: Record<Hub, string> = {
   "take-home-pay":
     "Explore 2026 wage taxes and ten salary examples for all 50 states and Washington, DC. Review provisional figures before comparing offers.",
   "salary-needed-to-rent":
-    "Compare FY 2026 HUD rents in the lead cities of the 50 largest US metro labor markets by May 2025 BLS employment. Listed in employment order.",
+    "Compare FY 2026 HUD rents in the lead cities of the 50 largest US metro labor markets by May 2025 BLS employment.",
   "cost-of-living":
     "Explore 30 metro comparisons. Alongside Austin and Denver, we selected the largest proportional price gaps among the 50 labor markets, allowing each city up to two appearances.",
 };
@@ -36,11 +36,7 @@ export function HubPage({ hub }: { hub: Hub }) {
   return (
     <Page path={"/" + hub} title={hubs[hub]}>
       <p>{summaries[hub]}</p>
-      <div className="card-grid">
-        {titles(hub).map(([slug, label]) => (
-          <Card key={slug} label={label} href={"/" + hub + "/" + slug} />
-        ))}
-      </div>
+      <Directory hub={hub} entries={titles(hub)} />
       <nav aria-label="Data references">
         <a href={bls}>BLS employment</a>
         <a href={hud}>HUD rent schedules</a>

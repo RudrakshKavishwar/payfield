@@ -25,17 +25,12 @@ const aliases: Record<string, string> = {
   "epf-gratuity": "retirement-401k",
   ppf: "lumpsum-fd-rd",
 };
-export function Card({ href, label }: { href: string; label?: string }) {
+export function Card({ href, caption }: { href: string; caption?: string }) {
   const { title, description, type } = directoryItem(href);
   const slug = href.split("/").at(-1)!;
-  const icon =
-    type === "Guide"
-      ? "book"
-      : type === "Loan example"
-        ? "debt-payoff"
-        : type === "Salary example"
-          ? "paycheck"
-          : (aliases[slug] ?? slug);
+  if (type !== "Guide" && type !== "Calculator")
+    throw Error("Cards are for tools and guides only");
+  const icon = type === "Guide" ? "book" : (aliases[slug] ?? slug);
   const country = href.startsWith("/in/") ? "India" : "US";
   return (
     <Link prefetch={false} className="site-card" href={href}>
@@ -59,8 +54,8 @@ export function Card({ href, label }: { href: string; label?: string }) {
         </span>
         <b aria-hidden="true">→</b>
       </span>
-      <strong>{label ?? title}</strong>
-      <span className="card-desc">{description}</span>
+      <strong>{title}</strong>
+      <span className="card-desc">{caption ?? description}</span>
     </Link>
   );
 }

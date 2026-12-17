@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { search, type Entry } from "@/lib/search";
+import { index, search, type Entry } from "@/lib/search";
 function usePopup() {
   const trigger = useRef<HTMLButtonElement>(null),
     dialog = useRef<HTMLDialogElement>(null);
@@ -114,18 +114,6 @@ const popular = [
   ["Mortgage calculator", "/calculators/mortgage"],
   ["Income tax calculator for India", "/in/calculators/income-tax"],
 ];
-let pending: Promise<Entry[]> | undefined;
-function index() {
-  return (pending ??= fetch("/search-index.json")
-    .then((r) => {
-      if (!r.ok) throw Error();
-      return r.json();
-    })
-    .catch(() => {
-      pending = undefined;
-      throw Error("Search unavailable");
-    }));
-}
 export function Search() {
   const { trigger, dialog, show, open, close, closed } = usePopup();
   const field = useRef<HTMLInputElement>(null);

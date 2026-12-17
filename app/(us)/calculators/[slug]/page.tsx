@@ -1,3 +1,4 @@
+import { Directory } from "@/components/Directory";
 import { Card } from "@/components/Card";
 import { jurisdictions } from "@/lib/calc/local/catalog";
 import Link from "next/link";
@@ -111,15 +112,10 @@ export default async function Calculator({ params }: Props) {
         ].includes(slug) ? (
           <details>
             <summary>Take-home pay in your state</summary>
-            <div className="card-grid">
-              {jurisdictions.map(({ data }) => (
-                <Card
-                  key={data.code}
-                  label={data.name}
-                  href={"/take-home-pay/" + data.slug}
-                />
-              ))}
-            </div>
+            <Directory
+              hub="take-home-pay"
+              entries={jurisdictions.map(({ data }) => [data.slug, data.name])}
+            />
           </details>
         ) : (
           <ul>
