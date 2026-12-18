@@ -6,6 +6,9 @@ import { ConsentBanner } from "@/components/ConsentBanner";
 import Link from "next/link";
 import "@/app/globals.css";
 export const metadata = {
+  other: {
+    "google-adsense-account": "ca-pub-6114166891346064",
+  },
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION?.trim() || undefined,
   },
