@@ -15,11 +15,25 @@ export default function Info() {
     <Page path={path} title={title}>
       <p>
         You can read this site without an account. No advertising scripts run.
+      </p>
+      <h2>Page views</h2>
+      <p>
+        We use Vercel Web Analytics to count page views on our live site. These
+        statistics are aggregated and cookieless. We do not store personal data
+        in these reports or send calculator inputs. We remove query strings and
+        fragments from page addresses before counting views. See{" "}
+        <a href="https://vercel.com/docs/analytics/privacy-policy">
+          Vercel’s analytics privacy information
+        </a>{" "}
+        for details.
+      </p>
+      <h2>Optional Plausible analytics</h2>
+      <p>
         Where optional Plausible analytics are offered, the script loads only
         after you allow page statistics. Plausible receives page addresses and
         browser information. We do not send calculator inputs as events.
-        Declining has no effect on tools. Reload to reset your choice and stop
-        future analytics.
+        Declining has no effect on tools. Reload to reset your Plausible choice.
+        This choice applies only to Plausible.
       </p>
       <h2>Web requests</h2>
       <p>

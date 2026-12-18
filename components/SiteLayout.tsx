@@ -1,4 +1,5 @@
 import { Header } from "./Header";
+import { WebAnalytics } from "./WebAnalytics";
 import { SITE_NAME } from "@/lib/site-config";
 import { ConsentBanner } from "@/components/ConsentBanner";
 import Link from "next/link";
@@ -26,6 +27,8 @@ export default function Layout({
           {children}
         </main>
         <ConsentBanner scriptId={process.env.PLAUSIBLE_SCRIPT_ID?.trim()} />
+        {process.env.NODE_ENV === "production" &&
+          process.env.VERCEL_ENV === "production" && <WebAnalytics />}
         <footer>
           <div className="wrap">
             <strong>{SITE_NAME}</strong>

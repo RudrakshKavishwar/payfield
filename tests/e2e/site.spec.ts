@@ -201,6 +201,28 @@ test("all pages expose distinct metadata and usable layouts", async ({
   expect(errors).toEqual([]);
 });
 
+test("local US and India pages skip Vercel Analytics", async ({ page }) => {
+  const issues: string[] = [];
+  page.on("pageerror", (error) => issues.push(error.message));
+  page.on("console", (message) => {
+    if (message.type() === "error") issues.push(message.text());
+  });
+  page.on("request", (request) => {
+    if (
+      /\/_vercel\/insights\/|vercel-scripts\.com\/v1\/script/.test(
+        request.url(),
+      )
+    )
+      issues.push(request.url());
+  });
+  for (const path of ["/", "/in", "/privacy"]) {
+    await page.goto(path, { waitUntil: "networkidle" });
+    expect(await page.evaluate(() => typeof window.va)).toBe("undefined");
+  }
+  await expect(page.getByText(/aggregated and cookieless/)).toBeVisible();
+  expect(issues).toEqual([]);
+});
+
 test("provisional states stay out of search", async ({ page, request }) => {
   const xml = await (await request.get("/sitemap.xml")).text();
   for (const { data, taxYear } of states) {
