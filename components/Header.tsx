@@ -42,14 +42,6 @@ export function Header({ india }: { india: boolean }) {
               ))}
               <Link href="/in#examples">Salary and loan examples</Link>
             </details>
-            <h2>Career tools</h2>
-            <a
-              href={
-                india ? "/salary-negotiation?market=in" : "/salary-negotiation"
-              }
-            >
-              Salary negotiation assistant
-            </a>
             <h2>Places</h2>
             <Link href="/take-home-pay">Pay by state</Link>
             <Link href="/salary-needed-to-rent">Rent by city</Link>

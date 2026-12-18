@@ -91,7 +91,6 @@ function read(path: string) {
 }
 for (const key of [
   "index",
-  "salary-negotiation",
   "guides",
   "data-status",
   "contact",

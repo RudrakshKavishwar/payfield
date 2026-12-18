@@ -183,17 +183,6 @@ export function PayInsights({
   return (
     <div className="pay-insights">
       {offer && <PayChart offer={offer} />}
-      <p>
-        <a
-          href={
-            "ctc" in values
-              ? "/salary-negotiation?market=in"
-              : "/salary-negotiation"
-          }
-        >
-          Draft a salary negotiation email →
-        </a>
-      </p>
       {saved ? (
         <Comparison
           a={saved.offer}

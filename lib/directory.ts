@@ -7,8 +7,6 @@ const summaries: Record<string, string> = {
   "/": "Explore US pay, housing, savings and career tools.",
   "/in": "Explore salary, tax, GST and savings tools in rupees.",
   "/guides": "Read practical guides to US pay and personal finance.",
-  "/salary-negotiation":
-    "Write a counteroffer, HR call script or acceptance email for a US or India job offer.",
   "/about": "Learn how we calculate estimates and review sources.",
   "/contact": "Report an issue or suggest a correction.",
   "/privacy": "See how site visits and optional analytics work.",

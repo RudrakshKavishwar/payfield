@@ -106,16 +106,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section>
-        <h2>Career tools</h2>
-        <nav className="places" aria-label="Career tools">
-          <a href="/salary-negotiation">
-            <strong>Salary negotiation assistant</strong>
-            <span>Draft a reply</span>
-            <b aria-hidden="true">→</b>
-          </a>
-        </nav>
-      </section>
       <section id="locations">
         <h2>Compare places</h2>
         <nav className="places" aria-label="Place directories">

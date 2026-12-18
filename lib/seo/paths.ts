@@ -5,7 +5,6 @@ import { slugs, tools } from "../tools";
 import { titles, hubs, type Hub } from "../calc/local/catalog";
 export const pages: Record<string, string> = {
   "/": "A closer look at your paycheck",
-  "/salary-negotiation": "Salary negotiation assistant",
   "/about": "About " + SITE_NAME + "",
   "/privacy": "Privacy policy",
   "/contact": "Contact " + SITE_NAME + "",
