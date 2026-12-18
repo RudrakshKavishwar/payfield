@@ -16,6 +16,16 @@ export default function Info() {
       <p>
         You can read this site without an account. No advertising scripts run.
       </p>
+      <h2>Result explanations</h2>
+      <p>
+        The standard explanation runs in your browser. Where the optional AI
+        feature is available, selecting it sends only labelled calculator
+        figures to Anthropic, a third-party AI provider. We do not send your
+        questions, contact details or form entries to the model. Payfield does
+        not log or permanently store these figures or explanations. A brief
+        in-memory cache reuses wording with the figures removed. The provider
+        processes requests under its own data handling terms.
+      </p>
       <h2>Page views</h2>
       <p>
         We use Vercel Web Analytics to count page views on our live site. These

@@ -41,6 +41,7 @@ it("requires Indian income tax approval for every tax-backed page", () => {
   for (const path of [
     "/in",
     "/in/calculators/income-tax",
+    "/in/calculators/tax-saving-optimizer",
     "/in/calculators/lumpsum-fd-rd",
     "/in/calculators/in-hand-salary",
     "/in/calculators/hra-exemption",
@@ -63,6 +64,7 @@ it("responds in both directions to isolated in-memory flag changes", () => {
       retirement.verified = reviewed;
       check(fd, reviewed);
       check(income, false);
+      check("/in/calculators/tax-saving-optimizer", false);
       check("/in/calculators/gst", reviewed);
       check("/in/guides/gst-basics", true);
       check("/calculators/retirement-401k", reviewed);
@@ -72,9 +74,12 @@ it("responds in both directions to isolated in-memory flag changes", () => {
     tax.verified = true;
     hra.verified = true;
     check(income, true);
+    check("/in/calculators/tax-saving-optimizer", true);
+    check("/in/guides/how-to-choose-tax-regime", true);
     check("/in/guides/old-vs-new-regime", true);
     tax.verified = false;
     check(income, false);
+    check("/in/calculators/tax-saving-optimizer", false);
     check("/in/guides/old-vs-new-regime", true);
   } finally {
     for (const { record, verified } of flags) record.verified = verified;

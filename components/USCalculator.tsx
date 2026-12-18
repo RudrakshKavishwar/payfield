@@ -1,4 +1,5 @@
 "use client";
+import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
 import { useState } from "react";
@@ -280,7 +281,10 @@ export function USCalculator({
       </section>
       <section aria-label="Results">
         {result ? (
-          <ResultCard result={result} />
+          <>
+            <ResultCard result={result} />
+            <ExplainResult kind={slug} result={result} />
+          </>
         ) : (
           <div role="alert" className="note error">
             {error} {state && <a href={state.source}>State source ↗</a>}

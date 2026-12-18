@@ -2,7 +2,7 @@ import { pages } from "./seo/paths";
 import { isIndexable } from "./seo/indexing";
 import { tools, type Slug } from "./tools";
 import { guides } from "./guides";
-import { tools as india, type Tool } from "./india";
+import { tools as india, type IndiaTool } from "./india";
 const summaries: Record<string, string> = {
   "/": "Explore US pay, housing, savings and career tools.",
   "/in": "Explore salary, tax, GST and savings tools in rupees.",
@@ -17,6 +17,8 @@ const summaries: Record<string, string> = {
   "/salary-needed-to-rent":
     "Check required income for four home sizes in 50 markets.",
   "/cost-of-living": "Compare pay, rents and prices before a move.",
+  "/in/guides/how-to-choose-tax-regime":
+    "Find the switching point using confirmed claims and realistic costs.",
   "/in/guides/old-vs-new-regime":
     "Compare exemptions, deductions and final liability.",
   "/in/guides/in-hand-salary":
@@ -40,7 +42,7 @@ export function directoryItem(url: string) {
     description = summaries[url];
   if (url.includes("/calculators/")) {
     type = "Calculator";
-    description = isIndia ? india[id as Tool][1] : tools[id as Slug][1];
+    description = isIndia ? india[id as IndiaTool][1] : tools[id as Slug][1];
   } else if (url.includes("/guides/")) {
     type = "Guide";
     description = description ?? guides.find(([slug]) => slug === id)![2];

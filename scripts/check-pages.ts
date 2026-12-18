@@ -152,9 +152,9 @@ const indiaGroups: Record<string, Record<string, string>> = {
   emi: {},
 };
 for (const [folder, count] of Object.entries({
-  calculators: 9,
+  calculators: 10,
   "in-hand-salary": 25,
-  guides: 8,
+  guides: 9,
   emi: 6,
 })) {
   const directory = output(join("in", folder), true);

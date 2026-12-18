@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { directoryItem } from "@/lib/directory";
 const icons: Record<string, string> = {
+  "tax-saving-optimizer":
+    "M3 6h7m4 0h7M3 12h2m4 0h12M3 18h12m4 0h2M10 4h4v4h-4zM5 10h4v4H5zM15 16h4v4h-4z",
   paycheck: "M3 5h18v14H3z M6 9h12M6 13h4m4 2h4",
   "salary-hourly": "M12 8v5l3 2M12 3a9 9 0 1 0 .01 0",
   mortgage: "M2 11 12 3l10 8M5 10v11h5v-7h4v7h5V10",

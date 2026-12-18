@@ -1,14 +1,13 @@
+import { TaxOptimizer } from "./TaxOptimizer";
 import { USCalculator } from "./USCalculator";
 import { IndiaCalculator } from "./IndiaCalculator";
-import type { Tool } from "@/lib/india";
+import type { IndiaTool } from "@/lib/india";
 export function CalculatorShell(
   props:
     | React.ComponentProps<typeof USCalculator>
-    | { india: Tool; values?: Record<string, string> },
+    | { india: IndiaTool; values?: Record<string, string> },
 ) {
-  return "india" in props ? (
-    <IndiaCalculator {...props} />
-  ) : (
-    <USCalculator {...props} />
-  );
+  if (!("india" in props)) return <USCalculator {...props} />;
+  if (props.india === "tax-saving-optimizer") return <TaxOptimizer />;
+  return <IndiaCalculator india={props.india} values={props.values} />;
 }

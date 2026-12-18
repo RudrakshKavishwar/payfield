@@ -17,20 +17,21 @@ import { states } from "../data/states";
 import {
   estimate,
   guideKeys,
-  toolKeys,
+  allToolKeys,
   levels,
   payPath,
   loans,
   loanPath,
-  type Tool,
+  type IndiaTool,
 } from "../india";
 import { slugs, type Slug } from "../tools";
 import { guides as usGuides } from "../guides";
 
 type FileRecord = { readonly verified: boolean };
 type Inputs = readonly FileRecord[];
-const india: Record<Tool, Inputs> = {
+const india: Record<IndiaTool, Inputs> = {
   "income-tax": [tax, hra],
+  "tax-saving-optimizer": [tax, hra],
   "in-hand-salary": [tax, hra, employment, professional],
   "lumpsum-fd-rd": [tax],
   "hra-exemption": [hra, tax],
@@ -73,7 +74,7 @@ const informational = new Set([
 const dependencies = new Map<string, Inputs>([
   ["/in", india["in-hand-salary"]],
 ]);
-for (const slug of toolKeys)
+for (const slug of allToolKeys)
   dependencies.set("/in/calculators/" + slug, india[slug]);
 for (const n of levels) dependencies.set(payPath(n), india["in-hand-salary"]);
 for (const loan of loans) dependencies.set(loanPath(loan), india.emi);

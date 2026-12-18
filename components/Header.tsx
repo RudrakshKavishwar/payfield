@@ -2,7 +2,7 @@ import Ask from "./Ask";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site-config";
 import { slugs, tools } from "@/lib/tools";
-import { toolKeys, tools as indian } from "@/lib/india";
+import { allToolKeys, tools as indian } from "@/lib/india";
 import { Drawer, Search } from "./Navigation";
 function Country({ india }: { india: boolean }) {
   return (
@@ -35,7 +35,7 @@ export function Header({ india }: { india: boolean }) {
             </details>
             <details open={india}>
               <summary>India</summary>
-              {toolKeys.map((k) => (
+              {allToolKeys.map((k) => (
                 <Link prefetch={false} key={k} href={"/in/calculators/" + k}>
                   {indian[k][0]}
                 </Link>

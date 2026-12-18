@@ -38,10 +38,20 @@ export const tools = {
     "PPF balance calculator",
     "Explore the effect of the April deposit date on yearly interest and the projected Public Provident Fund balance.",
   ],
+  "tax-saving-optimizer": [
+    "India tax-saving optimizer",
+    "Compare regimes, see which eligible deductions reduce tax and find the point where the old regime costs less.",
+  ],
 } as const;
-export type Tool = keyof typeof tools;
-export const toolKeys = Object.keys(tools) as Tool[];
+export type IndiaTool = keyof typeof tools;
+export type Tool = Exclude<IndiaTool, "tax-saving-optimizer">;
+export const allToolKeys = Object.keys(tools) as IndiaTool[];
+export const toolKeys = allToolKeys.filter((k) => k !== "tax-saving-optimizer");
 export const guides = {
+  "how-to-choose-tax-regime": [
+    "How to choose between old and new tax regime",
+    "tax-saving-optimizer",
+  ],
   "old-vs-new-regime": [
     "Old or new tax regime for a salaried resident?",
     "income-tax",
@@ -85,7 +95,8 @@ export const titleAmount = (n: number) =>
 export const indiaPages: Record<string, string> = {
   "/in": "India tax, salary and savings calculators",
 };
-for (const id of toolKeys) indiaPages["/in/calculators/" + id] = tools[id][0];
+for (const id of allToolKeys)
+  indiaPages["/in/calculators/" + id] = tools[id][0];
 for (const id of guideKeys) indiaPages["/in/guides/" + id] = guides[id][0];
 for (const n of levels)
   indiaPages[payPath(n)] = titleAmount(n) + " CTC to monthly in-hand salary";

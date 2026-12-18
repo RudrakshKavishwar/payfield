@@ -1,4 +1,5 @@
 "use client";
+import { ExplainResult } from "./ExplainResult";
 import { EstimateLabel } from "./EstimateLabel";
 import Link from "next/link";
 import { useState, useContext } from "react";
@@ -134,6 +135,7 @@ export function QuickSalary() {
           Full breakdown <span aria-hidden="true">→</span>
         </Link>
       </div>
+      {result && <ExplainResult kind={tool} result={result} />}
     </section>
   );
 }

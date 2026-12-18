@@ -1,0 +1,60 @@
+.explain-result {
+  margin: 1.15rem 0;
+  padding: 1.15rem 1.25rem;
+  border-radius: 16px;
+  background: #eef6ef;
+  color: #103f36;
+  overflow-wrap: anywhere;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  text-align: left;
+}
+.explain-result h3 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 1.13rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+.explain-result h3 span {
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  color: #48645c;
+  font-weight: 500;
+}
+.explain-result p {
+  font-size: inherit;
+  color: inherit;
+  margin: 0.5rem 0;
+}
+.explain-result h4 {
+  font-weight: 700;
+  margin-top: 0.85rem;
+}
+.explain-result ul {
+  list-style: disc;
+  padding-left: 1.1rem;
+  margin: 0.25rem 0 0;
+}
+.explain-result li::marker {
+  color: #08765b;
+}
+.quick > .explain-result {
+  grid-column: 1/-1;
+  margin: 0;
+}
+.explain-option {
+  border-top: 1px solid #bed5cc;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+}
+.explain-option button {
+  cursor: pointer;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.explain-option small {
+  display: block;
+}

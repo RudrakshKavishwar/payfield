@@ -26,8 +26,8 @@ test("India pages have the right language, warnings, sitemap policy and layouts"
   await page.goto("/");
   await page.getByRole("link", { name: "India", exact: true }).click();
   await expect(page).toHaveURL(/\/in$/);
-  expect(paths).toHaveLength(49);
-  expect(toolKeys).toHaveLength(9);
+  expect(paths).toHaveLength(51);
+  expect(toolKeys).toHaveLength(10);
   for (const path of paths) {
     const res = await page.goto(path, { waitUntil: "domcontentloaded" });
     expect(res?.status(), path).toBe(200);

@@ -1,3 +1,4 @@
+import { ExplainEnabled } from "./ExplainResult";
 import { Header } from "./Header";
 import { WebAnalytics } from "./WebAnalytics";
 import { SITE_NAME } from "@/lib/site-config";
@@ -24,7 +25,9 @@ export default function Layout({
         </a>
         <Header india={india} />
         <main className="wrap" id="content">
-          {children}
+          <ExplainEnabled value={process.env.AI_EXPLAIN_ENABLED === "true"}>
+            {children}
+          </ExplainEnabled>
         </main>
         <ConsentBanner scriptId={process.env.PLAUSIBLE_SCRIPT_ID?.trim()} />
         {process.env.NODE_ENV === "production" &&

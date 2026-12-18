@@ -14,7 +14,7 @@ import {
   estimate,
   indiaPages,
   tools,
-  toolKeys,
+  allToolKeys,
   levels,
   payPath,
   loans,
@@ -22,7 +22,7 @@ import {
   titleAmount,
   guideKeys,
   guides,
-  type Tool,
+  type IndiaTool,
   type Guide,
 } from "@/lib/india";
 import { payExample, loanExample, type Example } from "@/lib/calc/in/examples";
@@ -35,8 +35,30 @@ import professional from "@/data/in/professional-tax.json";
 import employment from "@/data/in/employment.json";
 import gst from "@/data/in/gst.json";
 import ppf from "@/data/in/ppf.json";
-const date = "2026-12-17";
-const sources: Record<Tool, string[]> = {
+const faq = [
+  [
+    "Why does extra room start at zero?",
+    "A legal ceiling cannot tell you what you can document. Enter the additional amount you can support after accounting for existing claims.",
+  ],
+  [
+    "What does the break-even point measure?",
+    "It is the smallest additional claim within your available room that makes the old regime cheaper. Equal tax does not count as a win.",
+  ],
+  [
+    "Why can different categories show the same percentage?",
+    "Each eligible rupee can reduce the same taxable income. The tie is broken by the average saving across the category’s available room.",
+  ],
+  [
+    "Why might a large old-regime saving leave my best tax unchanged?",
+    "Your existing new-regime estimate may already be lower than the reduced old-regime amount. Compare the final liabilities as well as the change.",
+  ],
+  [
+    "How do I enter deposit interest?",
+    "Report the full interest earned separately from other income, then enter the eligible portion claimed or available. The age band determines which interest the calculator can count.",
+  ],
+];
+const sources: Record<IndiaTool, string[]> = {
+  "tax-saving-optimizer": [tax.source, ...tax.data.references, hra.source],
   "income-tax": [tax.source, ...tax.data.references, hra.source],
   "in-hand-salary": [
     tax.source,
@@ -79,7 +101,9 @@ const sourceLabels: Record<string, string> = {
   [sources.emi[0]]: "RBI housing loan questions and answers",
   [sources["lumpsum-fd-rd"][1]]: "RBI savings and banking handbook",
 };
-const instructions: Record<Tool, string> = {
+const instructions: Record<IndiaTool, string> = {
+  "tax-saving-optimizer":
+    "Use annual rupee figures. Start with confirmed deductions, then enter optional amounts to see whether the cheaper regime changes.",
   "income-tax":
     "Enter annual income for an Indian resident. Use ordinary income only and exclude special-rate gains. Include HRA in gross salary. Enter qualifying basic pay and rent separately for the HRA test. The old regime uses eligible deductions. The new regime excludes those claims. Rates are applied progressively before rebate, surcharge relief and cess. Effective rate divides tax by gross income.",
   "in-hand-salary":
@@ -113,7 +137,7 @@ function detail(path: string) {
   const guide = path.includes("/guides/") ? (last as Guide) : undefined;
   const loan = loans.find((l) => loanPath(l) === path),
     salary = levels.find((n) => payPath(n) === path);
-  const tool: Tool | undefined = guide
+  const tool: IndiaTool | undefined = guide
     ? guides[guide][1]
     : loan
       ? "emi"
@@ -121,7 +145,7 @@ function detail(path: string) {
         ? "in-hand-salary"
         : path === "/in"
           ? undefined
-          : (last as Tool);
+          : (last as IndiaTool);
   const description = guide
     ? title +
       " A practical guide for residents with worked examples and official references."
@@ -163,7 +187,8 @@ function Examples() {
     </section>
   );
 }
-const captions: Record<Tool, string> = {
+const captions: Record<IndiaTool, string> = {
+  "tax-saving-optimizer": "Find your deduction break-even point.",
   "income-tax": "Compare old and new regime tax.",
   "in-hand-salary": "See what lands in your bank.",
   emi: "Plan instalments and prepayments.",
@@ -180,7 +205,7 @@ function Hub() {
       <section id="calculators">
         <h2>Calculators</h2>
         <div className="card-grid">
-          {toolKeys.map((k) => (
+          {allToolKeys.map((k) => (
             <Card caption={captions[k]} key={k} href={"/in/calculators/" + k} />
           ))}
         </div>
@@ -262,6 +287,8 @@ async function Article({ guide }: { guide: Guide }) {
 }
 export function IndiaPage({ path }: { path: string }) {
   const { title, description, tool, guide, salary, loan } = detail(path);
+  const optimizer = tool === "tax-saving-optimizer";
+  const date = optimizer ? "2026-12-18" : "2026-12-17";
   const example = loan
     ? loanExample(loan)
     : salary
@@ -346,7 +373,45 @@ export function IndiaPage({ path }: { path: string }) {
               />
             </>
           )}
+          {optimizer && !guide && (
+            <section>
+              <h2>Frequently asked questions</h2>
+              {faq.map(([q, a]) => (
+                <details key={q}>
+                  <summary>{q}</summary>
+                  <p>{a}</p>
+                </details>
+              ))}
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "FAQPage",
+                    mainEntity: faq.map(([name, text]) => ({
+                      "@type": "Question",
+                      name,
+                      acceptedAnswer: { "@type": "Answer", text },
+                    })),
+                  }),
+                }}
+              />
+            </section>
+          )}
           <div className="inlinks">
+            {optimizer && (
+              <>
+                <Link href="/in/calculators/income-tax">
+                  Income tax calculator
+                </Link>
+                <Link href="/in/calculators/hra-exemption">HRA exemption</Link>
+              </>
+            )}
+            {tool === "income-tax" && (
+              <Link href="/in/calculators/tax-saving-optimizer">
+                Tax-saving optimizer
+              </Link>
+            )}
             {(guide || example) && (
               <Link href={"/in/calculators/" + tool}>{tools[tool][0]}</Link>
             )}
@@ -376,8 +441,11 @@ export function IndiaPage({ path }: { path: string }) {
         ))}
       </section>
       <p className="stamp">
-        Last updated <time dateTime={date}>17 December 2026</time> ·{" "}
-        <Link href="/data-status">Data review status</Link>
+        Last updated{" "}
+        <time dateTime={date}>
+          {optimizer ? "18 December 2026" : "17 December 2026"}
+        </time>{" "}
+        · <Link href="/data-status">Data review status</Link>
       </p>
     </article>
   );

@@ -1,4 +1,5 @@
 "use client";
+import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { indiaOffer } from "@/lib/calc/in/offer";
 import { EstimateLabel } from "./EstimateLabel";
@@ -130,6 +131,7 @@ export function IndiaCalculator({
             ))
           )}
         </div>
+        {result && <ExplainResult kind={india} result={result} />}
         {india === "in-hand-salary" && (
           <PayInsights
             offer={result ? indiaOffer(v) : undefined}
