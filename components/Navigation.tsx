@@ -112,6 +112,9 @@ export function Drawer({ children }: { children: React.ReactNode }) {
 const popular = [
   ["Paycheck calculator", "/calculators/paycheck"],
   ["Mortgage calculator", "/calculators/mortgage"],
+  ["Pay by state", "/take-home-pay"],
+  ["Money and career guides", "/guides"],
+  ["Indian tax regimes", "/in/guides/old-vs-new-regime"],
   ["Income tax calculator for India", "/in/calculators/income-tax"],
 ];
 export function Search() {
@@ -171,7 +174,7 @@ export function Search() {
         .map(([title, url]) => ({
           title,
           url,
-          type: "Popular calculators",
+          type: "Popular pages",
           description: "",
         }));
   function keys(e: React.KeyboardEvent<HTMLInputElement>) {

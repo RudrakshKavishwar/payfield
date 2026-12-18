@@ -44,7 +44,7 @@ test("search loads once and supports shortcuts, fallback and keyboard selection"
   await field.fill("qwertyuiopxxx");
   await expect(page.getByText("No results.", { exact: false })).toBeVisible();
   await expect(
-    page.getByRole("option", { name: "Mortgage calculator" }),
+    page.getByRole("option", { name: "Pay by state" }),
   ).toBeVisible();
   for (const href of ["/calculators/paycheck", "/in/calculators/income-tax"])
     await expect(page.locator('#results a[href="' + href + '"]')).toHaveCount(
@@ -53,13 +53,13 @@ test("search loads once and supports shortcuts, fallback and keyboard selection"
   await page.keyboard.press("Escape");
   await expect(field).not.toBeVisible();
   await page.keyboard.press("Control+k");
-  await field.fill("mortagge");
+  await field.fill("brakets");
   await expect(
-    page.getByRole("option", { name: /Mortgage calculator/ }).first(),
+    page.getByRole("option", { name: /Federal Income Tax Brackets/ }).first(),
   ).toBeVisible();
   await page.keyboard.press("ArrowDown");
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/calculators\/mortgage$/);
+  await expect(page).toHaveURL(/\/guides\/federal-income-tax-brackets$/);
   expect(queries).toBe(1);
   await expect(field).not.toBeVisible();
 });

@@ -26,7 +26,7 @@ it("checks salary comparisons", () =>
   expect(compare(levels.map(payExample)).max).toBeLessThan(0.8));
 it("checks loan comparisons", () =>
   expect(compare(loans.map(loanExample)).max).toBeLessThan(0.8));
-it("excludes all manually dependent India pages", () => {
+it("keeps India guides eligible and checks computed pages separately", () => {
   const urls = sitemap().map((x) => new URL(x.url).pathname);
   for (const path of Object.keys(indiaPages)) {
     const manual =
@@ -35,7 +35,10 @@ it("excludes all manually dependent India pages", () => {
       );
     expect(!!estimate(path)).toBe(manual);
     expect(urls.includes(path)).toBe(
-      !manual && inputsFor(path).every((file) => file.verified),
+      path.startsWith("/in/guides/") ||
+        (!manual &&
+          inputsFor(path).length > 0 &&
+          inputsFor(path).every((file) => file.verified)),
     );
   }
 });

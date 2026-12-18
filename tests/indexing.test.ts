@@ -5,6 +5,8 @@ import { meta } from "../lib/seo/site";
 import { pages } from "../lib/seo/paths";
 import { searchIndex } from "../lib/directory";
 import sitemap from "../app/sitemap";
+import professional from "../data/in/professional-tax.json";
+import employment from "../data/in/employment.json";
 import tax from "../data/in/income-tax.json";
 import hra from "../data/in/hra.json";
 import retirement from "../data/retirement.json";
@@ -25,7 +27,7 @@ it("covers every static route and all data records", () => {
     recursive: true,
     encoding: "utf8",
   }).filter((x) => x.endsWith(".json"));
-  const records = new Set(inputsFor("/data-status"));
+  const records = new Set(Object.keys(pages).flatMap(inputsFor));
   expect(records.size).toBe(files.length);
   for (const path of Object.keys(pages)) {
     const inputs = inputsFor(path);
@@ -42,9 +44,6 @@ it("requires Indian income tax approval for every tax-backed page", () => {
     "/in/calculators/lumpsum-fd-rd",
     "/in/calculators/in-hand-salary",
     "/in/calculators/hra-exemption",
-    "/in/guides/old-vs-new-regime",
-    "/in/guides/in-hand-salary",
-    "/in/guides/hra-exemption",
     ...Object.keys(pages).filter((x) => x.startsWith("/in/in-hand-salary/")),
   ])
     expect(inputsFor(path), path).toContain(tax);
@@ -65,10 +64,10 @@ it("responds in both directions to isolated in-memory flag changes", () => {
       check(fd, reviewed);
       check(income, false);
       check("/in/calculators/gst", reviewed);
-      check("/in/guides/gst-basics", reviewed);
+      check("/in/guides/gst-basics", true);
       check("/calculators/retirement-401k", reviewed);
-      check("/guides/401k-match", reviewed);
-      check("/calculators/mortgage", true);
+      check("/guides/401k-match", true);
+      check("/calculators/mortgage", false);
     }
     tax.verified = true;
     hra.verified = true;
@@ -76,8 +75,71 @@ it("responds in both directions to isolated in-memory flag changes", () => {
     check("/in/guides/old-vs-new-regime", true);
     tax.verified = false;
     check(income, false);
-    check("/in/guides/old-vs-new-regime", false);
+    check("/in/guides/old-vs-new-regime", true);
   } finally {
     for (const { record, verified } of flags) record.verified = verified;
+  }
+});
+
+it("indexes only informational pages when every file is pending", () => {
+  const records = new Set(Object.keys(pages).flatMap(inputsFor));
+  const flags = Array.from(records, (record) => ({
+    record,
+    verified: record.verified,
+  }));
+  try {
+    for (const { record } of flags) Object.assign(record, { verified: false });
+    const allowed = [
+      "/",
+      "/about",
+      "/contact",
+      "/terms",
+      "/privacy",
+      "/disclaimer",
+      "/guides",
+      "/data-status",
+      "/take-home-pay",
+      "/salary-needed-to-rent",
+      "/cost-of-living",
+      ...Object.keys(pages).filter((path) => path.includes("/guides/")),
+    ].sort();
+    for (const path of Object.keys(pages)) {
+      expect(isIndexable(path), path).toBe(allowed.includes(path));
+      expect(meta(path, "title", "description").robots).toEqual({
+        index: allowed.includes(path),
+        follow: true,
+      });
+    }
+    expect(
+      sitemap()
+        .map((x) => new URL(x.url).pathname)
+        .sort(),
+    ).toEqual(allowed);
+    expect(
+      searchIndex()
+        .map((x) => x.url)
+        .sort(),
+    ).toEqual(allowed);
+  } finally {
+    for (const { record, verified } of flags)
+      Object.assign(record, { verified });
+  }
+});
+it("requires each quick salary input file independently on the India hub", () => {
+  const files = [tax, hra, employment, professional];
+  const flags = files.map((file) => file.verified);
+  try {
+    for (const file of files) file.verified = true;
+    check("/in", true);
+    for (const file of files) {
+      file.verified = false;
+      check("/in", false);
+      check("/in/guides/in-hand-salary", true);
+      file.verified = true;
+    }
+  } finally {
+    files.forEach((file, i) => {
+      file.verified = flags[i];
+    });
   }
 });

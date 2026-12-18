@@ -16,7 +16,6 @@ import { states } from "../data/states";
 
 import {
   estimate,
-  guides,
   guideKeys,
   toolKeys,
   levels,
@@ -30,8 +29,6 @@ import { guides as usGuides } from "../guides";
 
 type FileRecord = { readonly verified: boolean };
 type Inputs = readonly FileRecord[];
-// Include data driving displayed figures and interactive results. Shared links
-// and bibliographic references alone do not consume financial figures.
 const india: Record<Tool, Inputs> = {
   "income-tax": [tax, hra],
   "in-hand-salary": [tax, hra, employment, professional],
@@ -57,59 +54,30 @@ const us: Record<Slug, Inputs> = {
   "debt-payoff": [],
 };
 const housing = [cities, rent, col];
-const articles: Record<(typeof usGuides)[number][0], Inputs> = {
-  "federal-income-tax-brackets": [federal],
-  "gross-vs-net-pay": [federal, fica],
-  "take-home-pay-job-offer": us.paycheck,
-  "401k-match": [retirement],
-  "relocation-salary": housing,
-  "rent-budget": [rent],
-  "how-much-house-can-i-afford": [],
-  "snowball-vs-avalanche": [],
-  "inflation-and-raises": [],
-  "salary-to-hourly": [],
-};
+// Editorial pages and directories never inherit verification gates from links.
+const informational = new Set([
+  "/",
+  "/about",
+  "/privacy",
+  "/terms",
+  "/contact",
+  "/disclaimer",
+  "/guides",
+  "/data-status",
+  "/take-home-pay",
+  "/salary-needed-to-rent",
+  "/cost-of-living",
+  ...guideKeys.map((slug) => "/in/guides/" + slug),
+  ...usGuides.map(([slug]) => "/guides/" + slug),
+]);
 const dependencies = new Map<string, Inputs>([
-  ["/", [federal, fica]],
   ["/in", india["in-hand-salary"]],
-  [
-    "/data-status",
-    [
-      ...payroll,
-      retirement,
-      ...housing,
-      pairs,
-      labor,
-      tax,
-      hra,
-      employment,
-      professional,
-      gst,
-      ppf,
-    ],
-  ],
-  ["/take-home-pay", states],
-  ["/salary-needed-to-rent", [cities]],
-  ["/cost-of-living", [pairs, cities]],
-  ...[
-    "/404",
-    "/about",
-    "/privacy",
-    "/terms",
-    "/contact",
-    "/disclaimer",
-    "/guides",
-  ].map((path) => [path, []] as const),
 ]);
 for (const slug of toolKeys)
   dependencies.set("/in/calculators/" + slug, india[slug]);
-for (const slug of guideKeys)
-  dependencies.set("/in/guides/" + slug, india[guides[slug][1]]);
 for (const n of levels) dependencies.set(payPath(n), india["in-hand-salary"]);
 for (const loan of loans) dependencies.set(loanPath(loan), india.emi);
 for (const slug of slugs) dependencies.set("/calculators/" + slug, us[slug]);
-for (const [slug] of usGuides)
-  dependencies.set("/guides/" + slug, articles[slug]);
 for (const state of states) {
   // Each report compares neighbouring pay and embeds a paycheck calculator.
   dependencies.set("/take-home-pay/" + state.data.slug, [
@@ -122,12 +90,17 @@ for (const city of cities.data.cities)
 for (const pair of pairs.data.pairs)
   dependencies.set("/cost-of-living/" + pair, [...housing, pairs]);
 export function inputsFor(path: string): Inputs {
+  if (informational.has(path) || path === "/404") return [];
   const inputs = dependencies.get(path);
   if (!inputs) throw Error("Missing indexing policy for " + path);
   return inputs;
 }
 export function indexingWarning(path: string) {
-  const pending = inputsFor(path).some((file) => file.verified !== true);
+  if (informational.has(path) || path === "/404") return "";
+  const files = inputsFor(path);
+  // An empty dependency list cannot confer approval on a computed result.
+  if (!files.length) return "This result uses the assumptions you enter.";
+  const pending = files.some((file) => file.verified !== true);
   const manual = path.startsWith("/in/") ? estimate(path) : "";
   const provisional = path.startsWith("/take-home-pay/")
     ? states.find(
