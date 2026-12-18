@@ -118,7 +118,27 @@ const popular = [
   ["Income tax calculator for India", "/in/calculators/income-tax"],
 ];
 export function Search() {
-  const { trigger, dialog, show, open, close, closed } = usePopup();
+  const path = usePathname();
+  return <HeaderSearch key={path} />;
+}
+function HeaderSearch() {
+  const root = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const [open, setOpen] = useState(false);
+  function close() {
+    setOpen(false);
+    requestAnimationFrame(() =>
+      trigger.current?.focus({ preventScroll: true }),
+    );
+  }
+  useEffect(() => {
+    if (!open) return;
+    function outside(e: PointerEvent) {
+      if (!root.current?.contains(e.target as Node)) setOpen(false);
+    }
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open]);
   const field = useRef<HTMLInputElement>(null);
   const [entries, setEntries] = useState<Entry[]>(),
     [failed, setFailed] = useState(false),
@@ -126,16 +146,10 @@ export function Search() {
     [active, setActive] = useState(-1);
   function begin() {
     if (document.querySelector("dialog[open]")) return;
-    const rect = trigger.current!.getBoundingClientRect();
-    dialog.current!.style.setProperty(
-      "--right",
-      Math.max(16, innerWidth - rect.right) + "px",
-    );
     setQuery("");
     setActive(-1);
     setFailed(false);
-    show();
-    field.current?.focus();
+    setOpen(true);
     void index()
       .then(setEntries)
       .catch(() => setFailed(true));
@@ -159,7 +173,8 @@ export function Search() {
         );
       if (slash || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
         e.preventDefault();
-        button?.click();
+        if (field.current) field.current.focus();
+        else button?.click();
       }
     }
     window.addEventListener("keydown", shortcut);
@@ -198,14 +213,30 @@ export function Search() {
         ?.scrollIntoView({ block: "nearest" });
     }
   }
+
   return (
-    <>
+    <div
+      ref={root}
+      id="site-search"
+      data-open={open}
+      onBlur={(e) => {
+        if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))
+          setOpen(false);
+      }}
+      onKeyDown={(e) => {
+        if (open && e.key === "Escape") {
+          e.preventDefault();
+          close();
+        }
+      }}
+    >
       <button
+        type="button"
         ref={trigger}
+        className="search-launch"
         aria-label="Search site"
         aria-expanded={open}
-        aria-controls="site-search"
-        className="search-launch"
+        hidden={open}
         onClick={begin}
       >
         <svg
@@ -223,23 +254,23 @@ export function Search() {
         <span>Search calculators and guides</span>
         <kbd>/</kbd>
       </button>
-      <dialog
-        aria-label="Site search"
-        ref={dialog}
-        id="site-search"
-        onClose={closed}
-        onKeyDown={trap}
-        onClick={(e) => {
-          if (
-            e.target === e.currentTarget ||
-            (e.target as Element).closest("a")
-          )
-            close();
-        }}
-      >
-        <div className="search-box">
+      {open && (
+        <>
           <div className="search-line">
+            <svg
+              width="21"
+              height="21"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth="2"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle cx="10" cy="10" r="7" />
+              <path d="m15 15 6 6" />
+            </svg>
             <input
+              autoFocus
               ref={field}
               type="search"
               role="combobox"
@@ -248,7 +279,7 @@ export function Search() {
               aria-controls="results"
               aria-autocomplete="list"
               aria-activedescendant={active < 0 ? undefined : "hit-" + active}
-              placeholder="Search calculators, guides and places"
+              placeholder="Search calculators and guides"
               value={query}
               maxLength={80}
               onChange={(e) => {
@@ -265,36 +296,43 @@ export function Search() {
               ×
             </button>
           </div>
-          <div aria-live="polite" className="search-status">
-            {failed
-              ? "Search unavailable. Try reopening search."
-              : !entries
-                ? "Loading search…"
-                : hasQuery && !matches.length
-                  ? "No results. Try another term."
-                  : ""}
+          <div
+            className="search-box"
+            onClick={(e) => {
+              if ((e.target as Element).closest("a")) setOpen(false);
+            }}
+          >
+            <div aria-live="polite" className="search-status">
+              {failed
+                ? "Search unavailable. Try reopening search."
+                : !entries
+                  ? "Loading search…"
+                  : hasQuery && !matches.length
+                    ? "No results. Try another term."
+                    : ""}
+            </div>
+            <div id="results" role="listbox" aria-label="Search results">
+              {rows.map((r, i) => (
+                <div role="presentation" key={r.url}>
+                  {r.type !== rows[i - 1]?.type && (
+                    <p className="group-label">{r.type}</p>
+                  )}
+                  <a
+                    id={"hit-" + i}
+                    role="option"
+                    aria-selected={active === i}
+                    tabIndex={-1}
+                    href={r.url}
+                  >
+                    <strong>{r.title}</strong>
+                    {r.description && <span>{r.description}</span>}
+                  </a>
+                </div>
+              ))}
+            </div>
           </div>
-          <div id="results" role="listbox" aria-label="Search results">
-            {rows.map((r, i) => (
-              <div role="presentation" key={r.url}>
-                {r.type !== rows[i - 1]?.type && (
-                  <p className="group-label">{r.type}</p>
-                )}
-                <a
-                  id={"hit-" + i}
-                  role="option"
-                  aria-selected={active === i}
-                  tabIndex={-1}
-                  href={r.url}
-                >
-                  <strong>{r.title}</strong>
-                  {r.description && <span>{r.description}</span>}
-                </a>
-              </div>
-            ))}
-          </div>
-        </div>
-      </dialog>
-    </>
+        </>
+      )}
+    </div>
   );
 }

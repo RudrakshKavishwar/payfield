@@ -658,8 +658,25 @@ main a.site-card:focus-visible {
   text-decoration: underline;
   text-underline-offset: 5px;
 }
-.search-launch {
+#site-search {
+  position: relative;
   margin-left: auto;
+  width: min(40vw, 400px);
+  min-width: 0;
+}
+#site-search[data-open="true"] {
+  width: min(44vw, 448px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #site-search {
+    transition: width 0.18s ease-out;
+  }
+}
+.search-launch[hidden] {
+  display: none;
+}
+.search-launch,
+.search-line {
   gap: 12px;
   border: 1px solid #bdd0c7;
   background: white;
@@ -668,7 +685,7 @@ main a.site-card:focus-visible {
   min-height: 44px;
   font-size: 0.92rem;
   padding: 0 14px;
-  width: min(40vw, 400px);
+  width: 100%;
 }
 .search-launch:hover {
   border-color: #08765b;
@@ -754,26 +771,46 @@ main a.site-card:focus-visible {
     }
   }
 }
-#site-search {
-  inset: 10px var(--right, 5vw) auto auto;
-  width: min(560px, 75vw);
-  border-radius: 18px;
-}
 .search-box {
+  position: absolute;
+  inset: calc(100% + 8px) 0 auto;
   background: white;
-  max-height: calc(100dvh - 24px);
+  border: 1px solid #c6d9ce;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px #103f371a;
+  overflow: hidden;
+  max-height: min(65dvh, 460px);
   display: flex;
   flex-direction: column;
 }
 .search-line {
-  padding: 8px 10px;
-  gap: 6px;
+  height: 44px;
+  padding-right: 4px;
+  border-color: #08765b;
+  box-shadow: 0 0 0 3px #08765b14;
+  gap: 10px;
 }
-.search-line input {
-  background: #f6faf7;
-  border: 1px solid #b3ccbf;
-  border-radius: 12px;
-  padding: 12px;
+.search-line svg {
+  flex: none;
+}
+#site-search input {
+  flex: 1;
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  font-size: inherit;
+  color: #103f36;
+}
+.search-line input::-webkit-search-cancel-button {
+  display: none;
+}
+.search-line .mast-icon {
+  width: 34px;
+  height: 34px;
+  font-size: 1.28rem;
 }
 .search-status:not(:empty),
 .group-label {
@@ -875,8 +912,10 @@ main a.site-card:is(:hover, :focus-visible) {
     gap: 9px;
     height: 66px;
   }
-  .search-launch {
+  #site-search {
     width: 44px;
+  }
+  .search-launch {
     padding: 0;
     justify-content: center;
   }
@@ -884,15 +923,13 @@ main a.site-card:is(:hover, :focus-visible) {
   .search-launch kbd {
     display: none;
   }
-  #site-search {
-    inset: 0;
-    width: 100vw;
-    border-radius: 0;
-    height: 100dvh;
+  .mast-row:has(#site-search[data-open="true"])
+    > :is(.brand, .ask-launch, .country) {
+    display: none;
   }
-  .search-box {
-    height: 100%;
-    max-height: none;
+  #site-search[data-open="true"] {
+    width: calc(100% - 44px);
+    font-size: 1rem;
   }
 }
 @media (max-width: 640px) {
@@ -922,20 +959,6 @@ main a.site-card:is(:hover, :focus-visible) {
   }
 }
 
-@media (min-width: 851px) {
-  #site-search::backdrop {
-    background: transparent;
-  }
-  #site-search {
-    top: 8px;
-    width: min(40vw, 400px);
-    box-shadow: 0 14px 40px #103f3726;
-    border: 1px solid #a4c2b6;
-  }
-  .search-line input {
-    font-size: 0.93rem;
-  }
-}
 .hero + p + #calculators .card-grid,
 #locations + section .card-grid {
   margin-bottom: clamp(2rem, 4vw, 3rem);

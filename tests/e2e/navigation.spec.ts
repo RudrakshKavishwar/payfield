@@ -100,3 +100,25 @@ test("editorial notes have organization attribution and no personal byline", asy
     }
   }
 });
+
+test("header search expands in place without an overlay", async ({ page }) => {
+  await page.goto("/in", { waitUntil: "networkidle" });
+  const trigger = page.getByRole("button", { name: "Search site" });
+  const width = await trigger.evaluate((e) => e.getBoundingClientRect().width);
+  await trigger.click();
+  const search = page.locator("#site-search");
+  await expect(search.getByRole("combobox")).toBeFocused();
+  await expect(trigger).toBeHidden();
+  await expect(page.locator("dialog[open]")).toHaveCount(0);
+  await expect
+    .poll(() => search.evaluate((e) => e.getBoundingClientRect().width))
+    .toBeGreaterThan(width);
+  await expect(search.getByRole("listbox")).toBeVisible();
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page.mouse.click(5, 300);
+  await expect(trigger).toBeVisible();
+});
