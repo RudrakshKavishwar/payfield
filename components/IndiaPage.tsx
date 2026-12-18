@@ -210,6 +210,16 @@ function Hub() {
           ))}
         </div>
       </section>
+      <section>
+        <h2>Career tools</h2>
+        <nav className="places" aria-label="Career tools">
+          <a href="/salary-negotiation?market=in">
+            <strong>Salary negotiation assistant</strong>
+            <span>Draft a reply</span>
+            <b aria-hidden="true">→</b>
+          </a>
+        </nav>
+      </section>
       <Examples />
       <section id="guides">
         <h2>India guides</h2>

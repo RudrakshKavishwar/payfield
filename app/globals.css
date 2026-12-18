@@ -947,6 +947,13 @@ main a.site-card:is(:hover, :focus-visible) {
 #topics h2 {
   margin-bottom: 10px;
 }
+.india #examples + #guides {
+  margin-top: 1.5rem;
+  border-top: 1px solid #cadad0;
+}
+.india #examples + #guides,
+.india #examples,
+#locations,
 #locations + section {
   padding-top: clamp(2rem, 4vw, 3rem);
 }

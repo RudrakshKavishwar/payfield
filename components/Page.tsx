@@ -1,7 +1,7 @@
 import { EstimateBanner } from "./EstimateBanner";
 import { SITE_NAME } from "@/lib/site-config";
 import Link from "next/link";
-import { origin, updated } from "@/lib/seo/site";
+import { origin, updated as siteUpdated } from "@/lib/seo/site";
 import { SourceList } from "./SourceList";
 import { AdSlot } from "./AdSlot";
 export function Page({
@@ -13,6 +13,7 @@ export function Page({
   title: string;
   children: React.ReactNode;
 }) {
+  const updated = path === "/salary-negotiation" ? "2026-12-18" : siteUpdated;
   return (
     <>
       <script
@@ -45,6 +46,7 @@ export function Page({
           className={
             path.startsWith("/calculators/") ||
             path === "/data-status" ||
+            path === "/salary-negotiation" ||
             path === "/guides"
               ? "calculator"
               : /^\/(take-home-pay|salary-needed-to-rent|cost-of-living)/.test(
@@ -61,7 +63,21 @@ export function Page({
         </article>
       )}
       <AdSlot id="before-sources" />
-      <SourceList />
+      {path === "/salary-negotiation" ? (
+        <section id="sources" className="sources">
+          <h2>Reference materials</h2>
+          <p>
+            These templates use your offer letter and the information you enter.
+            They do not estimate market pay. For US wage comparisons, see the{" "}
+            <a href="https://www.bls.gov/oes/">
+              Bureau of Labor Statistics occupational wage tables
+            </a>
+            .
+          </p>
+        </section>
+      ) : (
+        <SourceList />
+      )}
       <p className="stamp">
         Last updated{" "}
         <time dateTime={updated}>

@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((path) => ({
       url: new URL(path, origin).href,
       lastModified:
+        path === "/salary-negotiation" ||
         path === "/in/calculators/tax-saving-optimizer" ||
         path === "/in/guides/how-to-choose-tax-regime"
           ? "2026-12-18"

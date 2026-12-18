@@ -96,6 +96,7 @@ it("indexes only informational pages when every file is pending", () => {
     for (const { record } of flags) Object.assign(record, { verified: false });
     const allowed = [
       "/",
+      "/salary-negotiation",
       "/about",
       "/contact",
       "/terms",

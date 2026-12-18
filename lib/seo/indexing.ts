@@ -58,6 +58,7 @@ const housing = [cities, rent, col];
 // Editorial pages and directories never inherit verification gates from links.
 const informational = new Set([
   "/",
+  "/salary-negotiation",
   "/about",
   "/privacy",
   "/terms",
