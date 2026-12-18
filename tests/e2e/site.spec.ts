@@ -6,6 +6,34 @@ const states = readdirSync("data/states")
 import { guides } from "../../lib/guides";
 import { slugs } from "../../lib/tools";
 import { test, expect } from "@playwright/test";
+test("homepage permits indexing for visitors and crawlers", async ({
+  request,
+}) => {
+  const robots = await request.get("/robots.txt");
+  expect(robots.status()).toBe(200);
+  const rules = await robots.text();
+  expect(rules).toMatch(/^Allow:\s*\/$/im);
+  expect(rules).not.toMatch(/^Disallow:\s*\/$/im);
+  for (const method of ["GET", "HEAD"]) {
+    for (const agent of ["", "Googlebot"]) {
+      const response = await request.fetch("/", {
+        method,
+        headers: agent ? { "User-Agent": agent } : undefined,
+        maxRedirects: 0,
+      });
+      expect(response.status()).toBe(200);
+      expect(response.headers()).not.toHaveProperty("x-robots-tag");
+      if (method === "GET") {
+        const html = await response.text();
+        expect(html).toContain('<meta name="robots" content="index, follow"');
+        for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
+          if (/name="(?:robots|googlebot)"/i.test(tag))
+            expect(tag).not.toMatch(/\b(?:noindex|none)\b/i);
+        }
+      }
+    }
+  }
+});
 test("all pages expose distinct metadata and usable layouts", async ({
   page,
 }) => {
@@ -47,9 +75,15 @@ test("all pages expose distinct metadata and usable layouts", async ({
     "/cost-of-living/austin-tx-vs-denver-co",
     ...slugs.map((slug) => "/calculators/" + slug),
   ]) {
-    expect(
-      (await page.goto(path, { waitUntil: "networkidle" }))?.ok(),
-    ).toBeTruthy();
+    const response = await page.goto(path, { waitUntil: "networkidle" });
+    expect(response?.ok()).toBeTruthy();
+    if (isIndexable(path)) {
+      expect(response?.headers(), path).not.toHaveProperty("x-robots-tag");
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+        "content",
+        "index, follow",
+      );
+    }
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(
       page.locator('meta[name="robots"][content*="noindex"]'),

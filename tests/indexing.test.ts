@@ -127,6 +127,7 @@ it("indexes only informational pages when every file is pending", () => {
 });
 it("requires each quick salary input file independently on the India hub", () => {
   const files = [tax, hra, employment, professional];
+  expect(new Set(inputsFor("/in"))).toEqual(new Set(files));
   const flags = files.map((file) => file.verified);
   try {
     for (const file of files) file.verified = true;

@@ -1,3 +1,4 @@
+import Ask from "./Ask";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site-config";
 import { slugs, tools } from "@/lib/tools";
@@ -62,6 +63,7 @@ export function Header({ india }: { india: boolean }) {
           {SITE_NAME}
         </Link>
         <Search />
+        <Ask india={india} />
         <Country india={india} />
       </div>
     </header>

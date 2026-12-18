@@ -68,7 +68,13 @@ function read(path: string) {
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)![1];
   const route = new URL(canonical).pathname;
   documents.set(route, html);
-  const noindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  const directives = [...html.matchAll(/<meta\b[^>]*>/gi)]
+    .map(([tag]) => tag)
+    .filter((tag) => /\bname="(?:robots|googlebot)"/i.test(tag));
+  const noindex = directives.some((tag) =>
+    /\bcontent="[^"]*\b(?:noindex|none)\b/i.test(tag),
+  );
+  if (route === "/" && noindex) throw Error("Homepage denies indexing");
   const usResult =
     /^\/(calculators|take-home-pay|salary-needed-to-rent|cost-of-living)\//.test(
       route,
@@ -249,7 +255,7 @@ for (const [route, html] of documents) {
 console.log(
   "Internal links",
   links,
-  "sitemap",
+  "indexable",
   urls.length,
   "noindex",
   excluded.size,

@@ -31,6 +31,14 @@ test("India pages have the right language, warnings, sitemap policy and layouts"
   for (const path of paths) {
     const res = await page.goto(path, { waitUntil: "domcontentloaded" });
     expect(res?.status(), path).toBe(200);
+    if (path.includes("/guides/")) {
+      expect(isIndexable(path), path).toBe(true);
+      expect(res?.headers(), path).not.toHaveProperty("x-robots-tag");
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+        "content",
+        "index, follow",
+      );
+    }
     await expect(page.locator("html")).toHaveAttribute("lang", "en-IN");
     await expect(
       page.getByText("For Indian taxpayers", { exact: true }),

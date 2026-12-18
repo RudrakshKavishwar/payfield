@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { index, search, type Entry } from "@/lib/search";
-function usePopup() {
+export function usePopup() {
   const trigger = useRef<HTMLButtonElement>(null),
     dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
@@ -26,7 +26,7 @@ function usePopup() {
   }
   return { trigger, dialog, open, show, close, closed };
 }
-function trap(e: React.KeyboardEvent<HTMLDialogElement>) {
+export function trap(e: React.KeyboardEvent<HTMLDialogElement>) {
   if (e.key === "Escape") {
     e.preventDefault();
     e.currentTarget.close();
@@ -35,7 +35,7 @@ function trap(e: React.KeyboardEvent<HTMLDialogElement>) {
   if (e.key !== "Tab") return;
   const nodes = Array.from(
     e.currentTarget.querySelectorAll<HTMLElement>(
-      "a[href],button,input,summary",
+      "a[href],button,input,select,summary",
     ),
   ).filter((x) => x.getClientRects().length && x.tabIndex !== -1);
   const first = nodes[0],
