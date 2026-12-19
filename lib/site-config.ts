@@ -19,4 +19,4 @@ export function validateSite(input: typeof values = values) {
 }
 export const SITE_NAME = values.SITE_NAME || "Payfield",
   SITE_URL = values.SITE_URL || "https://payfield.example",
-  CONTACT_EMAIL = values.CONTACT_EMAIL || "hello@payfield.example";
+  CONTACT_EMAIL = values.CONTACT_EMAIL || "payfield.in@gmail.com";
