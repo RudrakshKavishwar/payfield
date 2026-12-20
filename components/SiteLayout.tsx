@@ -7,9 +7,7 @@ import { ConsentBanner } from "@/components/ConsentBanner";
 import Link from "next/link";
 import "@/app/globals.css";
 export const metadata = {
-  manifest: "/manifest.webmanifest",
   icons: { icon: "/icon.svg", apple: "/payfield-180.png" },
-  appleWebApp: { capable: true, title: "Payfield" },
   other: {
     "google-adsense-account": "ca-pub-6114166891346064",
   },

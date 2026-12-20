@@ -1,17 +1,8 @@
 import { test, expect } from "@playwright/test";
-test("theme, installation metadata, methods and repayment chart", async ({
-  page,
-  request,
-}) => {
+test("theme, methods and repayment chart", async ({ page }) => {
   await page.goto("/calculators/mortgage", { waitUntil: "networkidle" });
-  const manifest = await (await request.get("/manifest.webmanifest")).json();
-  expect(manifest.display).toBe("standalone");
-  for (const icon of manifest.icons)
-    expect((await request.get(icon.src)).ok()).toBeTruthy();
   await page.getByRole("button", { name: "Open navigation" }).click();
-  await expect(
-    page.getByText("Install Payfield", { exact: true }),
-  ).toBeVisible();
+  await expect(page.getByText("Install Payfield", { exact: true })).toHaveCount(0);
   await page.getByLabel("Appearance").selectOption("dark");
   await page.keyboard.press("Escape");
   await page.reload({ waitUntil: "networkidle" });
