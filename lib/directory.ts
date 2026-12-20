@@ -13,6 +13,8 @@ const summaries: Record<string, string> = {
   "/terms": "Read terms for using these resources.",
   "/disclaimer": "Understand the limits of financial estimates.",
   "/data-status": "Check sources and verification dates.",
+  "/financial-calendar": "See selected tax and savings deadlines for India and the US.",
+  "/emergency-fund": "Plan your emergency savings goal and see how long it could take to reach it.",
   "/take-home-pay": "See what stays in your paycheck at ten salary levels.",
   "/salary-needed-to-rent":
     "Check required income for four home sizes in 50 markets.",
@@ -40,7 +42,9 @@ export function directoryItem(url: string) {
   const isIndia = url.startsWith("/in/");
   let type = "Page",
     description = summaries[url];
-  if (url.includes("/calculators/")) {
+  if (url === "/emergency-fund") {
+    type = "Calculator";
+  } else if (url.includes("/calculators/")) {
     type = "Calculator";
     description = isIndia ? india[id as IndiaTool][1] : tools[id as Slug][1];
   } else if (url.includes("/guides/")) {

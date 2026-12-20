@@ -103,6 +103,7 @@ it("indexes only informational pages when every file is pending", () => {
       "/disclaimer",
       "/guides",
       "/data-status",
+      "/financial-calendar",
       "/take-home-pay",
       "/salary-needed-to-rent",
       "/cost-of-living",

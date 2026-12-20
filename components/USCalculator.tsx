@@ -1,5 +1,6 @@
 "use client";
 import { ResultTools } from "./ResultTools";
+import { Assumptions } from "./Assumptions";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
@@ -364,6 +365,13 @@ function CalculatorForm({
         </a>
       </section>
       <section id="pay-results" tabIndex={-1} aria-label="Results">
+        <Assumptions
+          target="#pay-inputs"
+          items={visible(slug, v).map((field) => [
+            field.label,
+            field.options?.[v[field.id]] ?? v[field.id] ?? "",
+          ])}
+        />
         {result ? (
           <>
             <a

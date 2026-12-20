@@ -127,6 +127,7 @@ export default function Home() {
           {slugs.map((k) => (
             <Card key={k} href={"/calculators/" + k} />
           ))}
+          <Card href="/emergency-fund" />
         </div>
       </section>
       <section id="locations">

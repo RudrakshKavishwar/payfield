@@ -12,6 +12,8 @@ export const pages: Record<string, string> = {
   "/disclaimer": "Financial disclaimer",
   "/data-status": "Data sources and review status",
   "/guides": "Money and career guides",
+  "/financial-calendar": "Financial calendar",
+  "/emergency-fund": "Emergency fund calculator",
 };
 for (const slug of slugs) pages["/calculators/" + slug] = tools[slug][0];
 for (const [slug, title] of guides) pages["/guides/" + slug] = title;

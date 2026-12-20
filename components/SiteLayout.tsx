@@ -1,4 +1,5 @@
 import { OfflineNotice } from "./AppOptions";
+import { FinancialCalendar } from "./FinancialCalendar";
 import { ExplainEnabled } from "./ExplainResult";
 import { Header } from "./Header";
 import { WebAnalytics } from "./WebAnalytics";
@@ -41,6 +42,7 @@ export default function Layout({
             {children}
           </ExplainEnabled>
         </main>
+        <FinancialCalendar />
         <ConsentBanner scriptId={process.env.PLAUSIBLE_SCRIPT_ID?.trim()} />
         {process.env.NODE_ENV === "production" &&
           process.env.VERCEL_ENV === "production" && <WebAnalytics />}

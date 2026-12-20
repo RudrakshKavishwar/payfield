@@ -71,6 +71,7 @@ const informational = new Set([
   "/contact",
   "/disclaimer",
   "/guides",
+  "/financial-calendar",
   "/data-status",
   "/take-home-pay",
   "/salary-needed-to-rent",
@@ -79,6 +80,7 @@ const informational = new Set([
   ...usGuides.map(([slug]) => "/guides/" + slug),
 ]);
 const dependencies = new Map<string, Inputs>([
+  ["/emergency-fund", []],
   ["/in", india["in-hand-salary"]],
 ]);
 for (const slug of allToolKeys)

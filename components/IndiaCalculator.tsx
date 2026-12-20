@@ -1,5 +1,6 @@
 "use client";
 import { Prepayment } from "./Prepayment";
+import { Assumptions } from "./Assumptions";
 import { Amounts, IndiaJump } from "./IndiaExtras";
 import { Fragment, useSyncExternalStore } from "react";
 import { ResultTools } from "./ResultTools";
@@ -182,6 +183,10 @@ function Form({ india, values }: { india: Tool; values?: Values }) {
         )}{" "}
       </section>
       <section id="india-results" className="inputs">
+        <Assumptions
+          target="#india-inputs"
+          items={fields.map(([key, label]) => [label, v[key] ?? ""])}
+        />
         <h2>
           Results <EstimateLabel />
         </h2>

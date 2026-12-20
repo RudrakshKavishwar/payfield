@@ -106,6 +106,8 @@ for (const key of [
   "index",
   "guides",
   "data-status",
+  "financial-calendar",
+  "emergency-fund",
   "contact",
   "terms",
   "about",

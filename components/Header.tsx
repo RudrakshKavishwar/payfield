@@ -25,6 +25,7 @@ export function Header({ india }: { india: boolean }) {
         <Drawer>
           <nav aria-label="Main">
             <Country india={india} />
+            <Link href="/financial-calendar">Financial calendar</Link>
             <h2>Calculators</h2>
             <details open={!india}>
               <summary>US</summary>
@@ -79,6 +80,7 @@ export function Header({ india }: { india: boolean }) {
             <Link href="/take-home-pay">Pay by state</Link>
             <Link href="/salary-needed-to-rent">Rent by city</Link>
             <Link href="/cost-of-living">Cost of living</Link>
+            <Link href="/emergency-fund">Emergency fund calculator</Link>
             <h2>Guides</h2>
             <Link href="/guides">US guides</Link>
             <Link href="/in#guides">India guides</Link>
