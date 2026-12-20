@@ -1086,9 +1086,11 @@ main a.site-card:is(:hover, :focus-visible) {
 #topics ~ .sources {
   margin-top: clamp(2rem, 4vw, 3rem);
 }
-#locations h2,
 #topics h2 {
   margin-bottom: 10px;
+}
+#locations h2 {
+  margin-bottom: 18px;
 }
 .india #examples + #guides {
   margin-top: 1.5rem;
