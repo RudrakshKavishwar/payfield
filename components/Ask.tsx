@@ -1,6 +1,7 @@
 "use client";
 import "./ask.css";
 import dynamic from "next/dynamic";
+import { useLayoutEffect } from "react";
 import { trap, usePopup } from "./Navigation";
 const Conversation = dynamic(() => import("./Conversation"), {
   ssr: false,
@@ -8,6 +9,26 @@ const Conversation = dynamic(() => import("./Conversation"), {
 });
 export default function Ask({ india }: { india: boolean }) {
   const { trigger, dialog, open, show, close, closed } = usePopup();
+  useLayoutEffect(() => {
+    if (!open || !window.matchMedia("(max-width: 640px)").matches) return;
+    // Mobile browsers can still pan the document behind a modal keyboard.
+    const { scrollX, scrollY } = window;
+    const { style } = document.body;
+    const previous = {
+      position: style.position,
+      top: style.top,
+      width: style.width,
+    };
+    Object.assign(style, {
+      position: "fixed",
+      top: `-${scrollY}px`,
+      width: "100%",
+    });
+    return () => {
+      Object.assign(style, previous);
+      window.scrollTo({ left: scrollX, top: scrollY, behavior: "instant" });
+    };
+  }, [open]);
   return (
     <>
       <button

@@ -176,6 +176,13 @@
   }
 }
 @media (max-width: 640px) {
+  #ask-payfield {
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+  }
+  #ask-payfield::backdrop {
+    touch-action: none;
+  }
   .ask-launch {
     position: fixed;
     right: 16px;
