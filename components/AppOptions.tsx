@@ -2,14 +2,11 @@
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 export function AppOptions() {
-  const [ready, mark] = useState(false);
   useEffect(() => {
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator)
       navigator.serviceWorker
         .register("/sw.js", { scope: "/", updateViaCache: "none" })
-        .then(() => navigator.serviceWorker.ready)
-        .then(() => mark(true))
-        .catch(() => mark(false));
+        .catch(() => {});
   }, []);
   return (
     <div className="app-options">
@@ -35,12 +32,6 @@ export function AppOptions() {
           <option value="light">Light</option>
         </select>
       </label>
-      {ready && (
-        <p>
-          Offline ready · US salary to hourly, India EMI and both inflation
-          calculators.
-        </p>
-      )}
     </div>
   );
 }
