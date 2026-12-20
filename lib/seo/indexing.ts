@@ -81,6 +81,8 @@ const informational = new Set([
 ]);
 const dependencies = new Map<string, Inputs>([
   ["/emergency-fund", []],
+  ["/credit-card-payoff", []],
+  ["/in/credit-card-payoff", []],
   ["/in", india["in-hand-salary"]],
 ]);
 for (const slug of allToolKeys)

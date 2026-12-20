@@ -14,6 +14,8 @@ export const pages: Record<string, string> = {
   "/guides": "Money and career guides",
   "/financial-calendar": "Financial calendar",
   "/emergency-fund": "Emergency fund calculator",
+  "/credit-card-payoff": "Credit card payoff calculator",
+  "/in/credit-card-payoff": "Credit card payoff calculator for India",
 };
 for (const slug of slugs) pages["/calculators/" + slug] = tools[slug][0];
 for (const [slug, title] of guides) pages["/guides/" + slug] = title;

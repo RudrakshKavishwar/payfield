@@ -1,6 +1,7 @@
 import { indexingWarning } from "@/lib/seo/indexing";
 export function EstimateBanner({ path }: { path: string }) {
   if (
+    path !== "/credit-card-payoff" &&
     !/^\/(calculators|take-home-pay|salary-needed-to-rent|cost-of-living)\/[^/]+$/.test(
       path,
     )

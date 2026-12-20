@@ -15,6 +15,8 @@ const summaries: Record<string, string> = {
   "/data-status": "Check sources and verification dates.",
   "/financial-calendar": "See selected tax and savings deadlines for India and the US.",
   "/emergency-fund": "Plan your emergency savings goal and see how long it could take to reach it.",
+  "/credit-card-payoff": "Compare credit card payoff time and interest with extra monthly payments.",
+  "/in/credit-card-payoff": "Estimate credit card interest and compare extra monthly payments in rupees.",
   "/take-home-pay": "See what stays in your paycheck at ten salary levels.",
   "/salary-needed-to-rent":
     "Check required income for four home sizes in 50 markets.",
@@ -42,7 +44,7 @@ export function directoryItem(url: string) {
   const isIndia = url.startsWith("/in/");
   let type = "Page",
     description = summaries[url];
-  if (url === "/emergency-fund") {
+  if (["/emergency-fund", "/credit-card-payoff", "/in/credit-card-payoff"].includes(url)) {
     type = "Calculator";
   } else if (url.includes("/calculators/")) {
     type = "Calculator";

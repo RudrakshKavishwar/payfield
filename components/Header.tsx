@@ -81,6 +81,7 @@ export function Header({ india }: { india: boolean }) {
             <Link href="/salary-needed-to-rent">Rent by city</Link>
             <Link href="/cost-of-living">Cost of living</Link>
             <Link href="/emergency-fund">Emergency fund calculator</Link>
+            <Link href={india ? "/in/credit-card-payoff" : "/credit-card-payoff"}>Credit card payoff calculator</Link>
             <h2>Guides</h2>
             <Link href="/guides">US guides</Link>
             <Link href="/in#guides">India guides</Link>

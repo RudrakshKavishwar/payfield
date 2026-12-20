@@ -128,6 +128,7 @@ export default function Home() {
             <Card key={k} href={"/calculators/" + k} />
           ))}
           <Card href="/emergency-fund" />
+          <Card href="/credit-card-payoff" />
         </div>
       </section>
       <section id="locations">

@@ -89,11 +89,14 @@ function read(path: string) {
   );
   if (route === "/" && noindex) throw Error("Homepage denies indexing");
   const usResult =
+    route === "/credit-card-payoff" ||
     /^\/(calculators|take-home-pay|salary-needed-to-rent|cost-of-living)\//.test(
       route,
     );
   const indiaResult =
-    route === "/in" || /^\/in\/(calculators|in-hand-salary|emi)\//.test(route);
+    route === "/in" ||
+    route === "/in/credit-card-payoff" ||
+    /^\/in\/(calculators|in-hand-salary|emi)\//.test(route);
   if (
     (usResult && noindex) !== html.includes('data-estimate="true"') ||
     indiaResult !== html.includes('class="estimate-label">Estimate</span>')
@@ -108,6 +111,7 @@ for (const key of [
   "data-status",
   "financial-calendar",
   "emergency-fund",
+  "credit-card-payoff",
   "contact",
   "terms",
   "about",
@@ -118,6 +122,7 @@ for (const key of [
   "cost-of-living",
 ])
   read(output(key + ".html"));
+read(output(join("in", "credit-card-payoff.html")));
 for (const [hub, expected] of Object.entries({
   "take-home-pay": 51,
   "salary-needed-to-rent": 50,

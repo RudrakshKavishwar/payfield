@@ -233,7 +233,7 @@ function CalculatorGroups() {
           "ppf",
           "inflation",
         ],
-        "Loans & housing": ["emi", "buy-vs-rent"],
+        "Loans & housing": ["emi", "buy-vs-rent", "credit-card-payoff"],
         "Benefits & business": ["epf-gratuity", "gst"],
       }).map(([name, keys], index) => (
         <details className="in-category" key={name} open={index === 0}>
@@ -250,6 +250,7 @@ function CalculatorGroups() {
                   href={"/in/calculators/" + k}
                 />
               ))}
+            {name === "Loans & housing" && <Card href="/in/credit-card-payoff" />}
           </div>
         </details>
       ))}
