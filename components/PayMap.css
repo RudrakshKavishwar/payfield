@@ -1,0 +1,151 @@
+.pay-atlas {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(20px, 3vw, 44px);
+  padding: clamp(14px, 3vw, 34px);
+  background: #edf5ed;
+  border: 1px solid #d1dfd5;
+  border-radius: 22px;
+  scroll-margin-top: 96px;
+}
+.pay-atlas > div {
+  min-width: 0;
+}
+.pay-atlas h3 {
+  font-size: 1.42rem;
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.pay-atlas p {
+  margin: 10px 0 18px;
+  font-size: 0.94rem;
+}
+.pay-atlas input,
+.pay-atlas select {
+  margin-top: 6px;
+  width: 100%;
+  min-width: 0;
+  background: white;
+  min-height: 46px;
+  border: 1px solid #9bbcac;
+  border-radius: 10px;
+  padding: 8px;
+  font-size: 16px;
+}
+.pay-atlas label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.pay-atlas input {
+  display: block;
+  max-width: 17rem;
+}
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 4px;
+}
+.tile-grid button {
+  min-width: 0;
+  aspect-ratio: 1;
+  font-size: clamp(0.65rem, 1.1vw, 0.89rem);
+  font-weight: 750;
+  border-radius: 18%;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.tile-grid button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 3px #ffbe4b;
+  outline: 1px solid #103f37;
+}
+.tile-grid button:is(:hover, :focus-visible) {
+  transform: scale(1.12);
+  outline: 2px solid #103f37;
+  z-index: 1;
+}
+.map-key {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 18px;
+  font-size: 0.78rem;
+  flex-wrap: wrap;
+}
+.map-key i {
+  width: 5%;
+  height: 12px;
+}
+.state-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.state-pair > div {
+  background: white;
+  padding: clamp(8px, 1vw, 16px);
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.state-pair strong,
+.state-pair .interval {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.state-pair .interval {
+  font-size: 0.85rem;
+  margin-top: 14px;
+}
+.state-pair a {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  min-height: 44px;
+  font-size: 0.84rem;
+}
+.pay-atlas .map-gap {
+  background: #103f37;
+  color: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  font-weight: 650;
+}
+.popular-money nav a {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ceddd4;
+  padding: 18px 0;
+  text-decoration: none;
+}
+.popular-money a:hover strong {
+  text-decoration: underline;
+}
+.popular-money span {
+  color: #076750;
+}
+@media (max-width: 920px) {
+  .pay-atlas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tile-grid {
+    max-width: 580px;
+    gap: 3px;
+  }
+}
+@media (max-width: 480px) {
+  .tile-grid {
+    gap: 2px;
+  }
+  .tile-grid button {
+    min-height: 30px;
+    font-size: 0.61rem;
+  }
+  .tile-grid button[aria-pressed="true"] {
+    box-shadow: inset 0 0 0 2px #ffbe4b;
+  }
+  .state-pair strong {
+    font-size: 0.86rem;
+  }
+}

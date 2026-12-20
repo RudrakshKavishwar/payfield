@@ -3,7 +3,7 @@ import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import type { Slug } from "@/lib/tools";
 import {
   visible,
@@ -123,12 +123,63 @@ function ResultCard({ result }: { result: Result }) {
     </>
   );
 }
+const examples: Record<string, { slug: Slug; fields: Values; note: string }> = {
+  salary: {
+    slug: "paycheck",
+    fields: { pay: "100000", state: "TX" },
+    note: "Example for a single filer in Texas. Change the state to match yours.",
+  },
+  hourly: {
+    slug: "salary-hourly",
+    fields: { basis: "hourly", pay: "35", hours: "40", weeks: "52" },
+    note: "Example with 40 hours a week and 52 paid weeks.",
+  },
+  house: {
+    slug: "mortgage",
+    fields: { price: "350000", down: "70000", insurance: "1500", tax: "1" },
+    note: "Sample costs only. Change the price, rate, taxes and insurance until the monthly payment fits your budget. This does not determine loan eligibility.",
+  },
+  match: {
+    slug: "retirement-401k",
+    fields: { share: "6", match: "50", cap: "6" },
+    note: "Example match of 50% up to 6% of salary. Compare different contribution rates with your actual plan.",
+  },
+};
+function subscribe(refresh: () => void) {
+  window.addEventListener("popstate", refresh);
+  return () => window.removeEventListener("popstate", refresh);
+}
 export function USCalculator({
   slug,
   defaults,
 }: {
   slug: Slug;
   defaults?: Values;
+}) {
+  const key = useSyncExternalStore(
+    subscribe,
+    () => new URLSearchParams(location.search).get("example") ?? "",
+    () => "",
+  );
+  const example =
+    examples[key]?.slug === slug && !defaults ? examples[key] : undefined;
+  return (
+    <CalculatorForm
+      key={key}
+      slug={slug}
+      defaults={defaults ?? example?.fields}
+      note={example?.note}
+    />
+  );
+}
+function CalculatorForm({
+  note,
+  slug,
+  defaults,
+}: {
+  slug: Slug;
+  defaults?: Values;
+  note?: string;
 }) {
   const [v, set] = useState<Values>(() => ({ ...initial(slug), ...defaults }));
   const [list, update] = useState<Values[]>(debts);
@@ -142,7 +193,8 @@ export function USCalculator({
   const state = states.find((x) => x.data.code === v.state);
   return (
     <div className="workspace">
-      <section className="inputs">
+      <section id="pay-inputs" className="inputs">
+        {note && <p className="note">{note}</p>}
         {(slug === "paycheck" || slug === "salary-after-tax-by-state") && (
           <p className="mb-4 text-sm font-semibold">For US taxpayers</p>
         )}
@@ -279,11 +331,17 @@ export function USCalculator({
             </button>
           </>
         )}
+        <a className="jump-pay" href="#pay-results">
+          View results ↓
+        </a>
       </section>
-      <section aria-label="Results">
+      <section id="pay-results" tabIndex={-1} aria-label="Results">
         {result ? (
           <>
             <ResultCard result={result} />
+            <a className="jump-pay" href="#pay-inputs">
+              Edit inputs ↑
+            </a>
             <ResultTools kind={slug} result={result} />
             <ExplainResult kind={slug} result={result} />
           </>

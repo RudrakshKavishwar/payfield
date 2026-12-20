@@ -27,10 +27,31 @@ export function Header({ india }: { india: boolean }) {
             <h2>Calculators</h2>
             <details open={!india}>
               <summary>US</summary>
-              {slugs.map((k) => (
-                <Link prefetch={false} key={k} href={"/calculators/" + k}>
-                  {tools[k][0]}
-                </Link>
+              {Object.entries({
+                "Salary & tax": [
+                  "paycheck",
+                  "salary-hourly",
+                  "salary-after-tax-by-state",
+                ],
+                "Loans & debt": [
+                  "mortgage",
+                  "auto-loan",
+                  "student-loan-payoff",
+                  "debt-payoff",
+                ],
+                "Saving & investing": ["retirement-401k", "compound-interest"],
+                "Housing & moving": ["rent-affordability", "cost-of-living"],
+              }).map(([title, keys]) => (
+                <details key={title} open={title === "Salary & tax"}>
+                  <summary>{title}</summary>
+                  {slugs
+                    .filter((k) => keys.includes(k))
+                    .map((k) => (
+                      <Link prefetch={false} key={k} href={"/calculators/" + k}>
+                        {tools[k][0]}
+                      </Link>
+                    ))}
+                </details>
               ))}
             </details>
             <details open={india}>

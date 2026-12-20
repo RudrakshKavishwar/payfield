@@ -70,6 +70,10 @@ export function compareOffers(a: Offer, b: Offer, left: Extras, right: Extras) {
       label,
       a.format(first.rows[i]),
       b.format(second.rows[i]),
+      second.rows[i].eq(first.rows[i])
+        ? "—"
+        : (second.rows[i].gt(first.rows[i]) ? "+" : "−") +
+          a.format(second.rows[i].minus(first.rows[i]).abs()),
     ]),
     summary: difference.eq(0)
       ? "Both offers leave the same cash after costs."

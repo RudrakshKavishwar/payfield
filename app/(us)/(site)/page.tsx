@@ -1,3 +1,4 @@
+import { PayMap } from "@/components/PayMap";
 import { Card } from "@/components/Card";
 import { guides } from "@/lib/guides";
 import { slugs } from "@/lib/tools";
@@ -108,6 +109,7 @@ export default function Home() {
       </section>
       <section id="locations">
         <h2>Compare places</h2>
+        <PayMap />
         <nav className="places" aria-label="Place directories">
           {[
             ["take-home-pay", "Pay by state", "50 states + DC"],
@@ -129,6 +131,43 @@ export default function Home() {
             <Card key={slug} href={"/guides/" + slug} />
           ))}
         </div>
+      </section>
+      <section className="popular-money">
+        <h2>Popular financial questions</h2>
+        <nav aria-label="Popular financial questions">
+          {[
+            [
+              "How much is $100K after taxes?",
+              "/calculators/paycheck?example=salary",
+              "Texas · Single filer",
+            ],
+            [
+              "What is $35 an hour annually?",
+              "/calculators/salary-hourly?example=hourly",
+              "40 hours · 52 weeks",
+            ],
+            [
+              "How much house can I afford?",
+              "/calculators/mortgage?example=house",
+              "Test a $350,000 home payment",
+            ],
+            [
+              "Texas vs California — where do I take home more?",
+              "/?example=states#state-map",
+              "Compare $100,000",
+            ],
+            [
+              "How much should I contribute to my 401(k)?",
+              "/calculators/retirement-401k?example=match",
+              "Try a 6% contribution",
+            ],
+          ].map(([q, url, hint]) => (
+            <a key={url} href={url}>
+              <strong>{q}</strong>
+              <span>{hint} →</span>
+            </a>
+          ))}
+        </nav>
       </section>
       <section id="topics">
         <h2>Where does your pay go?</h2>

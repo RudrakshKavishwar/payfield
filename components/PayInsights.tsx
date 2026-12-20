@@ -16,6 +16,18 @@ function PayChart({ offer }: { offer: Offer }) {
       <h3>
         Where your annual {offer.grossLabel === "CTC" ? "CTC" : "pay"} goes
       </h3>
+      <div className="pay-strip" aria-hidden="true">
+        {parts.map((p, i) => (
+          <i
+            key={p.name}
+            style={{
+              width: p.size + "%",
+              background: colors[i],
+              opacity: i === selected ? 1 : 0.68,
+            }}
+          />
+        ))}
+      </div>
       <div className="pay-split">
         <div className="pay-ring" aria-hidden="true">
           <svg viewBox="0 0 120 120" fill="none">
@@ -48,7 +60,7 @@ function PayChart({ offer }: { offer: Offer }) {
               <span style={{ background: colors[i] }} />
               {part.name}
               <b>{part.amount}</b>
-              <span className="sr-only">{part.percentage}</span>
+              <span className="part-percent">{part.percentage}</span>
             </button>
           ))}
         </div>
@@ -153,14 +165,18 @@ function Comparison({
                   <th scope="col">Annual</th>
                   <th scope="col">Offer A</th>
                   <th scope="col">Offer B</th>
+                  <th scope="col">B − A</th>
                 </tr>
               </thead>
               <tbody>
-                {report.rows.map(([name, x, y]) => (
+                {report.rows.map(([name, x, y, delta]) => (
                   <tr key={name}>
                     <th scope="row">{name}</th>
                     <td>{x}</td>
                     <td>{y}</td>
+                    <td className={delta === "—" ? "" : "changed-value"}>
+                      {delta}
+                    </td>
                   </tr>
                 ))}
               </tbody>
