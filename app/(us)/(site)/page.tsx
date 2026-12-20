@@ -3,17 +3,39 @@ import { Card } from "@/components/Card";
 import { guides } from "@/lib/guides";
 import { slugs } from "@/lib/tools";
 
-import { meta } from "@/lib/seo/site";
+import { meta, origin, publisher } from "@/lib/seo/site";
 import { Page } from "@/components/Page";
 const title = "Understand your paycheck.";
 export const metadata = meta(
   "/",
-  title,
-  "Trace the path from gross pay to take-home pay with US federal income tax and payroll tax references for 2026.",
+  "Payfield: Salary, Tax & Loan Calculators",
+  "Payfield offers free salary, tax and loan calculators for India and the US. Estimate CTC to in-hand salary, EMI, SIP returns and US take-home pay by state.",
 );
+const brand = { name: "Payfield", url: origin.href };
+const entities = [
+  { "@type": "WebSite", ...brand, alternateName: ["Payfield.in"], publisher },
+  {
+    "@type": "Organization",
+    ...publisher,
+    ...brand,
+    logo: new URL("/icon.svg", origin).href,
+  },
+];
 export default function Home() {
   return (
     <Page path="/" title={title}>
+      {entities.map((entity) => (
+        <script
+          key={entity["@type"]}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              ...entity,
+            }).replaceAll("<", "\\u003c"),
+          }}
+        />
+      ))}
       <section className="hero">
         <div>
           <h1>
@@ -22,8 +44,8 @@ export default function Home() {
             your <em>paycheck.</em>
           </h1>
           <p>
-            Start with gross pay. See how income tax, payroll taxes and benefits
-            shape the amount that reaches your bank account.
+            Payfield offers free calculators for India and the US. See how taxes
+            and benefits affect your take-home pay.
           </p>
           <a className="button" href="#calculators">
             Explore calculators <span>↓</span>

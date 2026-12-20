@@ -37,7 +37,9 @@ export default function Layout({
           process.env.VERCEL_ENV === "production" && <WebAnalytics />}
         <footer>
           <div className="wrap">
-            <strong>{SITE_NAME}</strong>
+            <strong>
+              <Link href="/">{SITE_NAME} home</Link>
+            </strong>
             <nav aria-label="Legal">
               <Link href="/data-status">Data status</Link>
               <Link href="/privacy">Privacy</Link>

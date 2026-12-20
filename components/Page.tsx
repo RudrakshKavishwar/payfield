@@ -1,7 +1,6 @@
 import { EstimateBanner } from "./EstimateBanner";
-import { SITE_NAME } from "@/lib/site-config";
 import Link from "next/link";
-import { origin, updated } from "@/lib/seo/site";
+import { origin, publisher, updated } from "@/lib/seo/site";
 import { SourceList } from "./SourceList";
 import { AdSlot } from "./AdSlot";
 export function Page({
@@ -26,12 +25,7 @@ export function Page({
                 : path === "/contact"
                   ? "ContactPage"
                   : "WebPage",
-            publisher: {
-              "@type": "Organization",
-              "@id": new URL("/#organization", origin).href,
-              name: SITE_NAME,
-              url: origin.href,
-            },
+            publisher,
             name: title,
             url: new URL(path, origin).href,
             dateModified: updated,

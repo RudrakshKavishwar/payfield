@@ -9,7 +9,6 @@ import { readFileSync } from "node:fs";
 import { evaluate } from "@mdx-js/mdx";
 import * as runtime from "react/jsx-runtime";
 import { notFound } from "next/navigation";
-import { SITE_NAME } from "@/lib/site-config";
 import { ReviewNote } from "@/components/ReviewNote";
 import {
   estimate,
@@ -29,7 +28,7 @@ import {
 import { payExample, loanExample, type Example } from "@/lib/calc/in/examples";
 import { CalculatorShell } from "./CalculatorShell";
 import { AdSlot } from "./AdSlot";
-import { meta, origin } from "@/lib/seo/site";
+import { meta, origin, publisher } from "@/lib/seo/site";
 import tax from "@/data/in/income-tax.json";
 import hra from "@/data/in/hra.json";
 import professional from "@/data/in/professional-tax.json";
@@ -378,15 +377,11 @@ export function IndiaPage({ path }: { path: string }) {
     url: new URL(path, origin).href,
     inLanguage: "en-IN",
     dateModified: date,
-    publisher: { "@type": "Organization", name: SITE_NAME, url: origin.href },
+    publisher,
     ...(guide
       ? {
           headline: title,
-          author: {
-            "@type": "Organization",
-            name: SITE_NAME,
-            url: new URL("/about", origin).href,
-          },
+          author: publisher,
         }
       : tool
         ? {

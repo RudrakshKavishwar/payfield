@@ -48,7 +48,6 @@ function read(path: string) {
   });
   for (const term of [
     "application/ld+json",
-    '"@type":"Organization"',
     'property="og:image"',
     'name="twitter:card"',
     "Last updated",
@@ -67,6 +66,20 @@ function read(path: string) {
     if (!html.includes(term)) throw Error("Missing " + term + " on " + path);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)![1];
   const route = new URL(canonical).pathname;
+  const structured = [
+    ...html.matchAll(
+      /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g,
+    ),
+  ]
+    .map(([, json]) => JSON.stringify(JSON.parse(json)))
+    .join("\n");
+  for (const type of ["WebSite", "Organization", "Person", "SearchAction"]) {
+    const count = structured.split('"@type":"' + type + '"').length - 1;
+    const expected =
+      route === "/" && ["WebSite", "Organization"].includes(type) ? 1 : 0;
+    if (count !== expected)
+      throw Error("Unexpected " + type + " count on " + route);
+  }
   documents.set(route, html);
   const directives = [...html.matchAll(/<meta\b[^>]*>/gi)]
     .map(([tag]) => tag)
@@ -214,6 +227,7 @@ console.log(
 const xml = readFileSync(output("sitemap.xml.body"), "utf8");
 const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 if (
+  !urls.some((url) => new URL(url).pathname === "/") ||
   urls.length !== unique[3].size - excluded.size ||
   new Set(urls).size !== urls.length ||
   xml.split("<lastmod>").length !== urls.length + 1 ||

@@ -1,11 +1,12 @@
+import Link from "next/link";
 import { SITE_NAME } from "@/lib/site-config";
 import { meta } from "@/lib/seo/site";
 import { Page } from "@/components/Page";
 const path = "/about",
-  title = "About " + SITE_NAME + "";
+  title = "About " + SITE_NAME;
 export const metadata = meta(
   path,
-  title,
+  title + ": how our calculators work",
   "Learn how " +
     SITE_NAME +
     " selects US tax references, distinguishes payroll withholding from tax liability and handles corrections.",
@@ -14,9 +15,12 @@ export default function Info() {
   return (
     <Page path={path} title={title}>
       <p>
-        {SITE_NAME} helps people in the United States and India compare job
-        offers, understand deductions and plan for expenses such as rent and
-        loan payments. You can change assumptions and see the effect on a budget
+        <Link href="/" className="font-bold underline">
+          {SITE_NAME}
+        </Link>{" "}
+        helps people in the United States and India compare job offers,
+        understand deductions and plan for expenses such as rent and loan
+        payments. You can change assumptions and see the effect on a budget
         without creating an account.
       </p>
       <h2>How estimates work</h2>

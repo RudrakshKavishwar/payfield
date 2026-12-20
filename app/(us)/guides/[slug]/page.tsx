@@ -1,4 +1,3 @@
-import { SITE_NAME } from "@/lib/site-config";
 import { ReviewNote } from "@/components/ReviewNote";
 import { readFileSync } from "node:fs";
 import { evaluate } from "@mdx-js/mdx";
@@ -7,7 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { guides } from "@/lib/guides";
 import { tools } from "@/lib/tools";
-import { meta, updated, origin } from "@/lib/seo/site";
+import { meta, updated, origin, publisher } from "@/lib/seo/site";
 import { Page } from "@/components/Page";
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -39,12 +38,7 @@ export default async function Guide(p: Props) {
         description,
         dateModified: updated,
         datePublished: updated,
-        author: {
-          "@type": "Organization",
-          name: SITE_NAME,
-
-          url: new URL("/about", origin).href,
-        },
+        author: publisher,
         url: new URL(path, origin).href,
       },
       {

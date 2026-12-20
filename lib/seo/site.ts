@@ -3,6 +3,7 @@ import { SITE_NAME, SITE_URL, CONTACT_EMAIL } from "../site-config";
 import type { Metadata } from "next";
 export const origin = new URL(SITE_URL);
 export const email = CONTACT_EMAIL;
+export const publisher = { "@id": new URL("/#organization", origin).href };
 export const updated = "2026-12-16";
 export const imageKey = (path: string) =>
   (path.slice(1).replaceAll("/", "--") || "home") + ".png";
@@ -12,7 +13,7 @@ export function meta(
   description: string,
 ): Metadata {
   const image = new URL("/share/" + imageKey(path), origin).href;
-  const full = title + " | " + SITE_NAME;
+  const full = path === "/" ? title : title + " | " + SITE_NAME;
   return {
     robots: { index: isIndexable(path), follow: true },
     openGraph: {
@@ -30,7 +31,7 @@ export function meta(
       description,
       images: [image],
     },
-    title: title + " | " + SITE_NAME,
+    title: full,
     description,
     alternates: { canonical: new URL(path, origin) },
   };

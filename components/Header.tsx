@@ -75,11 +75,7 @@ export function Header({ india }: { india: boolean }) {
             <Link href="/contact">Contact</Link>
           </nav>
         </Drawer>
-        <Link
-          className="brand"
-          href={india ? "/in" : "/"}
-          aria-label={SITE_NAME + " home"}
-        >
+        <Link className="brand" href="/" aria-label={SITE_NAME + " home"}>
           <i aria-hidden="true" />
           {SITE_NAME}
         </Link>
