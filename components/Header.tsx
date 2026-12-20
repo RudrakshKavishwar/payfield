@@ -44,7 +44,11 @@ export function Header({ india }: { india: boolean }) {
                   "compound-interest",
                   "inflation",
                 ],
-                "Housing & moving": ["rent-affordability", "cost-of-living"],
+                "Housing & moving": [
+                  "rent-affordability",
+                  "cost-of-living",
+                  "india-vs-us-salary",
+                ],
               }).map(([title, keys]) => (
                 <details key={title} open={title === "Salary & tax"}>
                   <summary>{title}</summary>
@@ -65,6 +69,9 @@ export function Header({ india }: { india: boolean }) {
                   {indian[k][0]}
                 </Link>
               ))}
+              <Link href="/calculators/india-vs-us-salary">
+                India vs US salary comparison
+              </Link>
               <Link href="/in#examples">Salary and loan examples</Link>
             </details>
             <h2>Places</h2>

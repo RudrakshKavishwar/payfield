@@ -3,6 +3,7 @@ import { directoryItem } from "@/lib/directory";
 const icons: Record<string, string> = {
   "tax-saving-optimizer":
     "M3 6h7m4 0h7M3 12h2m4 0h12M3 18h12m4 0h2M10 4h4v4h-4zM5 10h4v4H5zM15 16h4v4h-4z",
+  "india-vs-us-salary": "M3 7h17l-4-4m4 14H3l4 4",
   inflation: "M3 4v16h18M6 6l5 5 4-2 6 7m-6 0h6v-6",
   paycheck: "M3 5h18v14H3z M6 9h12M6 13h4m4 2h4",
   "salary-hourly": "M12 8v5l3 2M12 3a9 9 0 1 0 .01 0",

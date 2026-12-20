@@ -3,7 +3,8 @@ import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
-import { useState, useSyncExternalStore } from "react";
+import { CountryResults } from "./CountryResults";
+import { Fragment, useState, useSyncExternalStore } from "react";
 import type { Slug } from "@/lib/tools";
 import {
   visible,
@@ -63,16 +64,20 @@ function ResultCard({ result }: { result: Result }) {
   const [expanded, setExpanded] = useState(false);
   return (
     <>
-      <div className="results" aria-live="polite">
-        <dl>
-          {Object.entries(result.metrics).map(([k, v]) => (
-            <div key={k}>
-              <dt>{k}</dt>
-              <dd>{v}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
+      {result.comparison ? (
+        <CountryResults data={result.comparison} />
+      ) : (
+        <div className="results" aria-live="polite">
+          <dl>
+            {Object.entries(result.metrics).map(([k, v]) => (
+              <div key={k}>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
       {result.note && <p className="note">{result.note}</p>}
       {result.source && <a href={result.source}>State tax reference ↗</a>}
       {t && (
@@ -198,7 +203,7 @@ function CalculatorForm({
         {(slug === "paycheck" || slug === "salary-after-tax-by-state") && (
           <p className="mb-4 text-sm font-semibold">For US taxpayers</p>
         )}
-        {slug === "paycheck" &&
+        {(slug === "paycheck" || slug === "india-vs-us-salary") &&
           state &&
           state.data.confidence !== "complete" && (
             <p className="note" role="status">
@@ -232,41 +237,63 @@ function CalculatorForm({
         </div>
         <div className="fieldgrid">
           {visible(slug, v).map((x) => (
-            <InputField
-              field={x}
-              key={x.id}
-              value={v[x.id]}
-              change={(s) =>
-                set({
-                  ...v,
-                  [x.id]: s,
-                  ...(x.id === "basis"
-                    ? { pay: s === "salary" ? "75000" : "30" }
-                    : {}),
-                  ...(x.id === "unit" ? { retirement: "0" } : {}),
-                  ...([
-                    "state",
-                    "pay",
-                    "status",
-                    "basis",
-                    "retirement",
-                    "unit",
-                    "health",
-                    "frequency",
-                    "hours",
-                    "other",
-                  ].includes(x.id)
-                    ? {
-                        stateTaxable: "",
-                        suppliedTax: "",
-                        ...Object.fromEntries(
-                          worksheets(v.status).map((item) => [item.id, ""]),
-                        ),
-                      }
-                    : {}),
-                })
-              }
-            />
+            <Fragment key={x.id}>
+              {slug === "india-vs-us-salary" &&
+                ["ctc", "pay", "indiaBudget"].includes(x.id) && (
+                  <div className="country-heading">
+                    <h3>
+                      {x.id === "ctc"
+                        ? "India offer"
+                        : x.id === "pay"
+                          ? "US offer"
+                          : "Monthly cost of living"}
+                    </h3>
+                    {x.id === "indiaBudget" && (
+                      <p>
+                        Enter comparable local budgets, including rent,
+                        transport, healthcare and food. Avoid counting payroll
+                        deductions twice.
+                      </p>
+                    )}
+                  </div>
+                )}
+              <InputField
+                field={x}
+                key={x.id}
+                value={v[x.id]}
+                change={(s) =>
+                  set({
+                    ...v,
+                    [x.id]: s,
+                    ...(x.id === "region" ? { pt: "" } : {}),
+                    ...(x.id === "basis"
+                      ? { pay: s === "salary" ? "75000" : "30" }
+                      : {}),
+                    ...(x.id === "unit" ? { retirement: "0" } : {}),
+                    ...([
+                      "state",
+                      "pay",
+                      "status",
+                      "basis",
+                      "retirement",
+                      "unit",
+                      "health",
+                      "frequency",
+                      "hours",
+                      "other",
+                    ].includes(x.id)
+                      ? {
+                          stateTaxable: "",
+                          suppliedTax: "",
+                          ...Object.fromEntries(
+                            worksheets(v.status).map((item) => [item.id, ""]),
+                          ),
+                        }
+                      : {}),
+                  })
+                }
+              />
+            </Fragment>
           ))}
         </div>
         {slug === "salary-after-tax-by-state" &&

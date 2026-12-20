@@ -63,6 +63,43 @@ const rate = f("rate", "Annual return (%)", 6),
   cash = f("balance", "Starting balance ($)", 10000);
 const cities = Object.fromEntries(metros.map((m) => [m.slug, m.name]));
 export const fields: Record<Slug, Field[]> = {
+  "india-vs-us-salary": [
+    f("ctc", "Annual CTC (₹)", 1200000),
+    f(
+      "region",
+      "Professional tax state",
+      "Maharashtra",
+      Object.fromEntries(
+        ["Maharashtra", "Gujarat", "Telangana", "Other"].map((x) => [x, x]),
+      ),
+    ),
+    f("category", "Maharashtra wage category", "Men", {
+      Men: "Men",
+      Women: "Women",
+    }),
+    f("pt", "Annual professional tax (₹)", ""),
+    f("regime", "India tax regime", "New", { New: "New", Old: "Old" }),
+    f("age", "Age this tax year", 35),
+    f("basic", "Basic (% of CTC)", 40),
+    f("gratuity", "Annual gratuity cost (₹)", 20000),
+    f("rent", "Annual rent for HRA (₹)", 0),
+    f("city", "HRA location", "Other", { Other: "Other", Metro: "Metro" }),
+    f("pay", "Annual gross salary ($)", 100000),
+    f(
+      "state",
+      "US state",
+      "TX",
+      Object.fromEntries(states.map((s) => [s.data.code, s.data.name])),
+    ),
+    status,
+    f("suppliedTax", "Annual state tax from worksheet ($)", ""),
+    f("stateTaxable", "Annual taxable income from state worksheet ($)", ""),
+    ...[
+      f("indiaBudget", "India monthly expenses (₹)", ""),
+      f("usBudget", "US monthly expenses ($)", ""),
+      f("fx", "Optional exchange rate (₹ per $1)", ""),
+    ].map((x) => ({ ...x, optional: true })),
+  ],
   inflation: [
     f("amount", "Amount today ($)", 10000),
     f("rate", "Assumed annual inflation (%)", 5),
@@ -199,6 +236,11 @@ export const initial = (slug: Slug) =>
 export function visible(slug: Slug, v: Values) {
   return fields[slug]
     .filter((x) => {
+      if (slug === "india-vs-us-salary") {
+        if (x.id === "category") return v.region === "Maharashtra";
+        if (x.id === "pt") return v.region === "Other";
+        if (x.id === "rent" || x.id === "city") return v.regime === "Old";
+      }
       if (x.id === "hours" && slug === "paycheck") return v.basis === "hourly";
       if (x.id === "stateTaxable" || x.id === "suppliedTax")
         return manual(v.state, v.status) === x.id;

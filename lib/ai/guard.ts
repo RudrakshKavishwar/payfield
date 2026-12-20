@@ -51,7 +51,13 @@ export function parseFacts(body: unknown): Facts | null {
       if (!/^(0|[1-9]\d{0,4})$/.test(raw)) return null;
     } else {
       const n = numberOf(raw);
-      if ((rates.has(key) ? percent(n.div(100)) : money(n)) !== raw)
+      if (
+        (rates.has(key)
+          ? percent(n.div(100))
+          : kind === "india-vs-us-salary" && key === "India monthly take-home"
+            ? inr(n)
+            : money(n)) !== raw
+      )
         return null;
     }
     figures[key] = raw;

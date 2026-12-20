@@ -10,6 +10,11 @@ function template(fields: string[], copy: string, ...tips: string[]) {
   return { fields, copy, tips };
 }
 export const templates = {
+  "india-vs-us-salary": template(
+    ["India monthly take-home", "US monthly take-home"],
+    "Your estimated monthly take-home is {0} in India and {1} in the US. Compare the same lifestyle in both places using local prices. The exchange rate only affects the cash comparison.",
+    "Include housing, transport, healthcare and everyday spending in both budgets.",
+  ),
   inflation: template(
     [
       "Future cost of the same purchases",

@@ -1,5 +1,29 @@
 import type { Slug } from "./tools";
 export const copy: Record<Slug, [string, Slug[], ...string[][]]> = {
+  "india-vs-us-salary": [
+    "We calculate local take-home pay for each offer and divide it by your local monthly expenses. A result of 2× means one month of pay could cover two months of that budget. The US take-home needed for equal coverage is India’s coverage multiplied by your US budget.",
+    ["paycheck", "cost-of-living", "salary-after-tax-by-state"],
+    [
+      "Which salary should I enter?",
+      "Use annual CTC for India and annual gross cash salary for the US. Exclude US employer costs from gross pay.",
+    ],
+    [
+      "How do I compare the same lifestyle?",
+      "Price similar housing, utilities, healthcare, food and transport in each location. Exclude deductions already taken from pay.",
+    ],
+    [
+      "Is this an official purchasing power parity index?",
+      "No. This compares your own budgets. Results depend on how closely the two budgets match.",
+    ],
+    [
+      "Is the exchange rate required?",
+      "Only for the cash difference. Enter how many rupees one US dollar buys. No live rate is fetched.",
+    ],
+    [
+      "What does a negative amount mean?",
+      "Negative cash left means spending exceeds take-home pay. A negative US minus India difference means the India budget leaves more cash after conversion.",
+    ],
+  ],
   inflation: [
     "Multiply today’s cost by (1 + annual rate / 100) raised to the number of years. Divide the same starting amount by that growth factor to measure the future buying power of cash in today’s dollars.",
     ["compound-interest", "retirement-401k"],

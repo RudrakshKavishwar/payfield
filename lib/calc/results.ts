@@ -1,3 +1,4 @@
+import { compareCountries } from "./india-vs-us-salary";
 import { inflationResult } from "./inflation";
 import { trend, type Trend } from "./trend";
 import { studentLoan } from "./student-loan";
@@ -31,6 +32,7 @@ type Table = {
   links?: string[];
 };
 export type Result = {
+  comparison?: ReturnType<typeof compareCountries>["comparison"];
   chart?: Trend;
   metrics: Record<string, string>;
   note?: string;
@@ -76,11 +78,20 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
     throw Error(
       "No automatic state schedule. Enter annual state income tax from your worksheet.",
     );
-  for (const x of items) check(!invalid(x, v[x.id]), "Check " + x.label + ".");
+  for (const x of items)
+    check(
+      (x.optional && !v[x.id]) || !invalid(x, v[x.id]),
+      "Check " + x.label + ".",
+    );
   const hourly = v.basis === "hourly",
     years = Number(v.years),
     status = v.status as Pay["status"];
   switch (slug) {
+    case "india-vs-us-salary":
+      return {
+        ...compareCountries(v),
+        source: states.find((s) => s.data.code === v.state)?.source,
+      };
     case "inflation":
       return {
         ...inflationResult(v.amount, v.rate, years, usd),

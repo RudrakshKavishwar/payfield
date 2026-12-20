@@ -288,6 +288,11 @@ function Hub() {
           </a>
         ))}
       </section>
+      <div className="in-questions">
+        <Link href="/calculators/india-vs-us-salary">
+          Compare India and US salaries <span aria-hidden="true">→</span>
+        </Link>
+      </div>
       <Examples />
       <section id="guides">
         <h2>India guides</h2>

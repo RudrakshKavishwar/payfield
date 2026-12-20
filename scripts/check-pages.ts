@@ -120,7 +120,7 @@ for (const [hub, expected] of Object.entries({
   "take-home-pay": 51,
   "salary-needed-to-rent": 50,
   "cost-of-living": 30,
-  calculators: 12,
+  calculators: 13,
   guides: 10,
 })) {
   const files = readdirSync(output(hub, true)).filter((f) =>

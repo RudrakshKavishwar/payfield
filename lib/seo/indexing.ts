@@ -47,6 +47,7 @@ const india: Record<IndiaTool, Inputs> = {
 };
 const payroll = [federal, fica, ...states];
 const us: Record<Slug, Inputs> = {
+  "india-vs-us-salary": [...payroll, ...india["in-hand-salary"]],
   inflation: [],
   "student-loan-payoff": [],
   paycheck: [...payroll, retirement],

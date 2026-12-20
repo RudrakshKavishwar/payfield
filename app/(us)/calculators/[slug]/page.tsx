@@ -1,3 +1,7 @@
+import indianTax from "@/data/in/income-tax.json";
+import employment from "@/data/in/employment.json";
+import pt from "@/data/in/professional-tax.json";
+import hra from "@/data/in/hra.json";
 import { Directory } from "@/components/Directory";
 import { Card } from "@/components/Card";
 import { jurisdictions } from "@/lib/calc/local/catalog";
@@ -66,10 +70,40 @@ export default async function Calculator({ params }: Props) {
           BEA metro areas · {col.data.observationYear} price levels
         </p>
       )}
+      {slug === "india-vs-us-salary" && (
+        <p className="scope">
+          For Indian taxpayers and US taxpayers. Compare two local jobs using
+          India’s FY 2026–27 and US tax year 2026. Enter comparable living costs
+          for each location. Currency conversion is optional.
+        </p>
+      )}
       <CalculatorShell slug={slug} />
       <section className="reading">
         <h2>How it’s calculated</h2>
         <p>{formula}</p>
+        {slug === "india-vs-us-salary" && (
+          <>
+            <p>
+              Cash left equals monthly take-home minus local expenses. The
+              converted difference is US cash left multiplied by rupees per
+              dollar, less India cash left. Negative values indicate a shortfall
+              or lower US surplus.
+            </p>
+            <p>
+              For more options, use the{" "}
+              <Link href="/in/calculators/in-hand-salary">
+                India in-hand calculator
+              </Link>{" "}
+              or the{" "}
+              <Link href="/calculators/paycheck">US paycheck calculator</Link>.
+            </p>
+            <p>
+              India sources include <a href={indianTax.source}>income tax</a>,{" "}
+              <a href={employment.source}>PF</a>, <a href={hra.source}>HRA</a>{" "}
+              and <a href={pt.source}>professional tax</a>.
+            </p>
+          </>
+        )}
         {slug === "cost-of-living" && (
           <a href={col.source}>BEA metro price tables (ZIP) ↗</a>
         )}

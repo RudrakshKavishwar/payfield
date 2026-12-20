@@ -15,7 +15,7 @@ it.each(slugs)("renders defaults and validates %s", (slug) => {
   expect(Object.keys(calculate(slug, v, debts).metrics).length).toBeGreaterThan(
     1,
   );
-  for (const field of visible(slug, v))
+  for (const field of visible(slug, v).filter((x) => !x.optional))
     expect(() => calculate(slug, { ...v, [field.id]: "" }, debts)).toThrow();
 });
 // Synthetic annual taxable income or tax amounts exercise the manual path. No rate is imputed.
