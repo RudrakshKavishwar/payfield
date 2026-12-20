@@ -1,6 +1,6 @@
 .country-heading {
   grid-column: 1/-1;
-  border-top: 1px solid #cbdcd3;
+  border-top: 1px solid light-dark(#cbdcd3, #42675d);
   padding-top: 16px;
 }
 .country-heading h3,
@@ -11,8 +11,8 @@
 .results.country-results {
   border-radius: 20px;
   padding: clamp(14px, 2vw, 26px);
-  background: #edf5ee;
-  color: #103f37;
+  background: light-dark(#edf5ee, #193f37);
+  color: light-dark(#103f37, #eaf6ee);
   overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
 }
@@ -56,7 +56,7 @@
 .country-results .coverage div {
   height: 13px;
   border-radius: 8px;
-  background: #d4e3db;
+  background: light-dark(#d4e3db, #245548);
   overflow: hidden;
 }
 .country-results .coverage div span {
@@ -71,7 +71,7 @@
 .country-results .comparison-summary {
   padding: 12px 15px;
   border-radius: 12px;
-  background: white;
+  background: light-dark(white, #15342e);
   font-weight: 700;
 }
 @media (max-width: 390px) {

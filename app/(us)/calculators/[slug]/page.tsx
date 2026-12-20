@@ -79,7 +79,7 @@ export default async function Calculator({ params }: Props) {
       )}
       <CalculatorShell slug={slug} />
       <section className="reading">
-        <h2>How it’s calculated</h2>
+        <h2 id="method">How it’s calculated</h2>
         <p>{formula}</p>
         {slug === "india-vs-us-salary" && (
           <>

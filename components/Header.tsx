@@ -1,3 +1,4 @@
+import { AppOptions } from "./AppOptions";
 import Ask from "./Ask";
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site-config";
@@ -84,6 +85,8 @@ export function Header({ india }: { india: boolean }) {
             <h2>About the site</h2>
             <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
+            <h2>App settings</h2>
+            <AppOptions />
           </nav>
         </Drawer>
         <Link className="brand" href="/" aria-label={SITE_NAME + " home"}>

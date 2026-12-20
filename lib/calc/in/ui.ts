@@ -1,3 +1,4 @@
+import { prepayment } from "../prepayment";
 import { inflationResult } from "../inflation";
 import { trend, type Trend } from "../trend";
 import { housing } from "./buy-vs-rent";
@@ -177,6 +178,7 @@ export function active(tool: Tool, v: Values) {
   });
 }
 export type Output = {
+  prepayment?: ReturnType<typeof prepayment>;
   chart?: Trend;
   items: [string, string][];
   headers?: string[];
@@ -359,7 +361,23 @@ export function compute(tool: Tool, v: Values): Output {
         prepayments:
           Number(v.extra) === 0 ? {} : { [Number(v.month)]: v.extra },
       });
+      const base =
+        Number(v.extra) > 0
+          ? emi({
+              kind: v.kind as "home" | "car" | "personal",
+              principal: v.principal,
+              annualRate: v.rate,
+              months: Number(v.months),
+            })
+          : r;
       return {
+        prepayment: prepayment(
+          base.schedule.length,
+          r.schedule.length,
+          base.totalInterest,
+          r.totalInterest,
+          inr,
+        ),
         items: [
           ...money({
             "Monthly EMI": r.payment,

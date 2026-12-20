@@ -10,6 +10,7 @@ export function auto(
   months: number,
   start: string,
   credit: boolean,
+  extra: Value = 0,
 ) {
   const gross = positive(price),
     net = gross.minus(positive(trade));
@@ -17,5 +18,5 @@ export function auto(
   const sales = (credit ? net : gross).mul(pct(tax));
   const principal = net.plus(sales).plus(positive(fees)).minus(positive(down));
   check(principal.gte(0), "Down payment exceeds amount due.");
-  return { ...amortize(principal, apr, months, 0, start), sales };
+  return { ...amortize(principal, apr, months, extra, start), sales };
 }

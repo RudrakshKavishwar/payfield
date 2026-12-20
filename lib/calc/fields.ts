@@ -172,6 +172,7 @@ export const fields: Record<Slug, Field[]> = {
     f("fees", "Financed fees ($)", 0),
     apr,
     f("months", "Loan term (months)", 60),
+    f("extra", "Extra principal per month ($)", 0),
     start,
   ],
   "rent-affordability": [

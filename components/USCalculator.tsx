@@ -3,6 +3,7 @@ import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
+import { Prepayment } from "./Prepayment";
 import { CountryResults } from "./CountryResults";
 import { Fragment, useState, useSyncExternalStore } from "react";
 import type { Slug } from "@/lib/tools";
@@ -365,7 +366,18 @@ function CalculatorForm({
       <section id="pay-results" tabIndex={-1} aria-label="Results">
         {result ? (
           <>
+            <a
+              className="method-link"
+              href={
+                slug === "paycheck" && defaults
+                  ? "/calculators/paycheck#method"
+                  : "#method"
+              }
+            >
+              How we calculate
+            </a>
             <ResultCard result={result} />
+            <Prepayment plan={result.prepayment} />
             <a className="jump-pay" href="#pay-inputs">
               Edit inputs ↑
             </a>

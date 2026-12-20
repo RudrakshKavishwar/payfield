@@ -16,6 +16,14 @@ export default function Info() {
       <p>
         You can read this site without an account. No advertising scripts run.
       </p>
+      <h2>Appearance and offline access</h2>
+      <p>
+        Your browser can remember your theme on this device. Payfield caches
+        selected public calculator pages and their display files for offline
+        use. The offline cache does not save your form entries or results. Clear
+        site data in your browser to remove the cached files and theme
+        preference.
+      </p>
       <h2>Result explanations</h2>
       <p>
         The standard explanation runs in your browser. Where the optional AI

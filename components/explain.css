@@ -2,8 +2,8 @@
   margin: 1.15rem 0;
   padding: 1.15rem 1.25rem;
   border-radius: 16px;
-  background: #eef6ef;
-  color: #103f36;
+  background: light-dark(#eef6ef, #193f37);
+  color: light-dark(#103f36, #eaf6ee);
   overflow-wrap: anywhere;
   font-size: 0.96rem;
   line-height: 1.55;
@@ -21,7 +21,7 @@
 .explain-result h3 span {
   font-size: 0.8rem;
   letter-spacing: 0;
-  color: #48645c;
+  color: light-dark(#48645c, #b6d3c8);
   font-weight: 500;
 }
 .explain-result p {
@@ -39,14 +39,14 @@
   margin: 0.25rem 0 0;
 }
 .explain-result li::marker {
-  color: #08765b;
+  color: light-dark(#08765b, #84e5bf);
 }
 .quick > .explain-result {
   grid-column: 1/-1;
   margin: 0;
 }
 .explain-option {
-  border-top: 1px solid #bed5cc;
+  border-top: 1px solid light-dark(#bed5cc, #42675d);
   margin-top: 1rem;
   padding-top: 0.75rem;
 }

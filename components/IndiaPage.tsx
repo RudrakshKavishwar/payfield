@@ -444,7 +444,7 @@ export function IndiaPage({ path }: { path: string }) {
           ) : (
             <>
               {example && <Summary example={example} />}
-              <p>
+              <p id="method">
                 {instructions[tool]} {estimate(path)}
               </p>
               <CalculatorShell

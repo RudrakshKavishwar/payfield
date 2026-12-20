@@ -1,4 +1,5 @@
 "use client";
+import { Prepayment } from "./Prepayment";
 import { Amounts, IndiaJump } from "./IndiaExtras";
 import { Fragment, useSyncExternalStore } from "react";
 import { ResultTools } from "./ResultTools";
@@ -173,7 +174,9 @@ function Form({ india, values }: { india: Tool; values?: Values }) {
         {renderFields(fields.filter(([k]) => !extra.includes(k)))}
         {extra.length > 0 && (
           <details>
-            <summary>Advanced settings</summary>
+            <summary>
+              Advanced settings{india === "emi" ? " · Fees and prepayment" : ""}
+            </summary>
             {renderFields(fields.filter(([k]) => extra.includes(k)))}
           </details>
         )}{" "}
@@ -182,6 +185,9 @@ function Form({ india, values }: { india: Tool; values?: Values }) {
         <h2>
           Results <EstimateLabel />
         </h2>
+        <a className="method-link" href="#method">
+          How we calculate
+        </a>
         <div aria-live="polite">
           {error ? (
             <p className="error" role="alert">
@@ -198,6 +204,7 @@ function Form({ india, values }: { india: Tool; values?: Values }) {
         </div>
         {result && (
           <>
+            <Prepayment plan={result.prepayment} once />
             <ResultTools kind={india} result={result} />
             <ExplainResult kind={india} result={result} />
           </>

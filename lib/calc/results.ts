@@ -1,3 +1,4 @@
+import { compareLoan, prepayment } from "./prepayment";
 import { compareCountries } from "./india-vs-us-salary";
 import { inflationResult } from "./inflation";
 import { trend, type Trend } from "./trend";
@@ -32,6 +33,7 @@ type Table = {
   links?: string[];
 };
 export type Result = {
+  prepayment?: ReturnType<typeof prepayment>;
   comparison?: ReturnType<typeof compareCountries>["comparison"];
   chart?: Trend;
   metrics: Record<string, string>;
@@ -100,6 +102,13 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
     case "student-loan-payoff": {
       const a = studentLoan(v.balance, v.apr, years, v.extra, v.start);
       return {
+        prepayment: prepayment(
+          a.rows.length + a.sooner,
+          a.rows.length,
+          a.interest.plus(a.saved),
+          a.interest,
+          usd,
+        ),
         chart: trend(
           "Remaining loan",
           "Month",
@@ -263,6 +272,7 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
         v.start,
       );
       return {
+        prepayment: compareLoan(a, v.apr, years * 12, v.start, usd),
         metrics: {
           ...dollars({
             "First monthly outlay": a.first,
@@ -294,11 +304,13 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
         +v.months,
         v.start,
         v.creditTrade === "net",
+        v.extra,
       );
       return {
         metrics: {
           ...dollars({
             "Monthly payment": a.payment,
+            "First payment with extra": a.rows[0]?.payment ?? 0,
             "Amount financed": a.principal,
             "Sales tax": a.sales,
             "Total interest": a.interest,
@@ -311,6 +323,7 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           [a.principal, ...a.rows.map((x) => x.balance)],
           usd,
         ),
+        prepayment: compareLoan(a, v.apr, +v.months, v.start, usd),
         table: loanTable(a.rows),
       };
     }

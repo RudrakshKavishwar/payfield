@@ -3,8 +3,8 @@
   grid-template-columns: 1.2fr 1fr;
   gap: clamp(20px, 3vw, 44px);
   padding: clamp(14px, 3vw, 34px);
-  background: #edf5ed;
-  border: 1px solid #d1dfd5;
+  background: light-dark(#edf5ed, #193f37);
+  border: 1px solid light-dark(#d1dfd5, #42675d);
   border-radius: 22px;
   scroll-margin-top: 96px;
 }
@@ -25,7 +25,7 @@
   margin-top: 6px;
   width: 100%;
   min-width: 0;
-  background: white;
+  background: light-dark(white, #15342e);
   min-height: 46px;
   border: 1px solid #9bbcac;
   border-radius: 10px;
@@ -82,7 +82,7 @@
   gap: 10px;
 }
 .state-pair > div {
-  background: white;
+  background: light-dark(white, #15342e);
   padding: clamp(8px, 1vw, 16px);
   border-radius: 14px;
   overflow-wrap: anywhere;
@@ -115,7 +115,7 @@
   gap: 8px;
   justify-content: space-between;
   flex-wrap: wrap;
-  border-bottom: 1px solid #ceddd4;
+  border-bottom: 1px solid light-dark(#ceddd4, #42675d);
   padding: 18px 0;
   text-decoration: none;
 }
@@ -123,7 +123,7 @@
   text-decoration: underline;
 }
 .popular-money span {
-  color: #076750;
+  color: light-dark(#076750, #84e5bf);
 }
 @media (max-width: 920px) {
   .pay-atlas {

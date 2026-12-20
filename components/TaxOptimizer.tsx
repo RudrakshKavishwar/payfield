@@ -165,6 +165,9 @@ export function TaxOptimizer() {
         <h2>
           Compare regimes <EstimateLabel />
         </h2>
+        <a className="method-link" href="#method">
+          How we calculate
+        </a>
         {result ? (
           <>
             <div aria-live="polite">

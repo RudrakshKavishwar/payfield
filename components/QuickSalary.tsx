@@ -146,6 +146,12 @@ function SalaryForm({
           <h3>
             Monthly take-home <EstimateLabel />
           </h3>
+          <Link
+            className="method-link"
+            href="/in/calculators/in-hand-salary#method"
+          >
+            How we calculate
+          </Link>
           <div aria-live="polite">
             {error ? (
               <span>{error}</span>

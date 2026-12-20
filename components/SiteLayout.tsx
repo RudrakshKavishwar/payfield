@@ -1,3 +1,4 @@
+import { OfflineNotice } from "./AppOptions";
 import { ExplainEnabled } from "./ExplainResult";
 import { Header } from "./Header";
 import { WebAnalytics } from "./WebAnalytics";
@@ -6,6 +7,9 @@ import { ConsentBanner } from "@/components/ConsentBanner";
 import Link from "next/link";
 import "@/app/globals.css";
 export const metadata = {
+  manifest: "/manifest.webmanifest",
+  icons: { icon: "/icon.svg", apple: "/payfield-180.png" },
+  appleWebApp: { capable: true, title: "Payfield" },
   other: {
     "google-adsense-account": "ca-pub-6114166891346064",
   },
@@ -21,12 +25,19 @@ export default function Layout({
   india?: boolean;
 }) {
   return (
-    <html lang={india ? "en-IN" : "en-US"}>
+    <html lang={india ? "en-IN" : "en-US"} suppressHydrationWarning>
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{const t=localStorage.getItem('payfield-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}",
+          }}
+        />
         <a className="sr-only focus:not-sr-only" href="#content">
           Skip to content
         </a>
         <Header india={india} />
+        <OfflineNotice />
         <main className="wrap" id="content">
           <ExplainEnabled value={process.env.AI_EXPLAIN_ENABLED === "true"}>
             {children}

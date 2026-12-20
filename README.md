@@ -6,6 +6,14 @@ US finance and career tools built with Next.js App Router, strict TypeScript, Ta
 
 Use Node 24 and pnpm 10.15.1. From the site directory run `pnpm install --frozen-lockfile` followed by `pnpm dev`. Open http://localhost:3000.
 
+## Install and test offline
+
+For mobile layout and theme changes use `pnpm dev --webpack`. For installation and offline checks, configure the publication settings below, stop the development server and run `pnpm build` followed by `pnpm start`. Use localhost or HTTPS. A phone browsing a computer's plain HTTP network address cannot register the worker. For a local phone test use a trusted HTTPS development origin.
+
+Open the menu and choose **Install Payfield** or use the browser’s Add to Home Screen command. Wait for **Offline ready** before disconnecting. Reload the home page offline to see the saved calculator list. US salary-to-hourly, India EMI and both inflation pages support offline navigation at their standard URLs. Reconnect and reload for updated content. Online-only features include tax estimates, search and AI requests.
+
+The production worker fetches only the allowlisted public page templates and their static assets for storage. It uses a new cache each build and retires older versions when the new worker activates. Close older tabs to allow activation. No user inputs are saved by the worker. Clear site data to reset stored files and theme preference. Use a separate browser profile for development if you already installed the production build on that origin.
+
 ## Publication settings
 
 Set SITE_NAME, SITE_URL (the public HTTPS origin) and CONTACT_EMAIL in your shell or local .env.local before a production build. All three are required and public. Legacy author fields are optional and ignored. Empty values or .example placeholders fail production builds. Development defaults are for local use only. For Playwright export the same values in the test shell.

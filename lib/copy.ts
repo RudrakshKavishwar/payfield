@@ -145,7 +145,7 @@ export const copy: Record<Slug, [string, Slug[], ...string[][]]> = {
     ],
   ],
   "auto-loan": [
-    "Amount financed = price − trade-in − cash down + sales tax + financed fees. Monthly payment = P × r ÷ (1 − (1 + r)⁻ⁿ), with r = annual rate ÷ 1200 and n in months. At zero interest, divide P by n.",
+    "Amount financed = price − trade-in − cash down + sales tax + financed fees. Monthly payment = P × r ÷ (1 − (1 + r)⁻ⁿ), with r = annual rate ÷ 1200 and n in months. At zero interest, divide P by n. Extra principal reduces the remaining balance each month. We compare interest and payoff time against the same loan without extra payments.",
     ["mortgage", "debt-payoff", "paycheck"],
     [
       "Does a trade-in reduce sales tax?",

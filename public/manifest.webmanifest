@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Payfield – Financial Calculators",
+  "short_name": "Payfield",
+  "description": "Salary, tax and loan calculators for India and the US.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#103f37",
+  "theme_color": "#103f37",
+  "icons": [
+    {
+      "src": "/payfield-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/payfield-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "India calculators",
+      "url": "/in"
+    },
+    {
+      "name": "US calculators",
+      "url": "/#calculators"
+    }
+  ]
+}

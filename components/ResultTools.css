@@ -2,9 +2,9 @@
 .result-share {
   margin: 1.25rem 0;
   padding: 1rem;
-  background: #f3f8f4;
+  background: light-dark(#f3f8f4, #193f37);
   border-radius: 1rem;
-  color: #103f37;
+  color: light-dark(#103f37, #eaf6ee);
   min-width: 0;
 }
 .result-trend .plot {
