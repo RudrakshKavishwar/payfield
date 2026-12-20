@@ -175,6 +175,13 @@
     display: none;
   }
 }
+@media (max-width: 640px) {
+  .ask-launch {
+    position: fixed;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+}
 @media (max-width: 510px) {
   .ask-launch {
     padding: 0 10px;
