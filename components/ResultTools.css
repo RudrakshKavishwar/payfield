@@ -14,6 +14,7 @@
   touch-action: pan-y;
 }
 .result-trend i {
+  clip-path: none;
   position: absolute;
   transform: translate(-50%, -50%);
   background: #ffbe4b;

@@ -31,6 +31,7 @@ type FileRecord = { readonly verified: boolean };
 type Inputs = readonly FileRecord[];
 const india: Record<IndiaTool, Inputs> = {
   "buy-vs-rent": [],
+  inflation: [],
   "sip-goal": [],
   swp: [],
   "income-tax": [tax, hra],
@@ -46,6 +47,7 @@ const india: Record<IndiaTool, Inputs> = {
 };
 const payroll = [federal, fica, ...states];
 const us: Record<Slug, Inputs> = {
+  inflation: [],
   "student-loan-payoff": [],
   paycheck: [...payroll, retirement],
   "salary-after-tax-by-state": payroll,

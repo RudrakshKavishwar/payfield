@@ -20,7 +20,7 @@ test("quick salary carries its estimate to the full calculator", async ({
 });
 test("popular links and compact salary browser", async ({ page }) => {
   await page.goto("/in");
-  await expect(page.locator("#calculators .site-card")).toHaveCount(13);
+  await expect(page.locator("#calculators .site-card")).toHaveCount(14);
   await expect(page.locator("#guides .site-card")).toHaveCount(9);
   const examples = page.locator("#examples");
   for (const n of [5, 8, 10, 15, 20, 30, 50])

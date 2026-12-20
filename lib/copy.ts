@@ -1,5 +1,29 @@
 import type { Slug } from "./tools";
 export const copy: Record<Slug, [string, Slug[], ...string[][]]> = {
+  inflation: [
+    "Multiply today’s cost by (1 + annual rate / 100) raised to the number of years. Divide the same starting amount by that growth factor to measure the future buying power of cash in today’s dollars.",
+    ["compound-interest", "retirement-401k"],
+    [
+      "Is the starting rate a forecast?",
+      "It is an editable example. Try several rates to see how sensitive the results are.",
+    ],
+    [
+      "What does the chart show?",
+      "Each point shows how much a fixed cash balance could buy in that year, expressed in today’s dollars.",
+    ],
+    [
+      "Why are the percentages different?",
+      "Price growth uses the starting price as its base. Purchasing power depends on the reciprocal of the price growth factor.",
+    ],
+    [
+      "What happens at zero inflation?",
+      "The cost of the basket and the buying power of cash stay unchanged.",
+    ],
+    [
+      "Can I model an investment?",
+      "This calculator assumes cash earns no interest. Use the compound interest calculator to model investment growth separately.",
+    ],
+  ],
   "student-loan-payoff": [
     "We calculate a fixed monthly payment on the current balance using the annual interest rate divided by twelve. Each month interest comes first, then principal and your extra payment. Compare total interest and the last payment month with the original schedule.",
     ["debt-payoff", "compound-interest"],

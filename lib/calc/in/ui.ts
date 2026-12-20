@@ -1,3 +1,4 @@
+import { inflationResult } from "../inflation";
 import { trend, type Trend } from "../trend";
 import { housing } from "./buy-vs-rent";
 import { swp } from "./swp";
@@ -40,6 +41,11 @@ const yes = ["No", "Yes"],
     ["qualifies", "Higher home limit eligible?", "No", yes],
   ];
 export const forms: Record<Tool, Field[]> = {
+  inflation: [
+    ["amount", "Amount today (₹)", "100000"],
+    ["rate", "Assumed annual inflation (%)", "5"],
+    years,
+  ],
   "sip-goal": [
     ["target", "Target amount (₹)", "10000000"],
     opening,
@@ -203,6 +209,10 @@ export function compute(tool: Tool, v: Values): Output {
     Object.entries(pairs).map(([k, x]) => [k, inr(x)]);
   const n = Number(v.years);
   switch (tool) {
+    case "inflation": {
+      const { metrics, chart } = inflationResult(v.amount, v.rate, n, inr);
+      return { items: Object.entries(metrics), chart };
+    }
     case "sip-goal": {
       const r = sipGoal(v.target, v.opening, v.rate, n);
       return {

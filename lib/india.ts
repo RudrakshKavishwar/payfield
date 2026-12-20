@@ -2,6 +2,10 @@ import pf from "../data/in/employment.json";
 import professional from "../data/in/professional-tax.json";
 import ppf from "../data/in/ppf.json";
 export const tools = {
+  inflation: [
+    "Inflation calculator for India",
+    "Project the future cost of your expenses and track the purchasing power of a fixed rupee amount.",
+  ],
   "buy-vs-rent": [
     "Buy vs rent calculator",
     "Compare home equity with renting and investing the difference over your chosen holding period.",

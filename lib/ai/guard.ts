@@ -32,7 +32,13 @@ export function parseFacts(body: unknown): Facts | null {
   const fields = templates[kind].fields;
   if (Object.keys(body.figures).length !== fields.length) return null;
   const figures: Record<string, string> = {};
-  const money = allToolKeys.includes(kind as IndiaTool) ? inr : usd;
+  // Both inflation routes use the same fields. Require one currency throughout.
+  const first = body.figures[fields[0]];
+  const indian =
+    kind === "inflation"
+      ? typeof first === "string" && first.startsWith("₹")
+      : allToolKeys.includes(kind as IndiaTool);
+  const money = indian ? inr : usd;
   for (const key of fields) {
     const raw = body.figures[key];
     if (

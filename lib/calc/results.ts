@@ -1,3 +1,4 @@
+import { inflationResult } from "./inflation";
 import { trend, type Trend } from "./trend";
 import { studentLoan } from "./student-loan";
 import { total, usd, percent, check, type Value } from "./money";
@@ -80,6 +81,11 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
     years = Number(v.years),
     status = v.status as Pay["status"];
   switch (slug) {
+    case "inflation":
+      return {
+        ...inflationResult(v.amount, v.rate, years, usd),
+        note: "The starting inflation rate is an example. The chart assumes a fixed cash balance with no interest. Move the slider to inspect each year.",
+      };
     case "student-loan-payoff": {
       const a = studentLoan(v.balance, v.apr, years, v.extra, v.start);
       return {

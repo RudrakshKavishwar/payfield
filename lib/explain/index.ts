@@ -10,6 +10,15 @@ function template(fields: string[], copy: string, ...tips: string[]) {
   return { fields, copy, tips };
 }
 export const templates = {
+  inflation: template(
+    [
+      "Future cost of the same purchases",
+      "Buying power in today’s money",
+      "Buying power lost",
+    ],
+    "The same purchases would cost {0} at the end of the period. Keeping the starting amount in cash would leave you with {1} in today’s money. That represents a loss of {2} in purchasing power.",
+    "Try a shorter time horizon or a different inflation assumption.",
+  ),
   "student-loan-payoff": template(
     ["Scheduled payment", "Total interest", "Interest saved"],
     "Your scheduled payment is {0} before extra principal. The projected interest is {1}. Compared with the original term you save {2} in interest.",

@@ -1,4 +1,8 @@
 export const tools = {
+  inflation: [
+    "US inflation calculator",
+    "See what today’s purchases could cost later and how much buying power your dollars could lose.",
+  ],
   "student-loan-payoff": [
     "Student loan payoff calculator",
     "Estimate monthly payments, payoff date and interest saved with extra payments on a fixed-rate student loan.",

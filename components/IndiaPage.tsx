@@ -58,6 +58,7 @@ const faq = [
   ],
 ];
 const sources: Record<IndiaTool, string[]> = {
+  inflation: ["https://rbi.org.in/commonperson/images/FAME202426022024.pdf"],
   "buy-vs-rent": ["https://www.rbi.org.in/scripts/FAQView.aspx?Id=77"],
   "sip-goal": ["https://rbi.org.in/commonperson/images/FAME202426022024.pdf"],
   swp: ["https://rbi.org.in/commonperson/images/FAME202426022024.pdf"],
@@ -105,6 +106,8 @@ const sourceLabels: Record<string, string> = {
   [sources["lumpsum-fd-rd"][1]]: "RBI savings and banking handbook",
 };
 const instructions: Record<IndiaTool, string> = {
+  inflation:
+    "The initial rate is an editable example. Future cost equals today’s amount multiplied by (1 + annual inflation / 100) raised to the number of years. Divide by the same factor to find what a fixed rupee balance could buy in today’s money. Move the chart slider to inspect each year. Cash earns no interest in this example.",
   "buy-vs-rent":
     "Compare equal monthly budgets. The renter invests the down payment and purchase costs upfront. Whoever spends less each month invests the difference at month-end. Buying wealth includes home value less the remaining loan. Enter your own assumptions for appreciation, rent increases and investment returns. Include maintenance and property charges in ownership costs. No tax benefits or sale costs are assumed.",
   "sip-goal":
@@ -196,6 +199,7 @@ function Examples() {
   );
 }
 const captions: Record<IndiaTool, string> = {
+  inflation: "Track how far your rupees could go over time.",
   "buy-vs-rent": "Compare ownership with renting and investing.",
   "sip-goal": "Work backwards from your target amount.",
   swp: "See how withdrawals affect your balance.",
@@ -221,7 +225,14 @@ function CalculatorGroups() {
           "hra-exemption",
           "tax-saving-optimizer",
         ],
-        Investments: ["sip", "sip-goal", "swp", "lumpsum-fd-rd", "ppf"],
+        Investments: [
+          "sip",
+          "sip-goal",
+          "swp",
+          "lumpsum-fd-rd",
+          "ppf",
+          "inflation",
+        ],
         "Loans & housing": ["emi", "buy-vs-rent"],
         "Benefits & business": ["epf-gratuity", "gst"],
       }).map(([name, keys], index) => (

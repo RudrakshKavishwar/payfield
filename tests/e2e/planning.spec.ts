@@ -3,6 +3,8 @@ test("planning charts and private image preview", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   for (const route of [
+    "in/calculators/inflation",
+    "calculators/inflation",
     "in/calculators/sip-goal",
     "in/calculators/buy-vs-rent",
     "in/calculators/swp",

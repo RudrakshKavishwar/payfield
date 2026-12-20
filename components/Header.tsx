@@ -39,7 +39,11 @@ export function Header({ india }: { india: boolean }) {
                   "student-loan-payoff",
                   "debt-payoff",
                 ],
-                "Saving & investing": ["retirement-401k", "compound-interest"],
+                "Saving & investing": [
+                  "retirement-401k",
+                  "compound-interest",
+                  "inflation",
+                ],
                 "Housing & moving": ["rent-affordability", "cost-of-living"],
               }).map(([title, keys]) => (
                 <details key={title} open={title === "Salary & tax"}>
