@@ -1,4 +1,6 @@
 "use client";
+import { Amounts, IndiaJump } from "./IndiaExtras";
+import { Fragment, useSyncExternalStore } from "react";
 import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
@@ -14,13 +16,36 @@ import {
   type Values,
   type Output,
 } from "@/lib/calc/in/ui";
-export function IndiaCalculator({
-  india,
-  values,
-}: {
-  india: Tool;
-  values?: Values;
-}) {
+const presets: Record<string, { tool: Tool; fields: Values }> = {
+  salary: { tool: "in-hand-salary", fields: { ctc: "1200000" } },
+  crore: { tool: "sip-goal", fields: { target: "10000000" } },
+  home: { tool: "emi", fields: { principal: "5000000", kind: "home" } },
+  tax: { tool: "income-tax", fields: { salary: "1500000" } },
+  withdraw: {
+    tool: "swp",
+    fields: { opening: "10000000", withdrawal: "50000" },
+  },
+};
+const subscribe = () => () => {};
+export function IndiaCalculator(props: { india: Tool; values?: Values }) {
+  const key = useSyncExternalStore(
+    subscribe,
+    () => new URLSearchParams(location.search).get("example") ?? "",
+    () => "",
+  );
+  const preset = presets[key];
+  return (
+    <Form
+      key={key}
+      {...props}
+      values={
+        props.values ??
+        (preset?.tool === props.india ? preset.fields : undefined)
+      }
+    />
+  );
+}
+function Form({ india, values }: { india: Tool; values?: Values }) {
   const initial = () => ({
     ...Object.fromEntries(forms[india].map(([k, , x]) => [k, x])),
     ...values,
@@ -72,49 +97,88 @@ export function IndiaCalculator({
       </table>
     </div>
   );
+  const fields = active(india, v);
+  const advanced: Partial<Record<Tool, string[]>> = {
+    "in-hand-salary": [
+      "basic",
+      "received",
+      "cap",
+      "employer",
+      "gratuity",
+      "variable",
+    ],
+    "income-tax": ["other", "bank", "time", "professional"],
+    sip: ["step", "inflation"],
+    emi: ["fee", "extra", "month"],
+  };
+  const extra = advanced[india] ?? [];
+  function renderFields(group: typeof fields) {
+    return (
+      <div className="fieldgrid">
+        {group.map(([key, label, , options]) => {
+          const kind =
+            key === "ctc" || key === "salary"
+              ? "ctc"
+              : india === "sip" && key === "payment"
+                ? "sip"
+                : india === "emi" && key === "principal"
+                  ? "loan"
+                  : (india === "sip-goal" && key === "target") ||
+                      (india === "swp" && key === "opening")
+                    ? "goal"
+                    : undefined;
+          const update = (value: string) =>
+            set({ ...v, [key]: value, ...(key === "state" ? { pt: "" } : {}) });
+          return (
+            <Fragment key={key}>
+              <div className="in-field">
+                <label>
+                  {label}
+                  {options ? (
+                    <select
+                      value={v[key]}
+                      onChange={(e) => update(e.target.value)}
+                    >
+                      {options.map((x) => (
+                        <option key={x}>{x}</option>
+                      ))}
+                    </select>
+                  ) : (
+                    <input
+                      type="number"
+                      step="any"
+                      value={v[key]}
+                      onChange={(e) => update(e.target.value)}
+                    />
+                  )}
+                </label>
+                {kind && <Amounts kind={kind} value={v[key]} change={update} />}
+              </div>
+            </Fragment>
+          );
+        })}
+      </div>
+    );
+  }
   return (
     <div className="workspace">
-      <section className="inputs">
+      <IndiaJump />
+      <section id="india-inputs" className="inputs">
         <div className="flex justify-between items-center">
           <h2>Your inputs</h2>
           <button type="button" onClick={() => set(initial())}>
             Reset
           </button>
         </div>
-        <div className="fieldgrid">
-          {active(india, v).map(([key, label, , options]) => {
-            const update = (value: string) =>
-              set({
-                ...v,
-                [key]: value,
-                ...(key === "state" ? { pt: "" } : {}),
-              });
-            return (
-              <label key={key}>
-                {label}
-                {options ? (
-                  <select
-                    value={v[key]}
-                    onChange={(e) => update(e.target.value)}
-                  >
-                    {options.map((x) => (
-                      <option key={x}>{x}</option>
-                    ))}
-                  </select>
-                ) : (
-                  <input
-                    type="number"
-                    step="any"
-                    value={v[key]}
-                    onChange={(e) => update(e.target.value)}
-                  />
-                )}
-              </label>
-            );
-          })}
-        </div>
+        {renderFields(fields.filter(([k]) => !extra.includes(k)))}
+        {extra.length > 0 && (
+          <details>
+            <summary>Advanced settings</summary>
+            {renderFields(fields.filter(([k]) => extra.includes(k)))}
+          </details>
+        )}{" "}
       </section>
-      <section className="inputs">
+      <section id="india-results" className="inputs">
         <h2>
           Results <EstimateLabel />
         </h2>

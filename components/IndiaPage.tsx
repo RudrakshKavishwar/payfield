@@ -1,3 +1,4 @@
+import "./india-dashboard.css";
 import { IndiaHero } from "./IndiaHero";
 import { EstimateLabel } from "./EstimateLabel";
 import { QuickSalary } from "./QuickSalary";
@@ -210,16 +211,72 @@ const captions: Record<IndiaTool, string> = {
   "epf-gratuity": "Estimate retirement benefits.",
   ppf: "Track your PPF balance by year.",
 };
+function CalculatorGroups() {
+  return (
+    <section id="calculators" className="mb-8">
+      <h2>Calculators</h2>
+      {Object.entries({
+        "Salary & tax": [
+          "income-tax",
+          "in-hand-salary",
+          "hra-exemption",
+          "tax-saving-optimizer",
+        ],
+        Investments: ["sip", "sip-goal", "swp", "lumpsum-fd-rd", "ppf"],
+        "Loans & housing": ["emi", "buy-vs-rent"],
+        "Benefits & business": ["epf-gratuity", "gst"],
+      }).map(([name, keys], index) => (
+        <details className="in-category" key={name} open={index === 0}>
+          <summary>
+            {name} · {keys.length}
+          </summary>
+          <div className="card-grid">
+            {allToolKeys
+              .filter((k) => keys.includes(k))
+              .map((k) => (
+                <Card
+                  caption={captions[k]}
+                  key={k}
+                  href={"/in/calculators/" + k}
+                />
+              ))}
+          </div>
+        </details>
+      ))}
+    </section>
+  );
+}
 function Hub() {
   return (
     <>
-      <section id="calculators">
-        <h2>Calculators</h2>
-        <div className="card-grid">
-          {allToolKeys.map((k) => (
-            <Card caption={captions[k]} key={k} href={"/in/calculators/" + k} />
-          ))}
-        </div>
+      <section className="in-questions">
+        <h2>Popular financial questions</h2>
+        {[
+          ["How much is ₹12 LPA in-hand?", "in-hand-salary?example=salary"],
+          ["How much SIP will get me to ₹1 crore?", "sip-goal?example=crore"],
+          ["What is the EMI on a ₹50 lakh home loan?", "emi?example=home"],
+          [
+            "Which tax regime costs less on ₹15 lakh of salary?",
+            "income-tax?example=tax",
+          ],
+          ["How much extra will a 20% salary hike give me?", "raise"],
+          [
+            "How long could ₹1 crore last at ₹50,000 a month?",
+            "swp?example=withdraw",
+          ],
+        ].map(([q, target]) => (
+          <a
+            key={target}
+            href={
+              target === "raise"
+                ? "/in?example=raise#salary-hike"
+                : "/in/calculators/" + target
+            }
+          >
+            {q}
+            <span aria-hidden="true">→</span>
+          </a>
+        ))}
       </section>
       <Examples />
       <section id="guides">
@@ -357,7 +414,9 @@ export function IndiaPage({ path }: { path: string }) {
       ) : (
         <>
           <IndiaHero />
-          <QuickSalary />
+          <QuickSalary>
+            <CalculatorGroups />
+          </QuickSalary>
         </>
       )}
       <p>

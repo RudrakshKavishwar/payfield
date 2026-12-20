@@ -8,6 +8,7 @@ import {
 } from "@/lib/calc/in/tax-optimizer-view";
 import { EstimateLabel } from "./EstimateLabel";
 import { ResultTools } from "./ResultTools";
+import { IndiaJump } from "./IndiaExtras";
 import { ExplainResult } from "./ExplainResult";
 import hra from "@/data/in/hra.json";
 
@@ -97,7 +98,8 @@ export function TaxOptimizer() {
   }
   return (
     <div className="workspace">
-      <section className="inputs">
+      <IndiaJump />
+      <section id="india-inputs" className="inputs">
         <div className="flex items-center justify-between">
           <h2>Your inputs</h2>
           <button type="button" onClick={() => set(defaults)}>
@@ -159,7 +161,7 @@ export function TaxOptimizer() {
           </fieldset>
         ))}
       </section>
-      <section className="inputs">
+      <section id="india-results" className="inputs">
         <h2>
           Compare regimes <EstimateLabel />
         </h2>

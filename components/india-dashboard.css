@@ -1,0 +1,217 @@
+.india .in-dashboard,
+.india .in-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.india .in-dashboard {
+  margin: 0 0 32px;
+  font-variant-numeric: tabular-nums;
+}
+.india .in-panel {
+  border: 1px solid #c8dcd1;
+  border-radius: 20px;
+  background: #fff;
+  padding: clamp(14px, 2vw, 26px);
+}
+.india .in-panel h2 {
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  margin: 0 0 18px;
+}
+.india .in-panel h3 {
+  font-size: 1.1rem;
+  margin: 0 0 15px;
+}
+.india .in-panel p {
+  font-size: 0.9rem;
+  margin: 14px 0;
+}
+.india .in-pair {
+  gap: 10px;
+}
+.india .in-pair > div {
+  background: #f6f7f3;
+  padding: clamp(10px, 1.2vw, 18px);
+  border-radius: 14px;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.india .in-pair .in-best {
+  background: #e1f4e9;
+  box-shadow: inset 0 0 0 1px #78b29b;
+}
+.india .in-panel b {
+  display: block;
+  font-size: clamp(0.95rem, 1.5vw, 1.3rem);
+  margin-bottom: 12px;
+}
+.india .in-panel .in-verdict {
+  background: #103f37;
+  color: white;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+.india .in-verdict b {
+  color: #ffca66;
+  margin: 0;
+}
+.india #salary-hike {
+  grid-column: 1/-1;
+  scroll-margin-top: 90px;
+}
+.india #salary-hike input {
+  margin-bottom: 12px;
+  min-width: 0;
+  width: 100%;
+  font-size: 16px;
+  padding: 8px;
+}
+.india .in-panel .regimes {
+  background: #eff5f1;
+  display: flex;
+}
+.india .in-panel button,
+.india .in-category summary {
+  cursor: pointer;
+  min-height: 44px;
+}
+.india .ctc-strip {
+  height: 15px;
+  border-radius: 10px;
+  display: flex;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.india .ctc-row {
+  display: grid;
+  grid-template-columns: 9px 1fr auto minmax(32%, auto);
+  gap: 7px;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  font-size: 0.88rem;
+  border-radius: 9px;
+  padding: 6px;
+  overflow-wrap: anywhere;
+}
+.india .ctc-row[aria-pressed="true"] {
+  background: #e1f4e9;
+}
+.india .ctc-row .ctc-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.india .ctc-row b {
+  font-size: inherit;
+  text-align: right;
+  margin: 0;
+}
+.india .in-chips {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.india .in-chips button,
+.india .raise-button {
+  cursor: pointer;
+  padding: 6px 11px;
+  min-height: 40px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  background: white;
+  color: #103f37;
+  border: 1px solid #9ebfb1;
+  border-radius: 24px;
+}
+.india .raise-button {
+  margin: 14px 0;
+}
+.india .in-chips button:is(:hover, [aria-pressed="true"]),
+.india .raise-button:hover {
+  background: #103f37;
+  color: white;
+}
+.india .in-questions {
+  margin: 36px 0;
+}
+.india .in-questions a {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  gap: 16px;
+  border-bottom: 1px solid #ceddd4;
+  text-decoration: none;
+  font-weight: 600;
+}
+.india .in-questions a:hover {
+  text-decoration: underline;
+}
+.india .in-category summary {
+  font-size: 1.15rem;
+  padding-block: 15px;
+}
+.india .in-category .card-grid {
+  margin-bottom: 18px;
+}
+.india .india-jump {
+  display: none;
+}
+.india .in-field {
+  min-width: 0;
+}
+@media (max-width: 850px) {
+  .india .in-dashboard {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .india .india-jump {
+    display: flex;
+    position: sticky;
+    top: 66px;
+    background: #103f37;
+    border-radius: 14px;
+    padding: 4px;
+    z-index: 4;
+  }
+  .india .india-jump a {
+    flex: 1;
+    text-align: center;
+    color: white;
+    min-height: 44px;
+    align-content: center;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .india .workspace > #india-results {
+    display: block;
+  }
+  .india #india-inputs,
+  .india #india-results {
+    scroll-margin-top: 132px;
+  }
+  .india .workspace :is(input, select, button, summary),
+  .india .in-chips button,
+  .india .regimes button {
+    min-height: 44px;
+  }
+  .india .workspace :is(input, select) {
+    font-size: 16px;
+  }
+  .india .ctc-row {
+    font-size: 0.78rem;
+    gap: 5px;
+  }
+  .india #salary-hike .in-pair {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 850px) and (prefers-reduced-motion: no-preference) {
+  html:has(.india .india-jump) {
+    scroll-behavior: smooth;
+  }
+}

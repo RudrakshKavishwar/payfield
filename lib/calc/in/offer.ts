@@ -3,8 +3,8 @@ import { inr } from "./money";
 import type { Values } from "./ui";
 import type { Offer } from "../offers";
 // Use the full salary form, including the old-regime claims, before formatting.
-export function indiaOffer(v: Values): Offer {
-  const { annual: a } = inHandSalary({
+export function salaryFromFields(v: Values) {
+  return inHandSalary({
     age: Number(v.age),
     section80C: v.savings,
     healthFamily: v.family,
@@ -31,6 +31,9 @@ export function indiaOffer(v: Values): Offer {
     gratuityCost: v.gratuity,
     variable: v.variable,
   });
+}
+export function indiaOffer(v: Values): Offer {
+  const { annual: a } = salaryFromFields(v);
   return {
     grossLabel: "CTC",
     gross: a.ctc,
