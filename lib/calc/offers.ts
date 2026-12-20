@@ -61,8 +61,11 @@ export function compareOffers(a: Offer, b: Offer, left: Extras, right: Extras) {
     "Extra benefits",
   ];
   const difference = second.cash.minus(first.cash);
+  const change = b.parts[0][1].minus(a.parts[0][1]);
   const monthly = difference.abs().div(12);
   return {
+    monthlyChange: a.format(change.div(12)),
+    annualChange: a.format(change),
     rows: labels.map((label, i) => [
       label,
       a.format(first.rows[i]),

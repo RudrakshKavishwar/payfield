@@ -58,6 +58,9 @@ const faq = [
   ],
 ];
 const sources: Record<IndiaTool, string[]> = {
+  "buy-vs-rent": ["https://www.rbi.org.in/scripts/FAQView.aspx?Id=77"],
+  "sip-goal": ["https://rbi.org.in/commonperson/images/FAME202426022024.pdf"],
+  swp: ["https://rbi.org.in/commonperson/images/FAME202426022024.pdf"],
   "tax-saving-optimizer": [tax.source, ...tax.data.references, hra.source],
   "income-tax": [tax.source, ...tax.data.references, hra.source],
   "in-hand-salary": [
@@ -102,6 +105,11 @@ const sourceLabels: Record<string, string> = {
   [sources["lumpsum-fd-rd"][1]]: "RBI savings and banking handbook",
 };
 const instructions: Record<IndiaTool, string> = {
+  "buy-vs-rent":
+    "Compare equal monthly budgets. The renter invests the down payment and purchase costs upfront. Whoever spends less each month invests the difference at month-end. Buying wealth includes home value less the remaining loan. Enter your own assumptions for appreciation, rent increases and investment returns. Include maintenance and property charges in ownership costs. No tax benefits or sale costs are assumed.",
+  "sip-goal":
+    "Enter a future target and existing savings. ₹1 crore is ₹1,00,00,000. Each SIP instalment goes in at the beginning of the month. The annual return is an assumption, not a guarantee. Taxes, inflation and fees are excluded.",
+  swp: "Model a systematic withdrawal plan with fixed month-end withdrawals. A constant effective annual return is converted to a monthly rate. Actual market returns vary and losses early in the plan can shorten its life. No taxes or fees are deducted.",
   "tax-saving-optimizer":
     "Use annual rupee figures. Start with confirmed deductions, then enter optional amounts to see whether the cheaper regime changes.",
   "income-tax":
@@ -188,6 +196,9 @@ function Examples() {
   );
 }
 const captions: Record<IndiaTool, string> = {
+  "buy-vs-rent": "Compare ownership with renting and investing.",
+  "sip-goal": "Work backwards from your target amount.",
+  swp: "See how withdrawals affect your balance.",
   "tax-saving-optimizer": "Find your deduction break-even point.",
   "income-tax": "Compare old and new regime tax.",
   "in-hand-salary": "See what lands in your bank.",
@@ -420,7 +431,8 @@ export function IndiaPage({ path }: { path: string }) {
                 (k) =>
                   k !== guide &&
                   (guides[k][1] === tool ||
-                    (tool === "lumpsum-fd-rd" && k === "sip-vs-lumpsum")),
+                    (["lumpsum-fd-rd", "sip-goal", "swp"].includes(tool) &&
+                      k === "sip-vs-lumpsum")),
               )
               .map((k) => (
                 <Link key={k} href={"/in/guides/" + k}>

@@ -1,4 +1,5 @@
 "use client";
+import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import { PayInsights } from "./PayInsights";
 import { usOffer } from "@/lib/calc/us-offer";
@@ -283,6 +284,7 @@ export function USCalculator({
         {result ? (
           <>
             <ResultCard result={result} />
+            <ResultTools kind={slug} result={result} />
             <ExplainResult kind={slug} result={result} />
           </>
         ) : (

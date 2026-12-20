@@ -7,6 +7,7 @@ import {
   comparison,
 } from "@/lib/calc/in/tax-optimizer-view";
 import { EstimateLabel } from "./EstimateLabel";
+import { ResultTools } from "./ResultTools";
 import { ExplainResult } from "./ExplainResult";
 import hra from "@/data/in/hra.json";
 
@@ -186,7 +187,16 @@ export function TaxOptimizer() {
               columns={["Annual", "Old", "New"]}
               rows={result.rows}
             />
-            <ExplainResult kind="tax-saving-optimizer" result={result.output} />
+            <>
+              <ResultTools
+                kind={"tax-saving-optimizer"}
+                result={result.output}
+              />
+              <ExplainResult
+                kind="tax-saving-optimizer"
+                result={result.output}
+              />
+            </>
             <h3 className="font-bold">Savings by deduction</h3>
             <p>
               Ranked by the tax saved on the next rupee of eligible claim. A

@@ -2,6 +2,18 @@ import pf from "../data/in/employment.json";
 import professional from "../data/in/professional-tax.json";
 import ppf from "../data/in/ppf.json";
 export const tools = {
+  "buy-vs-rent": [
+    "Buy vs rent calculator",
+    "Compare home equity with renting and investing the difference over your chosen holding period.",
+  ],
+  "sip-goal": [
+    "SIP goal calculator",
+    "Find the monthly SIP needed to reach a savings goal, including your existing investments.",
+  ],
+  swp: [
+    "SWP calculator",
+    "Estimate how long monthly withdrawals can last and how much may remain invested.",
+  ],
   "income-tax": [
     "Income tax calculator for India",
     "Compare resident salary tax under the old and new regimes, including rebates, marginal relief and cess.",

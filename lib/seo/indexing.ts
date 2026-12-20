@@ -30,6 +30,9 @@ import { guides as usGuides } from "../guides";
 type FileRecord = { readonly verified: boolean };
 type Inputs = readonly FileRecord[];
 const india: Record<IndiaTool, Inputs> = {
+  "buy-vs-rent": [],
+  "sip-goal": [],
+  swp: [],
   "income-tax": [tax, hra],
   "tax-saving-optimizer": [tax, hra],
   "in-hand-salary": [tax, hra, employment, professional],
@@ -43,6 +46,7 @@ const india: Record<IndiaTool, Inputs> = {
 };
 const payroll = [federal, fica, ...states];
 const us: Record<Slug, Inputs> = {
+  "student-loan-payoff": [],
   paycheck: [...payroll, retirement],
   "salary-after-tax-by-state": payroll,
   "retirement-401k": [retirement],

@@ -10,6 +10,26 @@ function template(fields: string[], copy: string, ...tips: string[]) {
   return { fields, copy, tips };
 }
 export const templates = {
+  "student-loan-payoff": template(
+    ["Scheduled payment", "Total interest", "Interest saved"],
+    "Your scheduled payment is {0} before extra principal. The projected interest is {1}. Compared with the original term you save {2} in interest.",
+    "Try a smaller monthly extra payment.",
+  ),
+  "buy-vs-rent": template(
+    ["Buyer wealth", "Renter wealth"],
+    "Buying leaves estimated wealth of {0}. Renting leaves {1}. Both scenarios invest the difference in monthly costs.",
+    "Try a shorter holding period.",
+  ),
+  "sip-goal": template(
+    ["Monthly SIP", "Projected value"],
+    "Your estimated monthly SIP is {0}. The projected final value is {1}. Your existing balance also earns the assumed return.",
+    "Test a lower return.",
+  ),
+  swp: template(
+    ["Total withdrawn", "Closing balance"],
+    "The plan pays out {0} in total. The projected balance ends at {1}. Withdrawals stop when funds run out.",
+    "Try reducing the monthly withdrawal.",
+  ),
   "tax-saving-optimizer": template(
     ["Old tax", "New tax", "Tax difference", "Additional saving"],
     "With your available claims, annual tax is {0} under the old regime and {1} under the new regime. {comparison} The gap is {2}. Compared with the lower tax using only existing claims, the extra room reduces your best available tax by {3}.",

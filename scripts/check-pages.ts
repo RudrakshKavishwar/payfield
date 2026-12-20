@@ -107,7 +107,7 @@ for (const [hub, expected] of Object.entries({
   "take-home-pay": 51,
   "salary-needed-to-rent": 50,
   "cost-of-living": 30,
-  calculators: 10,
+  calculators: 11,
   guides: 10,
 })) {
   const files = readdirSync(output(hub, true)).filter((f) =>
@@ -152,7 +152,7 @@ const indiaGroups: Record<string, Record<string, string>> = {
   emi: {},
 };
 for (const [folder, count] of Object.entries({
-  calculators: 10,
+  calculators: 13,
   "in-hand-salary": 25,
   guides: 9,
   emi: 6,

@@ -63,6 +63,13 @@ const rate = f("rate", "Annual return (%)", 6),
   cash = f("balance", "Starting balance ($)", 10000);
 const cities = Object.fromEntries(metros.map((m) => [m.slug, m.name]));
 export const fields: Record<Slug, Field[]> = {
+  "student-loan-payoff": [
+    f("balance", "Current loan balance ($)", 30000),
+    f("apr", "Annual interest rate (%)", 6),
+    f("years", "Remaining term (years)", 10),
+    f("extra", "Extra monthly principal ($)", 100),
+    start,
+  ],
   paycheck: [
     basis,
     pay,

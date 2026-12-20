@@ -26,8 +26,8 @@ test("India pages have the right language, warnings, sitemap policy and layouts"
   await page.goto("/");
   await page.getByRole("link", { name: "India", exact: true }).click();
   await expect(page).toHaveURL(/\/in$/);
-  expect(paths).toHaveLength(51);
-  expect(toolKeys).toHaveLength(10);
+  expect(paths).toHaveLength(54);
+  expect(toolKeys).toHaveLength(13);
   for (const path of paths) {
     const res = await page.goto(path, { waitUntil: "domcontentloaded" });
     expect(res?.status(), path).toBe(200);
@@ -123,7 +123,7 @@ test("each India form updates results and preserves manual choices", async ({
     await expect(result.locator("strong")).not.toHaveText(previous);
     await expect(result).toBeVisible();
     if (key === "emi") {
-      await page.locator("main summary").click();
+      await page.getByText("Full amortization schedule").click();
       await expect(page.locator("tbody tr")).toHaveCount(240);
     }
   }

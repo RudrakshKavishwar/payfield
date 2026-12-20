@@ -16,6 +16,7 @@ export function retirement(
     employee = d(0),
     employer = d(0),
     firstOver = 0;
+  const balances = [balance];
   const limit = rules.data.employeeContributionLimit;
   check(limit !== null, "Annual contribution limit missing.");
   const raise = pct(growth).plus(1),
@@ -31,9 +32,11 @@ export function retirement(
     employee = employee.plus(saved);
     employer = employer.plus(company);
     balance = balance.mul(gain).plus(saved).plus(company);
+    balances.push(balance);
     pay = pay.mul(raise);
   }
   return {
+    balances,
     balance,
     real: balance.div(pct(inflation).plus(1).pow(years)),
     employee,

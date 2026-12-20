@@ -1,5 +1,29 @@
 import type { Slug } from "./tools";
 export const copy: Record<Slug, [string, Slug[], ...string[][]]> = {
+  "student-loan-payoff": [
+    "We calculate a fixed monthly payment on the current balance using the annual interest rate divided by twelve. Each month interest comes first, then principal and your extra payment. Compare total interest and the last payment month with the original schedule.",
+    ["debt-payoff", "compound-interest"],
+    [
+      "Which balance should I enter?",
+      "Use the outstanding amount when repayment starts. Include interest already added to principal.",
+    ],
+    [
+      "Does this model forgiveness?",
+      "No. The schedule assumes full repayment and excludes forgiveness and income-driven plans.",
+    ],
+    [
+      "What if interest accrues daily?",
+      "This is a monthly approximation. Your servicer’s daily accrual and payment dates can change the total.",
+    ],
+    [
+      "Can the last payment be smaller?",
+      "Yes. The schedule stops when the remaining principal and interest are paid.",
+    ],
+    [
+      "How are extra payments applied?",
+      "This model assumes the extra amount reduces principal each month without changing future due dates.",
+    ],
+  ],
   paycheck: [
     "Annual gross = salary or hourly wage × weekly hours × 52. Federal taxable income = max(0, gross − traditional 401(k) − annual health and other pre-tax deductions − standard deduction). Apply each marginal rate to its band, then subtract nonrefundable credits down to zero. Payroll wages exclude Section 125 health only. Subtract contributions, premiums, other deductions and all taxes from gross and divide by 52, 26, 24 or 12 checks.",
     ["salary-after-tax-by-state", "salary-hourly", "retirement-401k"],

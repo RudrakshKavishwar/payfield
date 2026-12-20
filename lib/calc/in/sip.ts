@@ -11,15 +11,18 @@ export function sip(v: {
   let invested = d(0),
     value = d(0),
     payment = amount(v.monthly);
-  const years = count(v.years);
+  const years = count(v.years),
+    balances = [value];
   for (let y = 0; y < years; y++) {
     for (let m = 0; m < 12; m++) {
       invested = invested.plus(payment);
       value = value.plus(payment).mul(growth);
     }
+    balances.push(value);
     payment = payment.mul(step);
   }
   return {
+    balances,
     invested,
     value,
     gain: value.minus(invested),

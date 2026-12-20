@@ -1,4 +1,6 @@
-import { usd, percent, check, type Value } from "./money";
+import { trend, type Trend } from "./trend";
+import { studentLoan } from "./student-loan";
+import { total, usd, percent, check, type Value } from "./money";
 import type { Slug } from "../tools";
 import {
   worksheets,
@@ -28,6 +30,7 @@ type Table = {
   links?: string[];
 };
 export type Result = {
+  chart?: Trend;
   metrics: Record<string, string>;
   note?: string;
   table?: Table;
@@ -77,6 +80,29 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
     years = Number(v.years),
     status = v.status as Pay["status"];
   switch (slug) {
+    case "student-loan-payoff": {
+      const a = studentLoan(v.balance, v.apr, years, v.extra, v.start);
+      return {
+        chart: trend(
+          "Remaining loan",
+          "Month",
+          [a.principal, ...a.rows.map((x) => x.balance)],
+          usd,
+        ),
+        metrics: {
+          ...dollars({
+            "Scheduled payment": a.payment,
+            "First payment with extra": a.rows[0].payment,
+            "Total interest": a.interest,
+            "Interest saved": a.saved,
+          }),
+          "Months saved": String(a.sooner),
+          "Payoff month": a.payoff,
+        },
+        table: loanTable(a.rows),
+        note: "Fixed-rate monthly estimate. Excludes forgiveness, deferment, income-driven plans and daily interest adjustments.",
+      };
+    }
     case "paycheck": {
       const info = states.find((x) => x.data.code === v.state)!;
       const a = paycheck({
@@ -231,6 +257,12 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           }),
           "Payoff month": a.payoff,
         },
+        chart: trend(
+          "Remaining loan",
+          "Month",
+          [a.principal, ...a.rows.map((x) => x.balance)],
+          usd,
+        ),
         table: loanTable(a.rows, true),
       };
     }
@@ -256,6 +288,12 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           }),
           "Payoff month": a.payoff,
         },
+        chart: trend(
+          "Remaining loan",
+          "Month",
+          [a.principal, ...a.rows.map((x) => x.balance)],
+          usd,
+        ),
         table: loanTable(a.rows),
       };
     }
@@ -289,6 +327,7 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           "Employer deposits": a.employer,
           "Annual employee limit": a.limit,
         }),
+        chart: trend("Retirement balance", "Year", a.balances, usd),
         note: a.firstOver
           ? "Contribution exceeds the regular limit in year " +
             a.firstOver +
@@ -313,6 +352,26 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           "Total invested": a.invested,
           "Interest earned": a.interest,
         }),
+        chart: trend(
+          "Investment balance",
+          "Year",
+          [
+            v.balance,
+            ...Array.from(
+              { length: years },
+              (_, i) =>
+                compound(
+                  v.balance,
+                  v.monthly,
+                  v.rate,
+                  +v.frequency,
+                  i + 1,
+                  v.timing === "begin",
+                ).balance,
+            ),
+          ],
+          usd,
+        ),
       };
     }
     case "cost-of-living": {
@@ -359,6 +418,15 @@ export function calculate(slug: Slug, v: Values, list: Values[]): Result {
           "Snowball interest": usd(s.interest),
           "Snowball months": String(s.months),
         },
+        chart: trend(
+          "Remaining debt",
+          "Month",
+          [
+            total(inputs.map((x) => x.balance)),
+            ...plan.rows.map((x) => x.balance),
+          ],
+          usd,
+        ),
         table: {
           collapse: true,
           caption: "Monthly payments · " + v.strategy,

@@ -62,11 +62,15 @@ function Comparison({
   b,
   close,
   swap,
+  values,
+  restore,
 }: {
   a: Offer;
   b?: Offer;
   close: () => void;
   swap: () => void;
+  values: Fields;
+  restore: (v: Fields) => void;
 }) {
   const [extras, set] = useState([empty, empty]);
   let report, error;
@@ -83,6 +87,18 @@ function Comparison({
         to update offer B. Enter rent, travel and other living costs as one
         monthly amount.
       </p>
+      {values.ctc !== undefined && (
+        <label>
+          Offer B CTC (₹)
+          <input
+            inputMode="numeric"
+            value={values.ctc}
+            onChange={(e) =>
+              restore({ ...values, ctc: e.target.value.replaceAll(",", "") })
+            }
+          />
+        </label>
+      )}
       <div className="offer-fields">
         {["A", "B"].map((name, i) => (
           <fieldset key={name}>
@@ -118,6 +134,11 @@ function Comparison({
       {report ? (
         <>
           <p role="status" className="offer-delta">
+            Take-home change (B − A){" "}
+            <strong>
+              {report.monthlyChange} monthly · {report.annualChange} annually
+            </strong>
+            <br />
             {report.summary}
           </p>
           <div
@@ -185,6 +206,8 @@ export function PayInsights({
       {offer && <PayChart offer={offer} />}
       {saved ? (
         <Comparison
+          values={values}
+          restore={restore}
           a={saved.offer}
           b={offer}
           close={() => save(undefined)}

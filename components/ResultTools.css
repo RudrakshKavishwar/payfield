@@ -1,0 +1,57 @@
+.result-trend,
+.result-share {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  background: #f3f8f4;
+  border-radius: 1rem;
+  color: #103f37;
+  min-width: 0;
+}
+.result-trend .plot {
+  position: relative;
+  height: 9rem;
+  margin: 1.2rem 0.55rem 0;
+  touch-action: pan-y;
+}
+.result-trend i {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #ffbe4b;
+  border: 2px solid #103f37;
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+}
+.result-trend input[type="range"] {
+  width: 100%;
+  padding: 0;
+  accent-color: #08795c;
+  cursor: pointer;
+}
+.result-trend div:last-child {
+  display: flex;
+  justify-content: space-between;
+}
+.result-share canvas {
+  display: block;
+  width: min(100%, 270px);
+  height: auto;
+  margin: 1rem auto;
+  border-radius: 12px;
+}
+.result-share button {
+  background: #103f37;
+  color: white;
+  padding: 0.7rem 1rem;
+  margin: 0.25rem;
+  border-radius: 2rem;
+  cursor: pointer;
+}
+.result-share select {
+  display: block;
+  width: 100%;
+}
+.result-share summary {
+  font-weight: bold;
+  cursor: pointer;
+}

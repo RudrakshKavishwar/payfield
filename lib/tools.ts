@@ -1,4 +1,8 @@
 export const tools = {
+  "student-loan-payoff": [
+    "Student loan payoff calculator",
+    "Estimate monthly payments, payoff date and interest saved with extra payments on a fixed-rate student loan.",
+  ],
   paycheck: [
     "Paycheck calculator",
     "Estimate take-home pay per check and per year after federal, payroll and state taxes.",

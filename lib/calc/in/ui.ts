@@ -1,3 +1,7 @@
+import { trend, type Trend } from "../trend";
+import { housing } from "./buy-vs-rent";
+import { swp } from "./swp";
+import { sipGoal } from "./sip-goal";
 import type { Tool } from "../../india";
 import { incomeTax } from "./income-tax";
 import { inHandSalary } from "./in-hand-salary";
@@ -36,6 +40,31 @@ const yes = ["No", "Yes"],
     ["qualifies", "Higher home limit eligible?", "No", yes],
   ];
 export const forms: Record<Tool, Field[]> = {
+  "sip-goal": [
+    ["target", "Target amount (₹)", "10000000"],
+    opening,
+    ["rate", "Assumed annual return (%)", "10"],
+    years,
+  ],
+  swp: [
+    ["opening", "Starting investment (₹)", "10000000"],
+    ["withdrawal", "Monthly withdrawal (₹)", "50000"],
+    ["rate", "Assumed annual return (%)", "6"],
+    years,
+  ],
+  "buy-vs-rent": [
+    ["price", "Purchase price (₹)", "6000000"],
+    ["down", "Down payment (₹)", "1200000"],
+    ["fees", "Upfront purchase costs (₹)", "0"],
+    ["rate", "Loan rate (% per year)", "8"],
+    ["term", "Loan term (years)", "20"],
+    ["expenses", "Monthly ownership costs (₹)", "0"],
+    ["rent", "Monthly rent (₹)", "20000"],
+    ["rentGrowth", "Annual rent increase (%)", "5"],
+    ["appreciation", "Annual home appreciation (%)", "5"],
+    ["investment", "Annual investment return (%)", "7"],
+    ["years", "Years before moving", "10"],
+  ],
   "income-tax": [
     ["salary", "Gross annual salary (₹)", "1500000"],
     age,
@@ -142,6 +171,7 @@ export function active(tool: Tool, v: Values) {
   });
 }
 export type Output = {
+  chart?: Trend;
   items: [string, string][];
   headers?: string[];
   rows?: string[][];
@@ -173,6 +203,60 @@ export function compute(tool: Tool, v: Values): Output {
     Object.entries(pairs).map(([k, x]) => [k, inr(x)]);
   const n = Number(v.years);
   switch (tool) {
+    case "sip-goal": {
+      const r = sipGoal(v.target, v.opening, v.rate, n);
+      return {
+        items: money({
+          "Monthly SIP": r.monthly,
+          "Total invested": r.invested,
+          "Projected value": r.value,
+        }),
+        chart: trend("Investment balance", "Year", r.balances, inr),
+      };
+    }
+    case "swp": {
+      const r = swp(v.opening, v.withdrawal, v.rate, n);
+      return {
+        items: [
+          ...money({ "Total withdrawn": r.paid, "Closing balance": r.balance }),
+          [
+            "First short payment",
+            r.shortfall ? "Month " + r.shortfall : "None during plan",
+          ],
+        ],
+        chart: trend("Remaining investment", "Year", r.balances, inr),
+      };
+    }
+    case "buy-vs-rent": {
+      const r = housing({
+        price: v.price,
+        down: v.down,
+        fees: v.fees,
+        rate: v.rate,
+        term: Number(v.term),
+        expenses: v.expenses,
+        rent: v.rent,
+        rentGrowth: v.rentGrowth,
+        appreciation: v.appreciation,
+        investment: v.investment,
+        years: n,
+      });
+      return {
+        items: money({
+          "Buyer wealth": r.buyer,
+          "Renter wealth": r.renter,
+          [r.gap.gte(0) ? "Buying ahead by" : "Renting ahead by"]: r.gap.abs(),
+          "Home equity": r.equity,
+          "Monthly EMI": r.emi,
+        }),
+        chart: trend(
+          "Buyer wealth minus renter wealth",
+          "Year",
+          r.differences,
+          inr,
+        ),
+      };
+    }
     case "income-tax": {
       const r = incomeTax({
         ...deductions,
@@ -274,6 +358,12 @@ export function compute(tool: Tool, v: Values): Output {
           }),
           ["Months", String(r.schedule.length)],
         ],
+        chart: trend(
+          "Remaining loan",
+          "Month",
+          [v.principal, ...r.schedule.map((x) => x.balance)],
+          inr,
+        ),
         headers: ["Month", "Principal", "Interest", "Extra", "Paid", "Balance"],
         rows: r.schedule.map((x) => [
           String(x.month),
@@ -290,6 +380,7 @@ export function compute(tool: Tool, v: Values): Output {
         inflation: v.inflation,
       });
       return {
+        chart: trend("Investment balance", "Year", r.balances, inr),
         items: money({
           "Future value": r.value,
           Invested: r.invested,
@@ -309,6 +400,15 @@ export function compute(tool: Tool, v: Values): Output {
         otherAnnualBankInterest: v.kind === "Lump sum" ? 0 : v.other,
       });
       return {
+        chart: trend(
+          "Deposit balance",
+          "Year",
+          [
+            v.kind === "RD" ? 0 : v.payment,
+            ...r.schedule.map((x) => x.balance),
+          ],
+          inr,
+        ),
         items: money({
           "Final balance": r.balance,
           Invested: r.invested,
@@ -366,6 +466,12 @@ export function compute(tool: Tool, v: Values): Output {
         serviceMonths: Number(v.service),
       });
       return {
+        chart: trend(
+          "EPF balance",
+          "Year",
+          [v.opening, ...r.schedule.map((x) => x.balance)],
+          inr,
+        ),
         items: money({
           "EPF balance": r.balance,
           "Monthly pension diversion": r.pension,
@@ -387,6 +493,12 @@ export function compute(tool: Tool, v: Values): Output {
       );
       const r = ppf(v.payment, n, Number(v.day), v.opening);
       return {
+        chart: trend(
+          "PPF balance",
+          "Year",
+          [v.opening, ...r.schedule.map((x) => x.balance)],
+          inr,
+        ),
         items: money({ "Closing balance": r.balance }),
         headers: ["Year", "Interest", "Balance"],
         rows: r.schedule.map((x) => [
