@@ -31,10 +31,10 @@ export function AppOptions() {
         Appearance
         <select
           aria-label="Appearance"
-          defaultValue="system"
+          defaultValue="light"
           ref={(el) => {
             if (el)
-              el.value = document.documentElement.dataset.theme || "system";
+              el.value = document.documentElement.dataset.theme || "light";
           }}
           onChange={(e) => {
             const value = e.target.value;

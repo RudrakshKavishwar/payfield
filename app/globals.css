@@ -1,5 +1,8 @@
 @import "tailwindcss";
 :root {
+  color-scheme: light;
+}
+:root[data-theme="system"] {
   color-scheme: light dark;
 }
 :root[data-theme="light"] {

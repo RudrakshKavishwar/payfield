@@ -30,7 +30,7 @@ export default function Layout({
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{const t=localStorage.getItem('payfield-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}",
+              "try{const t=localStorage.getItem('payfield-theme');if(t==='dark'||t==='light'||t==='system')document.documentElement.dataset.theme=t}catch{}",
           }}
         />
         <a className="sr-only focus:not-sr-only" href="#content">
